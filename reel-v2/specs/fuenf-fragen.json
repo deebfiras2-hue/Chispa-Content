@@ -1,0 +1,326 @@
+{
+ "id": "fuenf-fragen",
+ "theme": "chispa",
+ "mode": "3d",
+ "voice": {
+  "src": "fuenf-fragen/voice.mp3",
+  "words": "fuenf-fragen/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "3d-store",
+   "start": 0,
+   "titleIn": 0,
+   "title": "Was fragen wir dich?",
+   "titleY": 300,
+   "titleSize": 104,
+   "labels": [
+    {
+     "at": 0.1,
+     "text": "B E V O R   W I R   L O S L E G E N"
+    },
+    {
+     "at": "w9",
+     "text": "E I N   F R I S E U R S A L O N"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": "w9",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "sign": "FRISEUR",
+   "neighbors": [
+    "CAFÉ",
+    "LADEN"
+   ],
+   "walkers": [
+    {
+     "at": -1,
+     "from": -8,
+     "to": 8,
+     "dur": 9,
+     "z": 1.5
+    },
+    {
+     "at": 0.6,
+     "from": 8,
+     "to": -8,
+     "dur": 8,
+     "z": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 20,
+     "az": -14,
+     "el": 8,
+     "ty": 2.2
+    },
+    {
+     "at": 0,
+     "dur": 5,
+     "dist": 16,
+     "az": 4,
+     "el": 5,
+     "ty": 1.8
+    }
+   ]
+  },
+  {
+   "type": "3d-phone",
+   "start": "w13",
+   "transition": "fade",
+   "title": "Ein paar Fragen.",
+   "titleY": 300,
+   "titleSize": 120,
+   "labels": [
+    {
+     "at": 0,
+     "text": "Ü B E R   W H A T S A P P"
+    },
+    {
+     "at": "w38",
+     "text": "W A N N   D U   Z E I T   H A S T"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.2,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "chat",
+     "name": "Salon Beispiel",
+     "messages": [
+      {
+       "from": "me",
+       "text": "Was machst du am liebsten?",
+       "at": "w18"
+      },
+      {
+       "from": "me",
+       "text": "Was ist im Dezember anders?",
+       "at": "w23"
+      },
+      {
+       "from": "me",
+       "text": "Welche Farben hat dein Salon?",
+       "at": "w28"
+      },
+      {
+       "from": "me",
+       "text": "Sagst du du oder Sie?",
+       "at": "w33"
+      }
+     ]
+    },
+    {
+     "at": "w38",
+     "kind": "chat",
+     "name": "Salon Beispiel",
+     "messages": [
+      {
+       "from": "them",
+       "text": "Sprachnachricht · 0:48",
+       "at": "w44"
+      }
+     ]
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": 0.9
+    },
+    {
+     "at": 0,
+     "dur": 1.3,
+     "ry": -0.16,
+     "ease": "out"
+    },
+    {
+     "at": "w38-0.2",
+     "dur": 0.6,
+     "ry": 0.12
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 17
+    },
+    {
+     "at": "w17",
+     "dur": 1.2,
+     "dist": 12,
+     "ty": 0.5
+    },
+    {
+     "at": "w38",
+     "dur": 1.0,
+     "dist": 12.5,
+     "ty": 0.2
+    }
+   ]
+  },
+  {
+   "type": "3d-tiles",
+   "start": "w47",
+   "transition": "fade",
+   "narration": false,
+   "title": "Dein Paket.",
+   "titleY": 300,
+   "titleSize": 130,
+   "labels": [
+    {
+     "at": 0,
+     "text": "S A L O N   ·   B E I S P I E L"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.2,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "flipAt": "w48",
+   "step": 0.14,
+   "order": "random",
+   "accentTile": 4,
+   "motifs": [
+    "store",
+    "hours",
+    "team",
+    "text:Neu im|Dezember",
+    "text:Gutschein|Salon",
+    "week",
+    "pin",
+    "team",
+    "store"
+   ]
+  },
+  {
+   "type": "3d-text",
+   "start": "w53",
+   "transition": "fade",
+   "narration": false,
+   "lines": [
+    {
+     "text": "Mit KI gemacht,",
+     "fromWord": 53,
+     "size": 0.48,
+     "y": 0.5
+    },
+    {
+     "text": "von Menschen geprüft.",
+     "fromWord": 56,
+     "size": 0.48,
+     "y": -0.5,
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 12
+    },
+    {
+     "at": 0,
+     "dur": 3,
+     "dist": 10.5
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w59",
+   "transition": "fade",
+   "bg": "petrol",
+   "meta": "CHISPA STUDIO",
+   "beats": [
+    {
+     "fromWord": 59,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Schreib uns",
+       "size": 250
+      },
+      {
+       "text": "auf WhatsApp.",
+       "size": 250,
+       "fromWord": 61,
+       "accent": [
+        "WhatsApp."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w63",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 63,
+   "outro": "Chispa!",
+   "outroWord": 68
+  }
+ ]
+}

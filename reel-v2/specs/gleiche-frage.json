@@ -1,0 +1,327 @@
+{
+ "id": "gleiche-frage",
+ "theme": "chispa",
+ "mode": "3d",
+ "voice": {
+  "src": "gleiche-frage/voice.mp3",
+  "words": "gleiche-frage/words.json"
+ },
+ "music": {
+  "src": "music/upbeat-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 50
+ },
+ "scenes": [
+  {
+   "type": "3d-phone",
+   "start": 0,
+   "titleIn": 0,
+   "narration": false,
+   "title": "Jeden Tag die gleiche Frage?",
+   "titleY": 300,
+   "titleSize": 100,
+   "labels": [
+    {
+     "at": 0,
+     "text": "N A C H R I C H T E N"
+    },
+    {
+     "at": "w17",
+     "text": "U N D   D U   T I P P S T   N E U"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.3,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "chat",
+     "name": "barbier.beispiel",
+     "messages": [
+      {
+       "from": "them",
+       "text": "Was kostet ein Bart?",
+       "at": 0.1
+      },
+      {
+       "from": "them",
+       "text": "Habt ihr Samstag offen?",
+       "at": "w4"
+      },
+      {
+       "from": "them",
+       "text": "Geht's auch ohne Termin?",
+       "at": "w8"
+      }
+     ]
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": -1.0,
+     "y": -0.6
+    },
+    {
+     "at": 0,
+     "dur": 1.4,
+     "ry": -0.2,
+     "ease": "out"
+    },
+    {
+     "at": "w12",
+     "dur": 1.0,
+     "ry": 0.15
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 15,
+     "ty": 0.2
+    },
+    {
+     "at": "w12",
+     "dur": 1.5,
+     "dist": 12.5,
+     "ty": 0.3
+    }
+   ]
+  },
+  {
+   "type": "3d-phone",
+   "start": "w23",
+   "transition": "fade",
+   "title": "Gespeicherte Antworten.",
+   "titleY": 300,
+   "titleSize": 108,
+   "labels": [
+    {
+     "at": 0,
+     "text": "M A C H   E S   E I N M A L"
+    },
+    {
+     "at": "w31",
+     "text": "E I N M A L   S C H R E I B E N"
+    },
+    {
+     "at": "w37",
+     "text": "P E R   K Ü R Z E L"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.2,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "chat",
+     "name": "barbier.beispiel",
+     "messages": [
+      {
+       "from": "them",
+       "text": "Was kostet ein Bart?",
+       "at": 0.1
+      },
+      {
+       "from": "me",
+       "text": "Bart: 15 €. Termin per Nachricht oder einfach vorbeikommen.",
+       "at": "w39"
+      }
+     ]
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": 0.9
+    },
+    {
+     "at": 0,
+     "dur": 1.3,
+     "ry": -0.16,
+     "ease": "out"
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 17
+    },
+    {
+     "at": "w30",
+     "dur": 1.2,
+     "dist": 12,
+     "ty": 0.5
+    }
+   ]
+  },
+  {
+   "type": "3d-phone",
+   "start": "w43",
+   "transition": "fade",
+   "title": "Ein Highlight.",
+   "titleY": 300,
+   "titleSize": 120,
+   "labels": [
+    {
+     "at": 0,
+     "text": "O H N E   Z U   F R A G E N"
+    },
+    {
+     "at": "w51",
+     "text": "P R E I S E   U N D   Z E I T E N"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.2,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "post",
+     "name": "barbier.beispiel",
+     "motif": "text:Preise|& Zeiten",
+     "caption": "Unser Highlight: Preise und Zeiten. Oben im Profil."
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": -0.9
+    },
+    {
+     "at": 0,
+     "dur": 1.3,
+     "ry": 0.14,
+     "ease": "out"
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 16
+    },
+    {
+     "at": "w51",
+     "dur": 1.2,
+     "dist": 12,
+     "ty": 0.5
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w56",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 56,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Barbier,",
+       "size": 250,
+       "fromWord": 58
+      }
+     ]
+    },
+    {
+     "fromWord": 60,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "der zwischen",
+       "size": 220
+      },
+      {
+       "text": "zwei Schnitten",
+       "size": 240,
+       "fromWord": 62
+      },
+      {
+       "text": "Nachrichten tippt.",
+       "size": 220,
+       "fromWord": 64,
+       "accent": [
+        "tippt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w66",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 66,
+   "outro": "Chispa!",
+   "outroWord": 71
+  }
+ ]
+}

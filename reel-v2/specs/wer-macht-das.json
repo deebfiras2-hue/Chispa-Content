@@ -1,0 +1,278 @@
+{
+ "id": "wer-macht-das",
+ "theme": "chispa",
+ "mode": "kinetic",
+ "voice": {
+  "src": "wer-macht-das/voice.mp3",
+  "words": "wer-macht-das/words.json"
+ },
+ "music": {
+  "src": "music/uplifting-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 20
+ },
+ "scenes": [
+  {
+   "type": "kin-words",
+   "start": 0,
+   "bg": "nebel",
+   "meta": "WER MACHT DAS?",
+   "beats": [
+    {
+     "at": -0.8,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Wer schreibt",
+       "size": 260,
+       "at": -0.8
+      },
+      {
+       "text": "die Texte?",
+       "size": 320,
+       "accent": [
+        "Texte?"
+       ],
+       "at": -0.7
+      }
+     ]
+    },
+    {
+     "fromWord": 6,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Wer macht",
+       "size": 260
+      },
+      {
+       "text": "die Bilder?",
+       "size": 320,
+       "fromWord": 8,
+       "accent": [
+        "Bilder?"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 10,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Wer schneidet",
+       "size": 260
+      },
+      {
+       "text": "die Reels?",
+       "size": 320,
+       "fromWord": 12,
+       "accent": [
+        "Reels?"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 14,
+     "anim": "mask",
+     "stroke": "circle",
+     "bg": "tinte",
+     "lines": [
+      {
+       "text": "Du.",
+       "size": 420,
+       "accent": [
+        "Du."
+       ]
+      },
+      {
+       "text": "Nach Feierabend.",
+       "size": 240,
+       "fromWord": 15
+      }
+     ]
+    },
+    {
+     "fromWord": 17,
+     "anim": "slide",
+     "stroke": "under",
+     "bg": "petrol",
+     "lines": [
+      {
+       "text": "Oder du",
+       "size": 260
+      },
+      {
+       "text": "gibst es ab.",
+       "size": 300,
+       "fromWord": 19,
+       "accent": [
+        "ab."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "3d-tags",
+   "start": "w22",
+   "transition": "fade",
+   "title": "Chispita.",
+   "titleY": 300,
+   "titleSize": 150,
+   "labels": [
+    {
+     "at": 0,
+     "text": "Z U M   A B G E B E N"
+    },
+    {
+     "at": "w29",
+     "text": "M I T   C A P T I O N"
+    },
+    {
+     "at": "w34",
+     "text": "M I T   S T I M M E"
+    }
+   ],
+   "tags": [
+    {
+     "kind": "tag",
+     "at": "w38",
+     "x": 0,
+     "text": "349 €",
+     "sub": "CHISPITA · EINMAL",
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 16,
+     "az": -10,
+     "el": 14,
+     "ty": -1.3
+    },
+    {
+     "at": 0,
+     "dur": 10,
+     "dist": 13.5,
+     "az": 6,
+     "el": 10,
+     "ty": -1.3
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "10 POSTS · 10 STORIES · 1 REEL",
+     "font": "mono",
+     "size": 26,
+     "spacing": 4,
+     "box": true,
+     "x": 540,
+     "y": 1220,
+     "width": 820,
+     "at": "w23",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w41",
+   "transition": "fade",
+   "bg": "petrol",
+   "meta": "CHISPA STUDIO",
+   "beats": [
+    {
+     "fromWord": 41,
+     "anim": "snap",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Einmal zahlen.",
+       "size": 230
+      },
+      {
+       "text": "Kein Abo.",
+       "size": 320,
+       "fromWord": 41,
+       "accent": [
+        "Abo."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 43,
+     "anim": "mask",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Ein paar Fragen.",
+       "size": 240,
+       "fromWord": 43
+      },
+      {
+       "text": "Wir machen",
+       "size": 230,
+       "fromWord": 48
+      },
+      {
+       "text": "den Rest.",
+       "size": 300,
+       "fromWord": 50,
+       "accent": [
+        "Rest."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 52,
+     "anim": "mask",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schreib uns",
+       "size": 250
+      },
+      {
+       "text": "auf WhatsApp.",
+       "size": 250,
+       "fromWord": 54,
+       "accent": [
+        "WhatsApp."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w56",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 56,
+   "outro": "Chispa!",
+   "outroWord": 61
+  }
+ ]
+}

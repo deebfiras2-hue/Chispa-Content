@@ -1,0 +1,331 @@
+{
+ "id": "freie-termine",
+ "theme": "chispa",
+ "mode": "3d",
+ "voice": {
+  "src": "freie-termine/voice.mp3",
+  "words": "freie-termine/words.json"
+ },
+ "music": {
+  "src": "music/upbeat-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 50
+ },
+ "scenes": [
+  {
+   "type": "3d-phone",
+   "start": 0,
+   "titleIn": 0,
+   "narration": false,
+   "title": "Morgen, 15 Uhr: frei.",
+   "titleY": 300,
+   "titleSize": 112,
+   "labels": [
+    {
+     "at": 0,
+     "text": "K U R Z   A B G E S A G T"
+    },
+    {
+     "at": "w8",
+     "text": "U N D   J E T Z T ?"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.3,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "chat",
+     "name": "kosmetik.beispiel",
+     "messages": [
+      {
+       "from": "them",
+       "text": "Ich muss morgen um 15 Uhr leider absagen. Sorry!",
+       "at": 0.2
+      },
+      {
+       "from": "me",
+       "text": "Kein Problem, danke dir!",
+       "at": "w8"
+      }
+     ]
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": -1.0,
+     "y": -0.6
+    },
+    {
+     "at": 0,
+     "dur": 1.6,
+     "ry": -0.2,
+     "ease": "out"
+    },
+    {
+     "at": "w10",
+     "dur": 1.0,
+     "ry": 0.15
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 16,
+     "ty": 0.2
+    },
+    {
+     "at": "w10",
+     "dur": 1.5,
+     "dist": 12.5,
+     "ty": 0.3
+    }
+   ]
+  },
+  {
+   "type": "3d-phone",
+   "start": "w15",
+   "transition": "fade",
+   "title": "Zeig es in der Story.",
+   "titleY": 300,
+   "titleSize": 112,
+   "labels": [
+    {
+     "at": 0,
+     "text": "D R E I   D I N G E"
+    },
+    {
+     "at": "w22",
+     "text": "0 1   T A G   U N D   U H R Z E I T"
+    },
+    {
+     "at": "w28",
+     "text": "0 2   W A S   R E I N P A S S T"
+    },
+    {
+     "at": "w39",
+     "text": "0 3   W I E   M A N   B U C H T"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.2,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "post",
+     "name": "kosmetik.beispiel",
+     "motif": "text:Morgen|15 Uhr frei",
+     "caption": "Morgen um 15 Uhr ist ein Termin frei geworden."
+    },
+    {
+     "at": "w28",
+     "kind": "post",
+     "name": "kosmetik.beispiel",
+     "motif": "text:Maniküre|oder Wimpern",
+     "caption": "Passt für eine Maniküre oder die Wimpern."
+    },
+    {
+     "at": "w39",
+     "kind": "chat",
+     "name": "kosmetik.beispiel",
+     "messages": [
+      {
+       "from": "them",
+       "text": "Ist morgen um 15 Uhr noch frei?",
+       "at": "w40"
+      },
+      {
+       "from": "me",
+       "text": "Ja! Ich trag dich ein.",
+       "at": "w45"
+      }
+     ]
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": 0.9
+    },
+    {
+     "at": 0,
+     "dur": 1.3,
+     "ry": -0.16,
+     "ease": "out"
+    },
+    {
+     "at": "w28-0.2",
+     "dur": 0.6,
+     "ry": 0.12
+    },
+    {
+     "at": "w39-0.2",
+     "dur": 0.6,
+     "ry": -0.1
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 17
+    },
+    {
+     "at": "w22",
+     "dur": 1.2,
+     "dist": 12,
+     "ty": 0.5
+    },
+    {
+     "at": "w39",
+     "dur": 1.0,
+     "dist": 12.5,
+     "ty": 0.2
+    }
+   ]
+  },
+  {
+   "type": "3d-text",
+   "start": "w51",
+   "transition": "fade",
+   "narration": false,
+   "lines": [
+    {
+     "text": "Eine Lücke",
+     "fromWord": 51,
+     "size": 0.6,
+     "y": 1.0
+    },
+    {
+     "text": "im Kalender",
+     "fromWord": 53,
+     "size": 0.6,
+     "y": 0.0
+    },
+    {
+     "text": "ist eine Story wert.",
+     "fromWord": 55,
+     "size": 0.55,
+     "y": -1.0,
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 12
+    },
+    {
+     "at": 0,
+     "dur": 3,
+     "dist": 10.5
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w59",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 59,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Kosmetik-",
+       "size": 230,
+       "fromWord": 61
+      },
+      {
+       "text": "studio,",
+       "size": 250,
+       "fromWord": 62
+      }
+     ]
+    },
+    {
+     "fromWord": 63,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "bei dem gerade",
+       "size": 220
+      },
+      {
+       "text": "jemand",
+       "size": 240,
+       "fromWord": 66
+      },
+      {
+       "text": "abgesagt hat.",
+       "size": 260,
+       "fromWord": 67,
+       "accent": [
+        "abgesagt"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w69",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 69,
+   "outro": "Chispa!",
+   "outroWord": 74
+  }
+ ]
+}

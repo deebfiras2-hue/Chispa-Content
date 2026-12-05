@@ -1,0 +1,367 @@
+{
+ "id": "tisch-fuer-zehn",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "tisch-fuer-zehn/voice.mp3",
+  "words": "tisch-fuer-zehn/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 75
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Zehn Leute. Ein Tisch.",
+   "titleSize": 96,
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "W E I H N A C H T S F E I E R"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "crowd",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "params": {
+      "n": 10
+     },
+     "at": 0.05,
+     "dd": 0.7
+    },
+    {
+     "kind": "calendar",
+     "x": 540,
+     "y": 680,
+     "s": 2.0,
+     "at": "w5",
+     "dd": 0.6,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w8",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Zwei Cafés.",
+   "labels": [
+    {
+     "at": 0,
+     "text": "G L E I C H E   S T R A S S E"
+    },
+    {
+     "at": "w12",
+     "text": "N R .   1   H A T   P L A T Z"
+    },
+    {
+     "at": "w20",
+     "text": "N R .   2   S A G T   E S"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 290,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "CAFÉ"
+     },
+     "at": 0.1,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w18",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "storefront",
+     "x": 790,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "CAFÉ"
+     },
+     "at": 0.4,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w25",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "kind": "cafeTable",
+     "x": 290,
+     "y": 720,
+     "s": 2.2,
+     "at": "w13",
+     "dd": 0.5
+    },
+    {
+     "type": "text",
+     "text": "VIEL PLATZ",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 290,
+     "y": 765,
+     "width": 300,
+     "at": "w15",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "kind": "phone",
+     "x": 790,
+     "y": 640,
+     "s": 1.8,
+     "at": "w22",
+     "dd": 0.6,
+     "params": {
+      "screen": "post"
+     }
+    },
+    {
+     "type": "text",
+     "text": "GRUPPEN BIS 12",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 765,
+     "width": 380,
+     "at": "w27",
+     "anim": "fade",
+     "dd": 0.25,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w33",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Wer bekommt die Feier?",
+   "titleSize": 96,
+   "label": "Z E H N   L E U T E",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "CAFÉ"
+     },
+     "at": 0,
+     "dd": 0.5,
+     "sfx": false,
+     "keys": [
+      {
+       "at": "w35",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "storefront",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "CAFÉ"
+     },
+     "at": 0,
+     "dd": 0.5,
+     "sfx": false,
+     "keys": [
+      {
+       "at": "w36",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "kind": "crowd",
+     "x": 540,
+     "y": 1150,
+     "s": 1.1,
+     "params": {
+      "n": 10
+     },
+     "at": 0.1,
+     "dd": 0.4,
+     "keys": [
+      {
+       "at": "w35",
+       "dur": 1.2,
+       "x": 740,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w37",
+   "transition": "fade",
+   "lines": [
+    {
+     "text": "Wenn du Gruppen nimmst,",
+     "fromWord": 37,
+     "size": 84,
+     "y": 380
+    },
+    {
+     "text": "sag es.",
+     "fromWord": 41,
+     "accent": [
+      "es."
+     ],
+     "size": 150,
+     "y": 530
+    },
+    {
+     "text": "Wie viele Plätze, an welchen Tagen, und wie man reserviert.",
+     "fromWord": 43,
+     "font": "text",
+     "size": 46,
+     "y": 700
+    },
+    {
+     "text": "Als Post und als Story.",
+     "fromWord": 53,
+     "font": "text",
+     "size": 46,
+     "y": 850
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "from": [
+      150,
+      1200
+     ],
+     "to": 930,
+     "at": 0.2,
+     "dd": 0.7,
+     "sfx": false
+    },
+    {
+     "kind": "cafeTable",
+     "x": 540,
+     "y": 1200,
+     "s": 2.4,
+     "at": 0.3,
+     "dd": 0.8
+    },
+    {
+     "kind": "cup",
+     "x": 470,
+     "y": 1070,
+     "s": 1.2,
+     "at": 0.6,
+     "dd": 0.5,
+     "sfx": false
+    },
+    {
+     "kind": "cup",
+     "x": 610,
+     "y": 1070,
+     "s": 1.2,
+     "at": 0.7,
+     "dd": 0.5,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w58",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 58,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Café",
+       "size": 270,
+       "fromWord": 60
+      }
+     ]
+    },
+    {
+     "fromWord": 62,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "mit einem",
+       "size": 230
+      },
+      {
+       "text": "großen Tisch.",
+       "size": 270,
+       "fromWord": 64,
+       "accent": [
+        "Tisch."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w66",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 66,
+   "outro": "Chispa!",
+   "outroWord": 71
+  }
+ ]
+}
