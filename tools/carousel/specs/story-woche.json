@@ -1,0 +1,42 @@
+{
+ "size": "1080x1350",
+ "css": "",
+ "slides": [
+  {
+   "bg": "petrol",
+   "html": "<h1 style=\"font-size:210px;margin-top:150px\">Eine Woche<br><em>Stories.</em></h1>\n<p style=\"margin-top:50px;font-size:50px\">7 Ideen, eine pro Tag. Mit dem Handy, ohne Gesicht.</p>\n<div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div><span class=\"pill\">Montag</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">1</div>\n<h2 style=\"margin-top:30px;font-size:150px\">Tür auf.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Der erste Moment am Morgen. Licht an, Schild raus, Kaffee läuft. Fünf Sekunden reichen.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„Guten Morgen, wir sind da.“</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div><span class=\"pill\">Dienstag</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">2</div>\n<h2 style=\"margin-top:30px;font-size:150px\">Hände bei der Arbeit.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Schneiden, backen, schrauben, einpacken. Ein kurzes Video von oben. Kein Gesicht nötig.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„So sieht ein Dienstag bei uns aus.“</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div><span class=\"pill\">Mittwoch</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">3</div>\n<h2 style=\"margin-top:30px;font-size:150px\">Eine Frage.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Nimm den Umfrage-Sticker. Zwei Antworten, ein Tipp. Deine Kunden tippen gern mit.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„Was soll nächste Woche ins Regal: A oder B?“</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div><span class=\"pill\">Donnerstag</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">4</div>\n<h2 style=\"margin-top:30px;font-size:150px\">Neu da.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Was heute frisch, neu oder wieder da ist. Ein Foto, ein Satz, fertig.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„Wieder da: unsere Wintermützen.“</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div><span class=\"pill\">Freitag</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">5</div>\n<h2 style=\"margin-top:30px;font-size:150px\">Deine Zeiten.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Wann du am Wochenende offen hast. Besonders, wenn es anders ist als sonst.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„Samstag 9 bis 14 Uhr, Sonntag zu.“</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div><span class=\"pill\">Samstag</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">6</div>\n<h2 style=\"margin-top:30px;font-size:150px\">Der Trubel.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Ein volles Regal, eine Schlange an der Kasse, ein Tisch voller Bestellungen. Ohne Gesichter, mit Gefühl.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„Heute ist was los. Danke!“</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div><span class=\"pill\">Sonntag</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">7</div>\n<h2 style=\"margin-top:30px;font-size:140px\">Danke + Vorschau.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Ein Satz an deine Kunden und was nächste Woche kommt. Sonntags zu? Dann am Samstagabend.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„Danke für die Woche! Ab Dienstag wieder da.“</p></div>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<h1 style=\"font-size:200px;margin-top:180px\">Speicher<br>dir <span class=\"f\">das.</span></h1>\n<p style=\"margin-top:60px;font-size:42px\">Tür auf. Hände. Frage. Neu da.<br>Zeiten. Trubel. Danke.</p>\n<div class=\"bottom\"><p style=\"font-size:34px\" class=\"muted\">Content, der den Daumen stoppt.</p></div>"
+  }
+ ]
+}

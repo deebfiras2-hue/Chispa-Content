@@ -1,0 +1,38 @@
+{
+ "size": "1080x1350",
+ "css": "",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:200px;margin-top:130px\">Bessere Fotos<br>mit dem <em>Handy.</em></h1>\n<p style=\"margin-top:50px;font-size:50px\">6 Regeln für deinen Laden. Ohne Fotograf, ohne Zubehör.</p>\n<div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">1</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Linse putzen.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Klingt banal. Ein Fingerabdruck auf der Linse macht jedes Foto milchig. Einmal mit dem T-Shirt drüber.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Merksatz:</b> Erst putzen, dann knipsen.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">2</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Licht vom Fenster.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Stell dein Produkt ans Fenster, das Licht kommt von der Seite. Blitz aus, Deckenlicht aus.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Merksatz:</b> Tageslicht schlägt Blitz.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">3</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Näher ran.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Geh mit dem Handy näher hin, statt zu zoomen. Zoom macht das Bild schnell unscharf.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Merksatz:</b> Füße statt Zoom.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">4</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Hochformat.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Im Feed wirkt ein hohes Bild größer als ein quadratisches. Fotografier hochkant und lass oben und unten etwas Luft.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Merksatz:</b> Hochkant, mit Luft.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">5</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Ein Ding pro Foto.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Ein Kuchen, ein Haarschnitt, ein Werkstück. Räum den Hintergrund frei. Was nicht hilft, kommt aus dem Bild.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Merksatz:</b> Weniger im Bild, mehr gesehen.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">6</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Drei statt eins.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Mach drei, vier Fotos aus leicht anderen Winkeln. Dann such dir das beste aus.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Merksatz:</b> Auswählen ist leichter als treffen.</p></div>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<h1 style=\"font-size:200px;margin-top:180px\">Speicher<br>dir <span class=\"f\">das.</span></h1>\n<p style=\"margin-top:60px;font-size:42px\">Linse. Licht. Näher. Hochkant.<br>Ein Ding. Drei Fotos.</p>\n<div class=\"bottom\"><p style=\"font-size:34px\" class=\"muted\">Content, der den Daumen stoppt.</p></div>"
+  }
+ ]
+}
