@@ -1,0 +1,255 @@
+{
+ "id": "dein-jahr",
+ "theme": "chispa",
+ "mode": "kinetic",
+ "voice": {
+  "src": "dein-jahr/voice.mp3",
+  "words": "dein-jahr/words.json"
+ },
+ "music": {
+  "src": "music/uplifting-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 20
+ },
+ "scenes": [
+  {
+   "type": "kin-words",
+   "start": 0,
+   "bg": "nebel",
+   "meta": "HANDWERK · JAHRESENDE",
+   "beats": [
+    {
+     "at": -0.8,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Was hast du",
+       "size": 240,
+       "at": -0.8
+      },
+      {
+       "text": "dieses Jahr",
+       "size": 240,
+       "at": -0.7
+      },
+      {
+       "text": "gebaut?",
+       "size": 340,
+       "accent": [
+        "gebaut?"
+       ],
+       "at": -0.6
+      }
+     ]
+    },
+    {
+     "fromWord": 6,
+     "anim": "stack",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Die Küche im Frühjahr.",
+       "size": 180
+      },
+      {
+       "text": "Die Treppe im Sommer.",
+       "size": 180,
+       "fromWord": 10
+      },
+      {
+       "text": "Das Bad im Herbst.",
+       "size": 180,
+       "fromWord": 14,
+       "accent": [
+        "Herbst."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 18,
+     "anim": "mask",
+     "stroke": "circle",
+     "bg": "tinte",
+     "lines": [
+      {
+       "text": "Und wer hat",
+       "size": 240
+      },
+      {
+       "text": "es gesehen?",
+       "size": 280,
+       "fromWord": 21,
+       "accent": [
+        "gesehen?"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 23,
+     "anim": "snap",
+     "stroke": "under",
+     "bg": "petrol",
+     "lines": [
+      {
+       "text": "Zeig es.",
+       "size": 380,
+       "accent": [
+        "Zeig"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 25,
+     "anim": "slide",
+     "stroke": "bar",
+     "bg": "nebel",
+     "lines": [
+      {
+       "text": "Ein Post",
+       "size": 260
+      },
+      {
+       "text": "zum Jahresende:",
+       "size": 220,
+       "fromWord": 27
+      },
+      {
+       "text": "deine 9 besten",
+       "size": 240,
+       "fromWord": 29,
+       "accent": [
+        "9"
+       ]
+      },
+      {
+       "text": "Arbeiten.",
+       "size": 260,
+       "fromWord": 32
+      }
+     ]
+    },
+    {
+     "fromWord": 33,
+     "anim": "stack",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Ein Foto pro Auftrag.",
+       "size": 180
+      },
+      {
+       "text": "Ein Satz dazu.",
+       "size": 180,
+       "fromWord": 37
+      },
+      {
+       "text": "Kein Gesicht nötig.",
+       "size": 180,
+       "fromWord": 40,
+       "color": "muted"
+      },
+      {
+       "text": "Nur die Arbeit.",
+       "size": 220,
+       "fromWord": 43,
+       "accent": [
+        "Arbeit."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 46,
+     "anim": "mask",
+     "stroke": "bar",
+     "bg": "petrol",
+     "lines": [
+      {
+       "text": "Frag vorher,",
+       "size": 250
+      },
+      {
+       "text": "ob du das Zuhause",
+       "size": 200,
+       "fromWord": 48
+      },
+      {
+       "text": "zeigen darfst.",
+       "size": 240,
+       "fromWord": 54,
+       "accent": [
+        "darfst."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w56",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 56,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Handwerker,",
+       "size": 220,
+       "fromWord": 58
+      }
+     ]
+    },
+    {
+     "fromWord": 60,
+     "anim": "mask",
+     "stroke": "circle",
+     "lines": [
+      {
+       "text": "der viel baut",
+       "size": 240
+      },
+      {
+       "text": "und wenig zeigt.",
+       "size": 240,
+       "fromWord": 63,
+       "accent": [
+        "zeigt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w66",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 66,
+   "outro": "Chispa!",
+   "outroWord": 71
+  }
+ ]
+}
