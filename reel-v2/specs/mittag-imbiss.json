@@ -1,0 +1,392 @@
+{
+ "id": "mittag-imbiss",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "mittag-imbiss/voice.mp3",
+  "words": "mittag-imbiss/words.json"
+ },
+ "music": {
+  "src": "music/curious-2.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 75
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Zwei Imbisse.",
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "H A L B   Z W Ö L F"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 290,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0.1,
+     "dd": 0.8
+    },
+    {
+     "kind": "storefront",
+     "x": 790,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0.4,
+     "dd": 0.8
+    },
+    {
+     "kind": "clock",
+     "x": 540,
+     "y": 700,
+     "s": 2.2,
+     "at": "w2",
+     "dd": 0.6,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w4",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Was essen wir heute?",
+   "titleSize": 100,
+   "label": "I M   B Ü R O   G E G E N Ü B E R",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "office",
+     "x": 300,
+     "y": 1150,
+     "s": 2.2,
+     "at": 0.05,
+     "dd": 0.7
+    },
+    {
+     "kind": "crowd",
+     "x": 720,
+     "y": 1150,
+     "s": 1.7,
+     "params": {
+      "n": 4
+     },
+     "at": "w6",
+     "dd": 0.6
+    },
+    {
+     "kind": "question",
+     "x": 720,
+     "y": 780,
+     "s": 1.7,
+     "at": "w9",
+     "dd": 0.5,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w13",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Nr. 1: nur drinnen.",
+   "labels": [
+    {
+     "at": 0.1,
+     "text": "T O L L E S   T A G E S G E R I C H T"
+    },
+    {
+     "at": "w20",
+     "text": "A U F   D E R   T A F E L"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 540,
+     "y": 1150,
+     "s": 2.6,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0,
+     "dd": 0.6,
+     "keys": [
+      {
+       "at": "w26",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "sign",
+     "x": 540,
+     "y": 700,
+     "s": 3.2,
+     "at": "w20",
+     "dd": 0.6
+    },
+    {
+     "type": "text",
+     "text": "TAGESGERICHT",
+     "font": "mono",
+     "size": 26,
+     "spacing": 4,
+     "box": true,
+     "x": 540,
+     "y": 705,
+     "width": 330,
+     "at": "w22",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w28",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Nr. 2: um elf.",
+   "labels": [
+    {
+     "at": 0.1,
+     "text": "E I N   F O T O   V O M   T E L L E R"
+    },
+    {
+     "at": "w37",
+     "text": "I N   D I E   S T O R Y"
+    }
+   ],
+   "ground": false,
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 820,
+     "s": 3.2,
+     "at": 0.1,
+     "dd": 0.6,
+     "params": {
+      "screen": "post"
+     },
+     "keys": [
+      {
+       "at": "w37",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "HEUTE: LINSENSUPPE MIT BROT",
+     "font": "mono",
+     "size": 28,
+     "spacing": 4,
+     "box": true,
+     "x": 540,
+     "y": 1140,
+     "width": 640,
+     "at": "w40",
+     "anim": "fade",
+     "dd": 0.25,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w44",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Wohin gehen sie?",
+   "label": "M I T T A G S P A U S E",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0,
+     "dd": 0.5,
+     "sfx": false,
+     "keys": [
+      {
+       "at": "w46",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "storefront",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0,
+     "dd": 0.5,
+     "sfx": false,
+     "keys": [
+      {
+       "at": "w47",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "kind": "crowd",
+     "x": 540,
+     "y": 1150,
+     "s": 1.5,
+     "params": {
+      "n": 4
+     },
+     "at": 0.1,
+     "dd": 0.4,
+     "keys": [
+      {
+       "at": "w46",
+       "dur": 1.2,
+       "x": 760,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w49",
+   "transition": "fade",
+   "lines": [
+    {
+     "text": "Dein Tagesgericht",
+     "fromWord": 49,
+     "size": 110,
+     "y": 400
+    },
+    {
+     "text": "gehört aufs Handy,",
+     "fromWord": 51,
+     "accent": [
+      "Handy,"
+     ],
+     "size": 110,
+     "y": 530
+    },
+    {
+     "text": "bevor der Hunger kommt.",
+     "fromWord": 54,
+     "font": "text",
+     "size": 56,
+     "y": 700
+    },
+    {
+     "text": "Ein Foto, ein Satz, jeden Tag zur gleichen Zeit.",
+     "fromWord": 58,
+     "font": "text",
+     "size": 48,
+     "y": 800
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "from": [
+      150,
+      1200
+     ],
+     "to": 930,
+     "at": 0.2,
+     "dd": 0.7,
+     "sfx": false
+    },
+    {
+     "kind": "clock",
+     "x": 540,
+     "y": 1060,
+     "s": 1.8,
+     "at": 0.3,
+     "dd": 0.8
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w67",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 67,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Imbiss",
+       "size": 250,
+       "fromWord": 69
+      },
+      {
+       "text": "mit Mittagstisch.",
+       "size": 230,
+       "fromWord": 71,
+       "accent": [
+        "Mittagstisch."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w73",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 73,
+   "outro": "Chispa!",
+   "outroWord": 78
+  }
+ ]
+}
