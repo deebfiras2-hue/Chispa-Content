@@ -16,7 +16,7 @@
   },
   {
    "bg": "nebel",
-   "html": "<div><span class=\"pill\">Mittwoch</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">3</div>\n<h2 style=\"margin-top:30px;font-size:150px\">Eine Frage.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Nimm den Umfrage-Sticker. Zwei Antworten, ein Tipp. Deine Kunden tippen gern mit.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„Was soll nächste Woche ins Regal: A oder B?“</p></div>"
+   "html": "<div><span class=\"pill\">Mittwoch</span></div>\n<div class=\"k f\" style=\"font-size:250px;line-height:.9;margin-top:30px\">3</div>\n<h2 style=\"margin-top:30px;font-size:150px\">Eine Frage.</h2>\n<p style=\"margin-top:46px;font-size:48px;max-width:900px\">Nimm den Umfrage-Sticker. Zwei Antworten, ein Tipp. Das Ergebnis zeigst du am nächsten Tag.</p>\n<div class=\"card\" style=\"margin-top:50px;font-size:42px;line-height:1.4\"><span class=\"stamp\" style=\"font-size:22px\">SO GEHT'S</span><p style=\"margin-top:18px\">„Was soll nächste Woche ins Regal: A oder B?“</p></div>"
   },
   {
    "bg": "nebel",

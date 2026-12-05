@@ -1,0 +1,5 @@
+NEIN
+
+# 2026-12-13 · Karussell 12:00 · Aus einer Nachricht wird ein Post (Beispiel) · Bilder: posts/2026-12-13-beispiel-imbiss/ · Caption: posts/2026-12-13-beispiel-imbiss/caption.txt
+# 2026-12-13 · Reel 19:00 · Wer schreibt die Texte? · Video: reels/2026-12-13-wer-macht-das/reel.mp4 · Caption: reels/2026-12-13-wer-macht-das/caption.txt
+# Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.

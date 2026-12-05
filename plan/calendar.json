@@ -1,285 +1,435 @@
 {
-  "timezone": "Europe/Berlin",
-  "days": [
+ "timezone": "Europe/Berlin",
+ "days": [
+  {
+   "date": "2026-11-24",
+   "items": [
     {
-      "date": "2026-11-24",
-      "items": [
-        {
-          "id": "2026-11-24-carousel",
-          "type": "carousel",
-          "time": "12:00",
-          "title": "Unsere Pakete (anpinnen)",
-          "images": [
-            "posts/2026-11-24-pakete/1.jpg",
-            "posts/2026-11-24-pakete/2.jpg",
-            "posts/2026-11-24-pakete/3.jpg",
-            "posts/2026-11-24-pakete/4.jpg",
-            "posts/2026-11-24-pakete/5.jpg",
-            "posts/2026-11-24-pakete/6.jpg",
-            "posts/2026-11-24-pakete/7.jpg"
-          ],
-          "caption_file": "posts/2026-11-24-pakete/caption.txt"
-        },
-        {
-          "id": "2026-11-24-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Zwei Friseure",
-          "video": "reels/2026-W48/01-zwei-friseure/reel.mp4",
-          "cover": "reels/2026-W48/01-zwei-friseure/cover.jpg",
-          "caption_file": "reels/2026-W48/01-zwei-friseure/caption.txt"
-        }
-      ]
+     "id": "2026-11-24-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Unsere Pakete (anpinnen)",
+     "images": [
+      "posts/2026-11-24-pakete/1.jpg",
+      "posts/2026-11-24-pakete/2.jpg",
+      "posts/2026-11-24-pakete/3.jpg",
+      "posts/2026-11-24-pakete/4.jpg",
+      "posts/2026-11-24-pakete/5.jpg",
+      "posts/2026-11-24-pakete/6.jpg",
+      "posts/2026-11-24-pakete/7.jpg"
+     ],
+     "caption_file": "posts/2026-11-24-pakete/caption.txt"
     },
     {
-      "date": "2026-11-25",
-      "items": [
-        {
-          "id": "2026-11-25-reel-b",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Zwei Blumenläden: Story statt perfekter Post",
-          "video": "reels/2026-11-25-story-statt-perfekt/reel.mp4",
-          "cover": "reels/2026-11-25-story-statt-perfekt/cover.jpg",
-          "caption_file": "reels/2026-11-25-story-statt-perfekt/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "items": [
-        {
-          "id": "2026-11-26-carousel",
-          "type": "carousel",
-          "time": "12:00",
-          "title": "5 Post-Ideen für dein Kosmetikstudio",
-          "images": [
-            "posts/2026-11-26-ideen-kosmetik/1.jpg",
-            "posts/2026-11-26-ideen-kosmetik/2.jpg",
-            "posts/2026-11-26-ideen-kosmetik/3.jpg",
-            "posts/2026-11-26-ideen-kosmetik/4.jpg",
-            "posts/2026-11-26-ideen-kosmetik/5.jpg",
-            "posts/2026-11-26-ideen-kosmetik/6.jpg",
-            "posts/2026-11-26-ideen-kosmetik/7.jpg"
-          ],
-          "caption_file": "posts/2026-11-26-ideen-kosmetik/caption.txt"
-        },
-        {
-          "id": "2026-11-26-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Zwei Werkstätten",
-          "video": "reels/2026-11-26-zwei-werkstaetten/reel.mp4",
-          "cover": "reels/2026-11-26-zwei-werkstaetten/cover.jpg",
-          "caption_file": "reels/2026-11-26-zwei-werkstaetten/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "items": [
-        {
-          "id": "2026-11-27-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Café vorher und nachher (Beispiel)",
-          "video": "reels/2026-11-27-vorher-nachher-cafe/reel.mp4",
-          "cover": "reels/2026-11-27-vorher-nachher-cafe/cover.jpg",
-          "caption_file": "reels/2026-11-27-vorher-nachher-cafe/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "items": [
-        {
-          "id": "2026-11-28-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "3 Posts, die du heute machen kannst",
-          "video": "reels/2026-11-28-drei-posts-heute/reel.mp4",
-          "cover": "reels/2026-11-28-drei-posts-heute/cover.jpg",
-          "caption_file": "reels/2026-11-28-drei-posts-heute/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "items": [
-        {
-          "id": "2026-11-29-carousel",
-          "type": "carousel",
-          "time": "12:00",
-          "title": "Agentur-Abo oder einmal zahlen?",
-          "images": [
-            "posts/2026-11-29-abo-oder-einmal/1.jpg",
-            "posts/2026-11-29-abo-oder-einmal/2.jpg",
-            "posts/2026-11-29-abo-oder-einmal/3.jpg",
-            "posts/2026-11-29-abo-oder-einmal/4.jpg",
-            "posts/2026-11-29-abo-oder-einmal/5.jpg",
-            "posts/2026-11-29-abo-oder-einmal/6.jpg"
-          ],
-          "caption_file": "posts/2026-11-29-abo-oder-einmal/caption.txt"
-        },
-        {
-          "id": "2026-11-29-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Zwei Inhaber",
-          "video": "reels/2026-11-29-zwei-inhaber/reel.mp4",
-          "cover": "reels/2026-11-29-zwei-inhaber/cover.jpg",
-          "caption_file": "reels/2026-11-29-zwei-inhaber/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "items": [
-        {
-          "id": "2026-11-30-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Ein Angebot statt zehn",
-          "video": "reels/2026-11-30-ein-angebot/reel.mp4",
-          "cover": "reels/2026-11-30-ein-angebot/cover.jpg",
-          "caption_file": "reels/2026-11-30-ein-angebot/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "items": [
-        {
-          "id": "2026-12-01-carousel",
-          "type": "carousel",
-          "time": "12:00",
-          "title": "Dein Dezember in 7 Posts",
-          "images": [
-            "posts/2026-12-01-dezember-7-posts/1.jpg",
-            "posts/2026-12-01-dezember-7-posts/2.jpg",
-            "posts/2026-12-01-dezember-7-posts/3.jpg",
-            "posts/2026-12-01-dezember-7-posts/4.jpg",
-            "posts/2026-12-01-dezember-7-posts/5.jpg",
-            "posts/2026-12-01-dezember-7-posts/6.jpg",
-            "posts/2026-12-01-dezember-7-posts/7.jpg",
-            "posts/2026-12-01-dezember-7-posts/8.jpg",
-            "posts/2026-12-01-dezember-7-posts/9.jpg"
-          ],
-          "caption_file": "posts/2026-12-01-dezember-7-posts/caption.txt"
-        },
-        {
-          "id": "2026-12-01-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Zwei Bäckereien",
-          "video": "reels/2026-12-01-zwei-baeckereien/reel.mp4",
-          "cover": "reels/2026-12-01-zwei-baeckereien/cover.jpg",
-          "caption_file": "reels/2026-12-01-zwei-baeckereien/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "items": [
-        {
-          "id": "2026-12-02-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Du verkaufst Gutscheine?",
-          "video": "reels/2026-12-02-gutschein-zeigen/reel.mp4",
-          "cover": "reels/2026-12-02-gutschein-zeigen/cover.jpg",
-          "caption_file": "reels/2026-12-02-gutschein-zeigen/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "items": [
-        {
-          "id": "2026-12-03-carousel",
-          "type": "carousel",
-          "time": "12:00",
-          "title": "Die Caption in 3 Sätzen",
-          "images": [
-            "posts/2026-12-03-3-satz-caption/1.jpg",
-            "posts/2026-12-03-3-satz-caption/2.jpg",
-            "posts/2026-12-03-3-satz-caption/3.jpg",
-            "posts/2026-12-03-3-satz-caption/4.jpg",
-            "posts/2026-12-03-3-satz-caption/5.jpg",
-            "posts/2026-12-03-3-satz-caption/6.jpg",
-            "posts/2026-12-03-3-satz-caption/7.jpg"
-          ],
-          "caption_file": "posts/2026-12-03-3-satz-caption/caption.txt"
-        },
-        {
-          "id": "2026-12-03-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "24. Dezember. Hast du offen?",
-          "video": "reels/2026-12-03-feiertage-offen/reel.mp4",
-          "cover": "reels/2026-12-03-feiertage-offen/cover.jpg",
-          "caption_file": "reels/2026-12-03-feiertage-offen/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "items": [
-        {
-          "id": "2026-12-04-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Sprachnachricht rein. Post raus. (Beispiel)",
-          "video": "reels/2026-12-04-sprachnachricht-post/reel.mp4",
-          "cover": "reels/2026-12-04-sprachnachricht-post/cover.jpg",
-          "caption_file": "reels/2026-12-04-sprachnachricht-post/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "items": [
-        {
-          "id": "2026-12-05-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Geschenke nach Budget",
-          "video": "reels/2026-12-05-geschenke-budget/reel.mp4",
-          "cover": "reels/2026-12-05-geschenke-budget/cover.jpg",
-          "caption_file": "reels/2026-12-05-geschenke-budget/caption.txt"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "items": [
-        {
-          "id": "2026-12-06-carousel",
-          "type": "carousel",
-          "time": "12:00",
-          "title": "Ein Dezember für eine Bäckerei (Beispiel)",
-          "images": [
-            "posts/2026-12-06-beispiel-baeckerei/1.jpg",
-            "posts/2026-12-06-beispiel-baeckerei/2.jpg",
-            "posts/2026-12-06-beispiel-baeckerei/3.jpg",
-            "posts/2026-12-06-beispiel-baeckerei/4.jpg",
-            "posts/2026-12-06-beispiel-baeckerei/5.jpg",
-            "posts/2026-12-06-beispiel-baeckerei/6.jpg",
-            "posts/2026-12-06-beispiel-baeckerei/7.jpg",
-            "posts/2026-12-06-beispiel-baeckerei/8.jpg"
-          ],
-          "caption_file": "posts/2026-12-06-beispiel-baeckerei/caption.txt"
-        },
-        {
-          "id": "2026-12-06-reel",
-          "type": "reel",
-          "time": "19:00",
-          "title": "Ab Januar mach ich das",
-          "video": "reels/2026-12-06-ab-januar/reel.mp4",
-          "cover": "reels/2026-12-06-ab-januar/cover.jpg",
-          "caption_file": "reels/2026-12-06-ab-januar/caption.txt"
-        }
-      ]
+     "id": "2026-11-24-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zwei Friseure",
+     "video": "reels/2026-W48/01-zwei-friseure/reel.mp4",
+     "cover": "reels/2026-W48/01-zwei-friseure/cover.jpg",
+     "caption_file": "reels/2026-W48/01-zwei-friseure/caption.txt"
     }
-  ]
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "items": [
+    {
+     "id": "2026-11-25-reel-b",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zwei Blumenläden: Story statt perfekter Post",
+     "video": "reels/2026-11-25-story-statt-perfekt/reel.mp4",
+     "cover": "reels/2026-11-25-story-statt-perfekt/cover.jpg",
+     "caption_file": "reels/2026-11-25-story-statt-perfekt/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "items": [
+    {
+     "id": "2026-11-26-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "5 Post-Ideen für dein Kosmetikstudio",
+     "images": [
+      "posts/2026-11-26-ideen-kosmetik/1.jpg",
+      "posts/2026-11-26-ideen-kosmetik/2.jpg",
+      "posts/2026-11-26-ideen-kosmetik/3.jpg",
+      "posts/2026-11-26-ideen-kosmetik/4.jpg",
+      "posts/2026-11-26-ideen-kosmetik/5.jpg",
+      "posts/2026-11-26-ideen-kosmetik/6.jpg",
+      "posts/2026-11-26-ideen-kosmetik/7.jpg"
+     ],
+     "caption_file": "posts/2026-11-26-ideen-kosmetik/caption.txt"
+    },
+    {
+     "id": "2026-11-26-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zwei Werkstätten",
+     "video": "reels/2026-11-26-zwei-werkstaetten/reel.mp4",
+     "cover": "reels/2026-11-26-zwei-werkstaetten/cover.jpg",
+     "caption_file": "reels/2026-11-26-zwei-werkstaetten/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "items": [
+    {
+     "id": "2026-11-27-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Café vorher und nachher (Beispiel)",
+     "video": "reels/2026-11-27-vorher-nachher-cafe/reel.mp4",
+     "cover": "reels/2026-11-27-vorher-nachher-cafe/cover.jpg",
+     "caption_file": "reels/2026-11-27-vorher-nachher-cafe/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "items": [
+    {
+     "id": "2026-11-28-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "3 Posts, die du heute machen kannst",
+     "video": "reels/2026-11-28-drei-posts-heute/reel.mp4",
+     "cover": "reels/2026-11-28-drei-posts-heute/cover.jpg",
+     "caption_file": "reels/2026-11-28-drei-posts-heute/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "id": "2026-11-29-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Agentur-Abo oder einmal zahlen?",
+     "images": [
+      "posts/2026-11-29-abo-oder-einmal/1.jpg",
+      "posts/2026-11-29-abo-oder-einmal/2.jpg",
+      "posts/2026-11-29-abo-oder-einmal/3.jpg",
+      "posts/2026-11-29-abo-oder-einmal/4.jpg",
+      "posts/2026-11-29-abo-oder-einmal/5.jpg",
+      "posts/2026-11-29-abo-oder-einmal/6.jpg"
+     ],
+     "caption_file": "posts/2026-11-29-abo-oder-einmal/caption.txt"
+    },
+    {
+     "id": "2026-11-29-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zwei Inhaber",
+     "video": "reels/2026-11-29-zwei-inhaber/reel.mp4",
+     "cover": "reels/2026-11-29-zwei-inhaber/cover.jpg",
+     "caption_file": "reels/2026-11-29-zwei-inhaber/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "id": "2026-11-30-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Ein Angebot statt zehn",
+     "video": "reels/2026-11-30-ein-angebot/reel.mp4",
+     "cover": "reels/2026-11-30-ein-angebot/cover.jpg",
+     "caption_file": "reels/2026-11-30-ein-angebot/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "id": "2026-12-01-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Dein Dezember in 7 Posts",
+     "images": [
+      "posts/2026-12-01-dezember-7-posts/1.jpg",
+      "posts/2026-12-01-dezember-7-posts/2.jpg",
+      "posts/2026-12-01-dezember-7-posts/3.jpg",
+      "posts/2026-12-01-dezember-7-posts/4.jpg",
+      "posts/2026-12-01-dezember-7-posts/5.jpg",
+      "posts/2026-12-01-dezember-7-posts/6.jpg",
+      "posts/2026-12-01-dezember-7-posts/7.jpg",
+      "posts/2026-12-01-dezember-7-posts/8.jpg",
+      "posts/2026-12-01-dezember-7-posts/9.jpg"
+     ],
+     "caption_file": "posts/2026-12-01-dezember-7-posts/caption.txt"
+    },
+    {
+     "id": "2026-12-01-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zwei Bäckereien",
+     "video": "reels/2026-12-01-zwei-baeckereien/reel.mp4",
+     "cover": "reels/2026-12-01-zwei-baeckereien/cover.jpg",
+     "caption_file": "reels/2026-12-01-zwei-baeckereien/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "id": "2026-12-02-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Du verkaufst Gutscheine?",
+     "video": "reels/2026-12-02-gutschein-zeigen/reel.mp4",
+     "cover": "reels/2026-12-02-gutschein-zeigen/cover.jpg",
+     "caption_file": "reels/2026-12-02-gutschein-zeigen/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "id": "2026-12-03-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Die Caption in 3 Sätzen",
+     "images": [
+      "posts/2026-12-03-3-satz-caption/1.jpg",
+      "posts/2026-12-03-3-satz-caption/2.jpg",
+      "posts/2026-12-03-3-satz-caption/3.jpg",
+      "posts/2026-12-03-3-satz-caption/4.jpg",
+      "posts/2026-12-03-3-satz-caption/5.jpg",
+      "posts/2026-12-03-3-satz-caption/6.jpg",
+      "posts/2026-12-03-3-satz-caption/7.jpg"
+     ],
+     "caption_file": "posts/2026-12-03-3-satz-caption/caption.txt"
+    },
+    {
+     "id": "2026-12-03-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "24. Dezember. Hast du offen?",
+     "video": "reels/2026-12-03-feiertage-offen/reel.mp4",
+     "cover": "reels/2026-12-03-feiertage-offen/cover.jpg",
+     "caption_file": "reels/2026-12-03-feiertage-offen/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "id": "2026-12-04-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Sprachnachricht rein. Post raus. (Beispiel)",
+     "video": "reels/2026-12-04-sprachnachricht-post/reel.mp4",
+     "cover": "reels/2026-12-04-sprachnachricht-post/cover.jpg",
+     "caption_file": "reels/2026-12-04-sprachnachricht-post/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "id": "2026-12-05-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Geschenke nach Budget",
+     "video": "reels/2026-12-05-geschenke-budget/reel.mp4",
+     "cover": "reels/2026-12-05-geschenke-budget/cover.jpg",
+     "caption_file": "reels/2026-12-05-geschenke-budget/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "id": "2026-12-06-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Ein Dezember für eine Bäckerei (Beispiel)",
+     "images": [
+      "posts/2026-12-06-beispiel-baeckerei/1.jpg",
+      "posts/2026-12-06-beispiel-baeckerei/2.jpg",
+      "posts/2026-12-06-beispiel-baeckerei/3.jpg",
+      "posts/2026-12-06-beispiel-baeckerei/4.jpg",
+      "posts/2026-12-06-beispiel-baeckerei/5.jpg",
+      "posts/2026-12-06-beispiel-baeckerei/6.jpg",
+      "posts/2026-12-06-beispiel-baeckerei/7.jpg",
+      "posts/2026-12-06-beispiel-baeckerei/8.jpg"
+     ],
+     "caption_file": "posts/2026-12-06-beispiel-baeckerei/caption.txt"
+    },
+    {
+     "id": "2026-12-06-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Ab Januar mach ich das",
+     "video": "reels/2026-12-06-ab-januar/reel.mp4",
+     "cover": "reels/2026-12-06-ab-januar/cover.jpg",
+     "caption_file": "reels/2026-12-06-ab-januar/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "id": "2026-12-07-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zwei Imbisse. Halb zwölf.",
+     "video": "reels/2026-12-07-mittag-imbiss/reel.mp4",
+     "cover": "reels/2026-12-07-mittag-imbiss/cover.jpg",
+     "caption_file": "reels/2026-12-07-mittag-imbiss/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "id": "2026-12-08-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Eine Woche Stories",
+     "images": [
+      "posts/2026-12-08-story-woche/1.jpg",
+      "posts/2026-12-08-story-woche/2.jpg",
+      "posts/2026-12-08-story-woche/3.jpg",
+      "posts/2026-12-08-story-woche/4.jpg",
+      "posts/2026-12-08-story-woche/5.jpg",
+      "posts/2026-12-08-story-woche/6.jpg",
+      "posts/2026-12-08-story-woche/7.jpg",
+      "posts/2026-12-08-story-woche/8.jpg",
+      "posts/2026-12-08-story-woche/9.jpg"
+     ],
+     "caption_file": "posts/2026-12-08-story-woche/caption.txt"
+    },
+    {
+     "id": "2026-12-08-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Morgen, 15 Uhr: frei.",
+     "video": "reels/2026-12-08-freie-termine/reel.mp4",
+     "cover": "reels/2026-12-08-freie-termine/cover.jpg",
+     "caption_file": "reels/2026-12-08-freie-termine/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "id": "2026-12-09-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Was hast du dieses Jahr gebaut?",
+     "video": "reels/2026-12-09-dein-jahr/reel.mp4",
+     "cover": "reels/2026-12-09-dein-jahr/cover.jpg",
+     "caption_file": "reels/2026-12-09-dein-jahr/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "id": "2026-12-10-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Bessere Fotos mit dem Handy",
+     "images": [
+      "posts/2026-12-10-handyfotos/1.jpg",
+      "posts/2026-12-10-handyfotos/2.jpg",
+      "posts/2026-12-10-handyfotos/3.jpg",
+      "posts/2026-12-10-handyfotos/4.jpg",
+      "posts/2026-12-10-handyfotos/5.jpg",
+      "posts/2026-12-10-handyfotos/6.jpg",
+      "posts/2026-12-10-handyfotos/7.jpg",
+      "posts/2026-12-10-handyfotos/8.jpg"
+     ],
+     "caption_file": "posts/2026-12-10-handyfotos/caption.txt"
+    },
+    {
+     "id": "2026-12-10-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Was fragen wir dich?",
+     "video": "reels/2026-12-10-fuenf-fragen/reel.mp4",
+     "cover": "reels/2026-12-10-fuenf-fragen/cover.jpg",
+     "caption_file": "reels/2026-12-10-fuenf-fragen/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "id": "2026-12-11-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zehn Leute. Ein Tisch.",
+     "video": "reels/2026-12-11-tisch-fuer-zehn/reel.mp4",
+     "cover": "reels/2026-12-11-tisch-fuer-zehn/cover.jpg",
+     "caption_file": "reels/2026-12-11-tisch-fuer-zehn/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "id": "2026-12-12-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Jeden Tag die gleiche Frage?",
+     "video": "reels/2026-12-12-gleiche-frage/reel.mp4",
+     "cover": "reels/2026-12-12-gleiche-frage/cover.jpg",
+     "caption_file": "reels/2026-12-12-gleiche-frage/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "id": "2026-12-13-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Aus einer Nachricht wird ein Post (Beispiel)",
+     "images": [
+      "posts/2026-12-13-beispiel-imbiss/1.jpg",
+      "posts/2026-12-13-beispiel-imbiss/2.jpg",
+      "posts/2026-12-13-beispiel-imbiss/3.jpg",
+      "posts/2026-12-13-beispiel-imbiss/4.jpg",
+      "posts/2026-12-13-beispiel-imbiss/5.jpg",
+      "posts/2026-12-13-beispiel-imbiss/6.jpg",
+      "posts/2026-12-13-beispiel-imbiss/7.jpg",
+      "posts/2026-12-13-beispiel-imbiss/8.jpg"
+     ],
+     "caption_file": "posts/2026-12-13-beispiel-imbiss/caption.txt"
+    },
+    {
+     "id": "2026-12-13-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Wer schreibt die Texte?",
+     "video": "reels/2026-12-13-wer-macht-das/reel.mp4",
+     "cover": "reels/2026-12-13-wer-macht-das/cover.jpg",
+     "caption_file": "reels/2026-12-13-wer-macht-das/caption.txt"
+    }
+   ]
+  }
+ ]
 }

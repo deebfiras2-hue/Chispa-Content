@@ -2,6 +2,30 @@
 
 Updated every Saturday by the content routine. Numbers from the Instagram Graph API (`like_count`, `comments_count`). The token has **no insights permission** (error #10 on `/insights`), so reach, views, watch time, saves and shares are not available yet. Ask the owner to add `instagram_manage_insights` to the app/token; until then, read the numbers in the Instagram app.
 
+## 2026-12-05 (run for W50)
+
+| Posted | Item | Style | Industry | Hook | Likes | Comments |
+|---|---|---|---|---|---|---|
+| 23.11 | Reel „Dein Schaufenster ist heute sechs Zoll groß“ | 3D (phone, street) | Laden | Statement + 3 Dinge, send prompt | 2 | 1 |
+| 24.11 | Carousel „Unsere Pakete“ (pinned) | Graphic | – | Prices | API: object not found (deleted/archived?) | |
+| 24.11 | Reel „Zwei Friseure“ | LINEART A-vs-B | Friseur | Two shops, same street | 0 | 1 |
+| 26.11 | Carousel „5 Post-Ideen für dein Kosmetikstudio“ | Graphic list | Kosmetik | Number list | 0 | 0 |
+| 27.11 | Reel „Café vorher und nachher“ (Beispiel) | 3D tiles + chat | Café | Before/after | 1 | 0 |
+| 30.11 | Reel „Ein Angebot statt zehn“ | 3D tags | Kosmetik | Statement | 1 | 0 |
+| 01.12 | Carousel „Dein Dezember in 7 Posts“ | Graphic list | alle | Number list, save prompt | 0 | 0 |
+| 01.12 | Reel „Zwei Bäckereien“ | LINEART A-vs-B | Bäckerei | Two shops + question | 1 | 0 |
+| 03.12 | Carousel „Die Caption in 3 Sätzen“ | Graphic how-to | alle (Blumenladen Beispiel) | Template | 0 | 0 |
+
+Insights are still blocked (error #10, `instagram_manage_insights` missing), so only likes/comments. A brand-new account with single-digit numbers: read as hints, not proof.
+
+**What it says:**
+- 3D reels: 4 likes and 1 comment across 3 posts. LINEART reels: 1 like, 1 comment across 2. 3D with a statement on frame 0 stays the best bet. → W50 keeps 2 × 3D phone reels with a hook title on frame 0 plus a 3D proof reel.
+- Every reel that got a comment asked the viewer something they recognise (Schaufenster, two shops). → Every W50 value reel opens with a question or a scene owners know („Was essen wir heute?“, „Wer bekommt die Feier?“, „Jeden Tag die gleiche Frage?“).
+- Carousels: still 0 likes on all 4. Likes are the wrong measure for carousels (they earn saves, which we cannot read). → Keep them save-first (Story-Wochenplan, Handyfoto-Regeln) with „Speicher dir das“ on slide 1 and the last slide; ask the owner to look at saves in the app.
+- No item has more than 2 likes, so no topic or industry can be called a winner yet. Keep rotating industries.
+
+**Leaning for W50:** 3D + statement/question hooks, numbered payoffs, send prompt on every value reel, practical December tips (Weihnachtsfeier-Gruppen, Jahresrückblick, abgesagte Termine) without urgency.
+
 ## 2026-11-28 (run for W49)
 
 | Posted | Item | Style | Industry | Hook | Likes | Comments |
