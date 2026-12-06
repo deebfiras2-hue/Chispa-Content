@@ -1,4 +1,3 @@
-NEIN
+OK
 
-# 2026-12-07 · Reel 19:00 · Zwei Imbisse. Halb zwölf. · Video: reels/2026-12-07-mittag-imbiss/reel.mp4 · Caption: reels/2026-12-07-mittag-imbiss/caption.txt
-# Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.
+# Wird automatisch gepostet. STOP in die erste Zeile = nicht posten. Darunter kannst du Aenderungswuensche schreiben.
