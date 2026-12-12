@@ -1,0 +1,42 @@
+{
+ "size": "1080x1350",
+ "css": "",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:200px;margin-top:130px\">Reels ohne<br><em>Gesicht.</em></h1>\n<p style=\"margin-top:50px;font-size:50px\">7 Ideen für dein Geschäft. Nur das Handy, kein Auftritt vor der Kamera.</p>\n<div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">1</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Hände bei der Arbeit.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Handy über den Tisch, Kamera von oben. Schneiden, backen, schrauben, einpacken. Die Hände erzählen genug.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>So geht’s:</b> 15 Sekunden, ein Handgriff.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">2</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Zeitraffer.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Stell das Handy hin und lass es laufen. Eine Stunde Arbeit wird ein paar Sekunden Reel. Die Zeitraffer-Funktion hat fast jedes Handy.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>So geht’s:</b> Handy anlehnen, Start, vergessen.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">3</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Vorher, nachher.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Das Regal am Morgen und am Abend. Das Werkstück roh und fertig. Zwei Clips, ein Schnitt dazwischen.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>So geht’s:</b> Zweimal von derselben Stelle filmen.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">4</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Der Weg rein.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Von der Straße durch die Tür bis an die Theke, in einem Zug. So sieht jemand, wie es bei dir ist, bevor er da war.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>So geht’s:</b> Langsam gehen, Handy ruhig halten.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">5</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Eine Frage, eine Antwort.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Nimm eine Frage, die Kunden oft stellen. Die Frage als Text aufs Bild, dann die Antwort mit einem kurzen Clip.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>So geht’s:</b> „Was kostet …?“ „Das hier.“</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">6</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Ein Produkt, ganz nah.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Ein Kuchen, ein Schal, eine Schere. Ganz nah ran, langsam drehen oder vorbeischwenken. Mehr braucht es nicht.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>So geht’s:</b> Fenster-Licht, ein Ding im Bild.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">7</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Feierabend.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Licht aus, Schild umdrehen, Tür zu. Ein ruhiger Clip am Ende des Tages mit einem Satz dazu.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>So geht’s:</b> „Danke für heute. Morgen ab 9.“</p></div>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<h1 style=\"font-size:200px;margin-top:180px\">Speicher<br>dir <span class=\"f\">das.</span></h1>\n<p style=\"margin-top:60px;font-size:42px\">Hände. Zeitraffer. Vorher, nachher.<br>Der Weg rein. Frage und Antwort.<br>Ganz nah. Feierabend.</p>\n<div class=\"bottom\"><p style=\"font-size:34px\" class=\"muted\">Content, der den Daumen stoppt.</p></div>"
+  }
+ ]
+}
