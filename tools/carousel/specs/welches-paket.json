@@ -1,0 +1,34 @@
+{
+ "size": "1080x1350",
+ "css": "",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:200px;margin-top:130px\">Welches Paket<br>passt zu <em>dir?</em></h1>\n<p style=\"margin-top:50px;font-size:50px\">Vier Pakete. Jedes zahlst du einmal. Wisch durch und such dir deins aus.</p>\n<div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Einmal zahlen. Kein Abo.</span></p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"k\" style=\"font-size:70px;opacity:.7;margin-top:20px\">Wenn du …</p>\n<h2 style=\"font-size:118px;margin-top:10px\">erst mal sehen willst, wie das aussieht.</h2>\n<div style=\"margin-top:70px\"><span class=\"k f\" style=\"font-size:120px\">Prueba</span></div>\n<ul class=\"l\" style=\"margin-top:20px;font-size:44px\"><li><b>5</b>Posts mit fertiger Caption</li><li><b>5</b>Stories</li><li><b>1</b>Reel mit Sprecherstimme</li></ul>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:46px\"><b>149 € einmal.</b> Zum Ausprobieren, einmal pro Kunde.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p class=\"k\" style=\"font-size:70px;opacity:.7;margin-top:20px\">Wenn du …</p>\n<h2 style=\"font-size:118px;margin-top:10px\">ein paar Wochen Ruhe willst.</h2>\n<div style=\"margin-top:70px\"><span class=\"k f\" style=\"font-size:120px\">Chispita</span></div>\n<ul class=\"l\" style=\"margin-top:20px;font-size:44px\"><li><b>10</b>Posts mit fertiger Caption</li><li><b>10</b>Stories</li><li><b>1</b>Reel mit Sprecherstimme</li></ul>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:46px\"><b>349 € einmal.</b> Für den Anfang im neuen Jahr.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"k\" style=\"font-size:70px;opacity:.7;margin-top:20px\">Wenn du …</p>\n<h2 style=\"font-size:118px;margin-top:10px\">regelmäßig posten willst, mit Reels.</h2>\n<div style=\"margin-top:70px\"><span class=\"k f\" style=\"font-size:120px\">Chispa</span><span class=\"pill\" style=\"margin-left:22px;vertical-align:middle;font-size:32px;padding:10px 26px\">Unsere Empfehlung</span></div>\n<ul class=\"l\" style=\"margin-top:20px;font-size:44px\"><li><b>20</b>Posts mit fertiger Caption</li><li><b>20</b>Stories</li><li><b>3</b>Reels mit Sprecherstimme</li></ul>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:46px\"><b>699 € einmal.</b> Bei zwei Posts pro Woche rund zehn Wochen.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p class=\"k\" style=\"font-size:70px;opacity:.7;margin-top:20px\">Wenn du …</p>\n<h2 style=\"font-size:118px;margin-top:10px\">viel zu zeigen hast.</h2>\n<div style=\"margin-top:70px\"><span class=\"k f\" style=\"font-size:120px\">Chispazo</span></div>\n<ul class=\"l\" style=\"margin-top:20px;font-size:44px\"><li><b>50</b>Posts mit fertiger Caption</li><li><b>50</b>Stories</li><li><b>5</b>Reels mit Sprecherstimme</li></ul>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:46px\"><b>1.399 € einmal.</b> Für mehrere Angebote, ein Team, viele Ideen.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">So läuft <em>das.</em></h2>\n<ul class=\"l\" style=\"margin-top:50px;font-size:48px\"><li><b>1</b>Du wählst dein Paket.</li><li><b>2</b>Du beantwortest ein paar Fragen.</li><li><b>3</b>Du bekommst alles fertig.</li></ul>\n<p style=\"margin-top:50px;font-size:44px\">Alles über WhatsApp. In wenigen Werktagen.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Mit KI gemacht, von Menschen geprüft.</b></p></div>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<h1 style=\"font-size:190px;margin-top:180px\">Schreib uns<br>auf <span class=\"f\">WhatsApp.</span></h1>\n<p style=\"margin-top:60px;font-size:46px\">Link in der Bio. Ab 149 €.</p>\n<div class=\"bottom\"><p style=\"font-size:40px\">Einmal zahlen. Kein Abo.</p></div>"
+  }
+ ]
+}
