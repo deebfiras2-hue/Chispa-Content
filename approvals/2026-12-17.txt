@@ -1,0 +1,5 @@
+NEIN
+
+# 2026-12-17 · Karussell 12:00 · Profil-Check zwischen den Jahren · Bilder: posts/2026-12-17-profil-check/ · Caption: posts/2026-12-17-profil-check/caption.txt
+# Reel 19:00 fehlt noch (ElevenLabs-Zahlung offen, siehe plan/WEEK-2026-W51.md).
+# Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.

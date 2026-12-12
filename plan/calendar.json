@@ -430,6 +430,73 @@
      "caption_file": "reels/2026-12-13-wer-macht-das/caption.txt"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "id": "2026-12-15-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Reels ohne Gesicht. 7 Ideen",
+     "images": [
+      "posts/2026-12-15-reels-ohne-gesicht/1.jpg",
+      "posts/2026-12-15-reels-ohne-gesicht/2.jpg",
+      "posts/2026-12-15-reels-ohne-gesicht/3.jpg",
+      "posts/2026-12-15-reels-ohne-gesicht/4.jpg",
+      "posts/2026-12-15-reels-ohne-gesicht/5.jpg",
+      "posts/2026-12-15-reels-ohne-gesicht/6.jpg",
+      "posts/2026-12-15-reels-ohne-gesicht/7.jpg",
+      "posts/2026-12-15-reels-ohne-gesicht/8.jpg",
+      "posts/2026-12-15-reels-ohne-gesicht/9.jpg"
+     ],
+     "caption_file": "posts/2026-12-15-reels-ohne-gesicht/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "id": "2026-12-17-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Profil-Check zwischen den Jahren",
+     "images": [
+      "posts/2026-12-17-profil-check/1.jpg",
+      "posts/2026-12-17-profil-check/2.jpg",
+      "posts/2026-12-17-profil-check/3.jpg",
+      "posts/2026-12-17-profil-check/4.jpg",
+      "posts/2026-12-17-profil-check/5.jpg",
+      "posts/2026-12-17-profil-check/6.jpg",
+      "posts/2026-12-17-profil-check/7.jpg",
+      "posts/2026-12-17-profil-check/8.jpg",
+      "posts/2026-12-17-profil-check/9.jpg"
+     ],
+     "caption_file": "posts/2026-12-17-profil-check/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "id": "2026-12-20-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Welches Paket passt zu dir?",
+     "images": [
+      "posts/2026-12-20-welches-paket/1.jpg",
+      "posts/2026-12-20-welches-paket/2.jpg",
+      "posts/2026-12-20-welches-paket/3.jpg",
+      "posts/2026-12-20-welches-paket/4.jpg",
+      "posts/2026-12-20-welches-paket/5.jpg",
+      "posts/2026-12-20-welches-paket/6.jpg",
+      "posts/2026-12-20-welches-paket/7.jpg"
+     ],
+     "caption_file": "posts/2026-12-20-welches-paket/caption.txt"
+    }
+   ]
   }
  ]
 }

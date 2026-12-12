@@ -1,0 +1,5 @@
+NEIN
+
+# 2026-12-20 · Karussell 12:00 · Welches Paket passt zu dir? · Bilder: posts/2026-12-20-welches-paket/ · Caption: posts/2026-12-20-welches-paket/caption.txt
+# Reel 19:00 fehlt noch (ElevenLabs-Zahlung offen, siehe plan/WEEK-2026-W51.md).
+# Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.

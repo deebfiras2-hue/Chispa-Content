@@ -2,6 +2,35 @@
 
 Updated every Saturday by the content routine. Numbers from the Instagram Graph API (`like_count`, `comments_count`). The token has **no insights permission** (error #10 on `/insights`), so reach, views, watch time, saves and shares are not available yet. Ask the owner to add `instagram_manage_insights` to the app/token; until then, read the numbers in the Instagram app.
 
+## 2026-12-12 (run for W51)
+
+Insights still blocked (error #10, `instagram_manage_insights` missing), so only likes/comments. Pulled 2026-12-12 09:00 UTC.
+
+| Posted | Item | Style | Industry | Hook | Likes | Comments |
+|---|---|---|---|---|---|---|
+| 23.11 | Reel „Dein Schaufenster ist heute sechs Zoll groß“ | 3D (phone, street) | Laden | Statement + 3 Dinge | 2 | 1 |
+| 24.11 | Reel „Zwei Friseure“ | LINEART A-vs-B | Friseur | Two shops, same street | 0 | 1 |
+| 26.11 | Carousel „5 Post-Ideen für dein Kosmetikstudio“ | Graphic list | Kosmetik | Number list | 0 | 0 |
+| 27.11 | Reel „Café vorher und nachher“ (Beispiel) | 3D tiles + chat | Café | Before/after | 1 | 0 |
+| 30.11 | Reel „Ein Angebot statt zehn“ | 3D tags | Kosmetik | Statement | 1 | 0 |
+| 01.12 | Carousel „Dein Dezember in 7 Posts“ | Graphic list | alle | Number list | 0 | 0 |
+| 01.12 | Reel „Zwei Bäckereien“ | LINEART A-vs-B | Bäckerei | Two shops + question | 1 | 0 |
+| 03.12 | Carousel „Die Caption in 3 Sätzen“ | Graphic how-to | alle | Template | 0 | 0 |
+| 06.12 | Reel „Ab Januar mach ich das“ (OFFER) | KINETIC + 3D tags | alle | Owner's excuse | 0 | 0 |
+| 07.12 | Reel „Zwei Imbisse. Halb zwölf.“ | LINEART A-vs-B | Imbiss | Two shops + question | 0 | 1 |
+| 08.12 | Carousel „Eine Woche Stories“ | Graphic week plan | alle | 7 ideas, save prompt | 0 | 1 |
+| 08.12 | Reel „Morgen, 15 Uhr: frei.“ | 3D phone | Kosmetik | Scene (cancellation) | 0 | 1 |
+| 09.12 | Reel „Was hast du dieses Jahr gebaut?“ | KINETIC | Handwerk | Question | 1 | 0 |
+| 10.12 | Carousel „Bessere Fotos mit dem Handy“ | Graphic rules | alle | 6 rules | 0 | 0 |
+| 10.12 | Reel „Was fragen wir dich?“ (PROOF) | 3D process | Friseur | Question | 0 | 0 |
+| 11.12 | Reel „Zehn Leute. Ein Tisch.“ | LINEART A-vs-B | Café | December scene + „Wer bekommt die Feier?“ | 2 | 1 |
+
+**What it says (still tiny numbers, read as hints):**
+- The two best items ever (2 likes + 1 comment each) are a concrete scene the owner knows plus a question: „Schaufenster“ (3D) and „Zehn Leute. Ein Tisch.“ (LINEART, December). The style matters less than the scene: LINEART A-vs-B has now caught up with 3D. → W51 keeps 2 LINEART A-vs-B reels, each with a concrete moment and a question („Welches Studio würdest du ausprobieren?“, „Wo fühlt sie sich schon ein bisschen zuhause?“).
+- Comments come on reels that open with a real situation (Imbiss at 11:30, a cancelled appointment, a Weihnachtsfeier). Reels that open with an abstract statement or our offer get none. → Every W51 value reel opens on a moment (a customer tags you, someone finds your profile for the first time, closed between the years).
+- First carousel comment: „Eine Woche Stories“ (a practical plan). Lists of rules got none. → W51 carousels are checklists/idea lists you use right away (Reels ohne Gesicht, Profil-Check zwischen den Jahren) plus one clear package chooser.
+- Offer and proof reels: 0 engagement so far, as expected on a new account; keep them at 1 each.
+
 ## 2026-12-05 (run for W50)
 
 | Posted | Item | Style | Industry | Hook | Likes | Comments |
