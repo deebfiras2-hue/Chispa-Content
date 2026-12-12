@@ -1,0 +1,42 @@
+{
+ "size": "1080x1350",
+ "css": "",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:180px;margin-top:110px\">Profil-Check<br>zwischen den<br><em>Jahren.</em></h1>\n<p style=\"margin-top:50px;font-size:50px\">7 Punkte für einen ruhigen Nachmittag. Danach sieht dein Profil auch im Januar ordentlich aus.</p>\n<div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">1</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Profilbild.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Dein Logo oder dein Laden, gut lesbar auch ganz klein. Schau es dir einmal in Briefmarkengröße an.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Check:</b> Erkennt man dich sofort?</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">2</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Name.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Neben deinem Namen darf stehen, was du machst und wo. Zum Beispiel „Salon Mia · Friseur in Köln“. Dieses Feld wird bei der Suche gelesen.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Check:</b> Steht da Branche und Ort?</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">3</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Bio.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Drei kurze Zeilen. Was es bei dir gibt, wo du bist, wann du offen hast. Mehr braucht die Bio nicht.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Check:</b> Was, wo, wann.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">4</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Link.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Tipp deinen eigenen Link einmal an. Führt er dahin, wo er hin soll? Termin, Speisekarte, WhatsApp?</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Check:</b> Selbst einmal draufgetippt?</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">5</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Highlights.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Alte Aktionen raus. Rein kommen Preise, Zeiten und wie man bucht. Ein einfaches Titelbild pro Highlight reicht.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Check:</b> Nichts mehr vom Sommer?</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">6</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Angepinnt.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Bis zu drei Posts bleiben oben im Profil. Wer du bist, deine Preise, wie man dich findet.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Check:</b> Was sieht man zuerst?</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div class=\"k f\" style=\"font-size:280px;line-height:.9;margin-top:30px\">7</div>\n<h2 style=\"margin-top:36px;font-size:150px\">Kontakt.</h2>\n<p style=\"margin-top:46px;font-size:50px;max-width:900px\">Telefon, WhatsApp oder E-Mail als Knopf im Profil. So, wie du wirklich erreichbar bist.</p>\n<div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Check:</b> Funktioniert der Knopf?</p></div>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<h1 style=\"font-size:200px;margin-top:180px\">Speicher<br>dir <span class=\"f\">das.</span></h1>\n<p style=\"margin-top:60px;font-size:42px\">Profilbild. Name. Bio. Link.<br>Highlights. Angepinnt. Kontakt.</p>\n<div class=\"bottom\"><p style=\"font-size:34px\" class=\"muted\">Content, der den Daumen stoppt.</p></div>"
+  }
+ ]
+}
