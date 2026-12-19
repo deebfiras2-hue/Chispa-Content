@@ -1,0 +1,355 @@
+{
+ "id": "markiert-danke",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "markiert-danke/voice.mp3",
+  "words": "markiert-danke/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 45
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Sie hat dich markiert.",
+   "titleSize": 96,
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "N E U E   N Ä G E L"
+    },
+    {
+     "at": "w7",
+     "text": "@ D E I N S T U D I O"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "woman",
+     "x": 380,
+     "y": 1150,
+     "s": 2.6,
+     "at": 0.05,
+     "dd": 0.7,
+     "params": {
+      "pose": "phone"
+     }
+    },
+    {
+     "kind": "phone",
+     "x": 700,
+     "y": 720,
+     "s": 2.6,
+     "at": "w1",
+     "dd": 0.6,
+     "params": {
+      "screen": "post"
+     },
+     "keys": [
+      {
+       "at": "w7",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w10",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Zwei Kosmetikstudios.",
+   "titleSize": 96,
+   "labels": [
+    {
+     "at": 0,
+     "text": "G L E I C H E   S T R A S S E"
+    },
+    {
+     "at": "w14",
+     "text": "N R .   1   M A C H T   N I C H T S"
+    },
+    {
+     "at": "w22",
+     "text": "N R .   2   T E I L T   E S"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 290,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "KOSMETIK"
+     },
+     "at": 0.1,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w19",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "storefront",
+     "x": 790,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "KOSMETIK"
+     },
+     "at": 0.4,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w24",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "kind": "phone",
+     "x": 290,
+     "y": 640,
+     "s": 1.8,
+     "at": "w15",
+     "dd": 0.6,
+     "params": {
+      "screen": "blank"
+     }
+    },
+    {
+     "type": "text",
+     "text": "GESEHEN",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 290,
+     "y": 765,
+     "width": 260,
+     "at": "w17",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "kind": "phone",
+     "x": 790,
+     "y": 640,
+     "s": 1.8,
+     "at": "w22",
+     "dd": 0.6,
+     "params": {
+      "screen": "post"
+     }
+    },
+    {
+     "type": "text",
+     "text": "DANKE DIR!",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 765,
+     "width": 320,
+     "at": "w30",
+     "anim": "fade",
+     "dd": 0.25,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w35",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Welches Studio?",
+   "titleSize": 120,
+   "label": "G L E I C H E   S T R A S S E",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "KOSMETIK"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w36",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "storefront",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "KOSMETIK"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w37",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "at": 0.1,
+     "dd": 0.4,
+     "keys": [
+      {
+       "at": "w37",
+       "dur": 1.2,
+       "x": 720,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w40",
+   "transition": "fade",
+   "lines": [
+    {
+     "text": "Wenn dich jemand markiert,",
+     "fromWord": 40,
+     "size": 80,
+     "y": 380
+    },
+    {
+     "text": "teil es.",
+     "fromWord": 44,
+     "accent": [
+      "es."
+     ],
+     "size": 150,
+     "y": 530
+    },
+    {
+     "text": "In der Nachricht auf: „Zu deiner Story hinzufügen“ tippen.",
+     "fromWord": 46,
+     "font": "text",
+     "size": 46,
+     "y": 790
+    },
+    {
+     "text": "Ein Satz dazu, fertig.",
+     "fromWord": 55,
+     "font": "text",
+     "size": 46,
+     "y": 950
+    }
+   ],
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 1230,
+     "s": 2.2,
+     "at": 0.3,
+     "dd": 0.7,
+     "params": {
+      "screen": "post"
+     }
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w59",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 59,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Kosmetik-",
+       "size": 240,
+       "fromWord": 61
+      }
+     ]
+    },
+    {
+     "fromWord": 63,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "mit zufriedenen",
+       "size": 230
+      },
+      {
+       "text": "Kundinnen.",
+       "size": 270,
+       "fromWord": 65,
+       "accent": [
+        "Kundinnen."
+       ]
+      }
+     ]
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "type": "la-end",
+   "start": "w66",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 66,
+   "outro": "Chispa!",
+   "outroWord": 71
+  }
+ ]
+}
