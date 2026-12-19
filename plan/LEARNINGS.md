@@ -2,6 +2,35 @@
 
 Updated every Saturday by the content routine. Numbers from the Instagram Graph API (`like_count`, `comments_count`). The token has **no insights permission** (error #10 on `/insights`), so reach, views, watch time, saves and shares are not available yet. Ask the owner to add `instagram_manage_insights` to the app/token; until then, read the numbers in the Instagram app.
 
+## 2026-12-19 (run for W52)
+
+Insights still blocked (error #10, `instagram_manage_insights` missing), so only likes/comments. Pulled 2026-12-19 09:00 UTC. The W51 reels were never made (ElevenLabs payment), so 14.–19.12. only had carousels.
+
+| Posted | Item | Style | Industry | Hook | Likes | Comments |
+|---|---|---|---|---|---|---|
+| 23.11 | Reel „Dein Schaufenster ist heute sechs Zoll groß“ | 3D | Laden | Statement + 3 Dinge | 2 | 1 |
+| 24.11 | Reel „Zwei Friseure“ | LINEART A-vs-B | Friseur | Two shops | 0 | 1 |
+| 27.11 | Reel „Café vorher und nachher“ | 3D tiles + chat | Café | Before/after | 1 | 0 |
+| 30.11 | Reel „Ein Angebot statt zehn“ | 3D tags | Kosmetik | Statement | 1 | 0 |
+| 01.12 | Reel „Zwei Bäckereien“ | LINEART A-vs-B | Bäckerei | Two shops + question | 1 | 0 |
+| 06.12 | Reel „Ab Januar mach ich das“ (OFFER) | KINETIC + 3D tags | alle | Owner's excuse | 0 | 0 |
+| 07.12 | Reel „Zwei Imbisse. Halb zwölf.“ | LINEART A-vs-B | Imbiss | Two shops + question | 0 | 1 |
+| 08.12 | Carousel „Eine Woche Stories“ | Graphic week plan | alle | 7 ideas | 0 | 1 |
+| 08.12 | Reel „Morgen, 15 Uhr: frei.“ | 3D phone | Kosmetik | Scene | 0 | 1 |
+| 09.12 | Reel „Was hast du dieses Jahr gebaut?“ | KINETIC | Handwerk | Question | 1 | 0 |
+| 10.12 | Reel „Was fragen wir dich?“ (PROOF) | 3D process | Friseur | Question | 0 | 0 |
+| 11.12 | Reel „Zehn Leute. Ein Tisch.“ | LINEART A-vs-B | Café | December scene + question | **3** | 1 |
+| 12.12 | Reel „Jeden Tag die gleiche Frage?“ | 3D phone | Barbier | Everyday scene + question | **2** | 0 |
+| 13.12 | Reel „Wer schreibt die Texte?“ | – | alle | About us | 0 | 0 |
+| 13.12 / 15.12 / 17.12 | Carousels Imbiss-Beispiel, Reels ohne Gesicht, Profil-Check | Graphic | – | Lists | 0 | 0 |
+| other carousels (26.11, 01.12, 03.12, 10.12) | | | | | 0 | 0 |
+
+**What it says (tiny numbers, hints only):**
+- Best ever is now „Zehn Leute. Ein Tisch.“ (3 likes, 1 comment): a December moment the owner knows plus an A-vs-B question. Second „Jeden Tag die gleiche Frage?“ (2 likes): an everyday annoyance. Both open on a scene, not on us. → W52 value reels all open on a moment (a customer tags you, someone finds your profile, closed between the years, a new customer picks a salon, the last post of the year).
+- Reels about us (proof/offer/„Wer schreibt die Texte?“) stay at 0. Keep them at 1 each per week, as the strategy says; make the proof concrete (one photo → three pieces).
+- Carousels: 0 likes on 11 of 12; the only comment is on a practical plan. Likes are the wrong measure for carousels (saves are invisible without insights). → W52 carousels are plans you use right away (Januar in 8 Posts, 7 Fotos fürs Jahr) plus one Beispiel.
+- Style: LINEART A-vs-B and 3D phone both produced a top item; KINETIC and process are flat. Keep the rotation, put the strongest scenes in LINEART/3D.
+
 ## 2026-12-12 (run for W51)
 
 Insights still blocked (error #10, `instagram_manage_insights` missing), so only likes/comments. Pulled 2026-12-12 09:00 UTC.
