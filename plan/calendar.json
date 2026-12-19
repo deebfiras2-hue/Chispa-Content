@@ -576,6 +576,15 @@
       "posts/2026-12-24-fotos-fuers-jahr/9.jpg"
      ],
      "caption_file": "posts/2026-12-24-fotos-fuers-jahr/caption.txt"
+    },
+    {
+     "id": "2026-12-24-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Ein Foto. Was wird daraus?",
+     "video": "reels/2026-12-24-ein-foto/reel.mp4",
+     "cover": "reels/2026-12-24-ein-foto/cover.jpg",
+     "caption_file": "reels/2026-12-24-ein-foto/caption.txt"
     }
    ]
   },

@@ -1,4 +1,5 @@
 NEIN
 
 # 2026-12-24 · Karussell 12:00 · 7 Fotos für dein ganzes Jahr · Bilder: posts/2026-12-24-fotos-fuers-jahr/ · Caption: posts/2026-12-24-fotos-fuers-jahr/caption.txt
+# 2026-12-24 · Reel 19:00 · Ein Foto. Was wird daraus? · Video: reels/2026-12-24-ein-foto/reel.mp4 · Caption: reels/2026-12-24-ein-foto/caption.txt
 # Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.

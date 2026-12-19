@@ -1,0 +1,318 @@
+{
+ "id": "ein-foto",
+ "theme": "chispa",
+ "mode": "3d",
+ "voice": {
+  "src": "ein-foto/voice.mp3",
+  "words": "ein-foto/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 45
+ },
+ "scenes": [
+  {
+   "type": "3d-phone",
+   "start": 0,
+   "titleIn": 0,
+   "narration": false,
+   "title": "Ein Foto. Was wird daraus?",
+   "titleY": 300,
+   "titleSize": 104,
+   "labels": [
+    {
+     "at": 0,
+     "text": "V O M   H A N D Y"
+    },
+    {
+     "at": "w8",
+     "text": "E I N   B L U M E N L A D E N"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.3,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "chat",
+     "name": "Blumen Beispiel",
+     "messages": [
+      {
+       "from": "them",
+       "text": "Foto · Winterstrauß",
+       "at": 0.4
+      },
+      {
+       "from": "them",
+       "text": "Heute bis 18 Uhr im Laden!",
+       "at": "w17"
+      }
+     ]
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": -1.0,
+     "y": -0.6
+    },
+    {
+     "at": 0,
+     "dur": 1.6,
+     "ry": -0.2,
+     "ease": "out"
+    },
+    {
+     "at": "w12",
+     "dur": 1.0,
+     "ry": 0.15
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 16,
+     "ty": 0.2
+    },
+    {
+     "at": "w12",
+     "dur": 1.5,
+     "dist": 12.5,
+     "ty": 0.3
+    }
+   ]
+  },
+  {
+   "type": "3d-phone",
+   "start": "w20",
+   "transition": "fade",
+   "title": "Daraus wird:",
+   "titleY": 300,
+   "titleSize": 130,
+   "labels": [
+    {
+     "at": 0,
+     "text": "0 1   E I N   P O S T"
+    },
+    {
+     "at": "w27",
+     "text": "0 2   E I N E   S T O R Y"
+    },
+    {
+     "at": "w36",
+     "text": "0 3   D A S   D E T A I L"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.2,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "post",
+     "name": "blumen.beispiel",
+     "motif": "text:Winter|strauß",
+     "caption": "Frisch gebunden: unser Winterstrauß. Heute im Laden."
+    },
+    {
+     "at": "w27",
+     "kind": "post",
+     "name": "blumen.beispiel",
+     "motif": "text:Heute|bis 18 Uhr",
+     "caption": "Story, hochkant: ein Satz und die Uhrzeit."
+    },
+    {
+     "at": "w36",
+     "kind": "post",
+     "name": "blumen.beispiel",
+     "motif": "text:Ganz|nah",
+     "caption": "Zweige, Beeren, Schleife. Das Detail."
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": 0.9
+    },
+    {
+     "at": 0,
+     "dur": 1.3,
+     "ry": -0.16,
+     "ease": "out"
+    },
+    {
+     "at": "w27-0.2",
+     "dur": 0.6,
+     "ry": 0.12
+    },
+    {
+     "at": "w36-0.2",
+     "dur": 0.6,
+     "ry": -0.1
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 17
+    },
+    {
+     "at": "w21",
+     "dur": 1.2,
+     "dist": 12,
+     "ty": 0.5
+    },
+    {
+     "at": "w36",
+     "dur": 1.0,
+     "dist": 12.5,
+     "ty": 0.2
+    }
+   ]
+  },
+  {
+   "type": "3d-text",
+   "start": "w44",
+   "transition": "fade",
+   "narration": false,
+   "lines": [
+    {
+     "text": "Mit KI gemacht,",
+     "fromWord": 44,
+     "size": 0.48,
+     "y": 0.5
+    },
+    {
+     "text": "von Menschen geprüft.",
+     "fromWord": 47,
+     "size": 0.48,
+     "y": -0.5,
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 12
+    },
+    {
+     "at": 0,
+     "dur": 3,
+     "dist": 10.5
+    }
+   ]
+  },
+  {
+   "type": "3d-text",
+   "start": "w50",
+   "transition": "fade",
+   "narration": false,
+   "lines": [
+    {
+     "text": "Du lädst hoch,",
+     "fromWord": 50,
+     "size": 0.5,
+     "y": 0.5
+    },
+    {
+     "text": "wann du willst.",
+     "fromWord": 53,
+     "size": 0.5,
+     "y": -0.5,
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 12
+    },
+    {
+     "at": 0,
+     "dur": 3,
+     "dist": 10.5
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w56",
+   "bg": "petrol",
+   "meta": "CHISPA STUDIO",
+   "beats": [
+    {
+     "fromWord": 56,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Schreib uns",
+       "size": 250
+      },
+      {
+       "text": "auf WhatsApp.",
+       "size": 250,
+       "fromWord": 58,
+       "accent": [
+        "WhatsApp."
+       ]
+      }
+     ]
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "type": "la-end",
+   "start": "w60",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 60,
+   "outro": "Chispa!",
+   "outroWord": 65
+  }
+ ]
+}
