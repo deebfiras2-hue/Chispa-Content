@@ -541,6 +541,28 @@
      "caption_file": "posts/2026-12-24-fotos-fuers-jahr/caption.txt"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "id": "2026-12-27-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Drei Fotos. Ein Januar. (Beispiel)",
+     "images": [
+      "posts/2026-12-27-beispiel-cafe/1.jpg",
+      "posts/2026-12-27-beispiel-cafe/2.jpg",
+      "posts/2026-12-27-beispiel-cafe/3.jpg",
+      "posts/2026-12-27-beispiel-cafe/4.jpg",
+      "posts/2026-12-27-beispiel-cafe/5.jpg",
+      "posts/2026-12-27-beispiel-cafe/6.jpg",
+      "posts/2026-12-27-beispiel-cafe/7.jpg",
+      "posts/2026-12-27-beispiel-cafe/8.jpg"
+     ],
+     "caption_file": "posts/2026-12-27-beispiel-cafe/caption.txt"
+    }
+   ]
   }
  ]
 }
