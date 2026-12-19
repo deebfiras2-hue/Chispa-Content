@@ -612,6 +612,15 @@
       "posts/2026-12-27-beispiel-cafe/8.jpg"
      ],
      "caption_file": "posts/2026-12-27-beispiel-cafe/caption.txt"
+    },
+    {
+     "id": "2026-12-27-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Dein letzter Post im Jahr.",
+     "video": "reels/2026-12-27-danke-post/reel.mp4",
+     "cover": "reels/2026-12-27-danke-post/cover.jpg",
+     "caption_file": "reels/2026-12-27-danke-post/caption.txt"
     }
    ]
   }

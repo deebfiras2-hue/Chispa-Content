@@ -1,4 +1,5 @@
 NEIN
 
 # 2026-12-27 · Karussell 12:00 · Drei Fotos. Ein Januar. (Beispiel) · Bilder: posts/2026-12-27-beispiel-cafe/ · Caption: posts/2026-12-27-beispiel-cafe/caption.txt
+# 2026-12-27 · Reel 19:00 · Dein letzter Post im Jahr. · Video: reels/2026-12-27-danke-post/reel.mp4 · Caption: reels/2026-12-27-danke-post/caption.txt
 # Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.
