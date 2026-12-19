@@ -566,6 +566,20 @@
    ]
   },
   {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "id": "2026-12-25-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zu wem geht sie?",
+     "video": "reels/2026-12-25-team-zeigen/reel.mp4",
+     "cover": "reels/2026-12-25-team-zeigen/cover.jpg",
+     "caption_file": "reels/2026-12-25-team-zeigen/caption.txt"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "items": [
     {

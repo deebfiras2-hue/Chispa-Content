@@ -1,0 +1,351 @@
+{
+ "id": "team-zeigen",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "team-zeigen/voice.mp3",
+  "words": "team-zeigen/words.json"
+ },
+ "music": {
+  "src": "music/curious-2.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 40
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Zu wem geht sie?",
+   "titleSize": 104,
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "S I E   S U C H T   E I N E N   F R I S E U R"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 1150,
+     "s": 2.6,
+     "at": 0.05,
+     "dd": 0.7,
+     "params": {
+      "pose": "phone"
+     }
+    },
+    {
+     "kind": "question",
+     "x": 540,
+     "y": 700,
+     "s": 2.0,
+     "at": "w6",
+     "dd": 0.5,
+     "accent": true
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w11",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Zwei Salons.",
+   "titleSize": 110,
+   "labels": [
+    {
+     "at": 0,
+     "text": "G L E I C H E   S T R A S S E"
+    },
+    {
+     "at": "w15",
+     "text": "N R .   1   N U R   D A S   L O G O"
+    },
+    {
+     "at": "w22",
+     "text": "N R .   2   D I E   L E U T E"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "barbershop",
+     "x": 290,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "FRISEUR"
+     },
+     "at": 0.1,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w21",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "barbershop",
+     "x": 790,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "FRISEUR"
+     },
+     "at": 0.4,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w29",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NUR LOGO",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 290,
+     "y": 700,
+     "width": 280,
+     "at": "w19",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "LENA · LOCKEN",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 640,
+     "width": 360,
+     "at": "w29",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "MURAT · KURZ",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 720,
+     "width": 360,
+     "at": "w34",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w38",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Wo fühlt sie sich zuhause?",
+   "titleSize": 92,
+   "label": "G L E I C H E   S T R A S S E",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "barbershop",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "FRISEUR"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w39",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "barbershop",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "FRISEUR"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w41",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "at": 0.1,
+     "dd": 0.4,
+     "keys": [
+      {
+       "at": "w41",
+       "dur": 1.2,
+       "x": 720,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w46",
+   "transition": "fade",
+   "lines": [
+    {
+     "text": "Stell dein Team vor.",
+     "fromWord": 46,
+     "accent": [
+      "Team"
+     ],
+     "size": 130,
+     "y": 420
+    },
+    {
+     "text": "Eine Person pro Post:",
+     "fromWord": 50,
+     "font": "text",
+     "size": 50,
+     "y": 600
+    },
+    {
+     "text": "der Name, was sie am liebsten macht, ein Foto von ihrer Arbeit.",
+     "fromWord": 54,
+     "font": "text",
+     "size": 46,
+     "y": 720
+    },
+    {
+     "text": "Frag vorher, ob sie mitmachen will.",
+     "fromWord": 66,
+     "font": "text",
+     "size": 46,
+     "y": 900
+    }
+   ],
+   "items": [
+    {
+     "type": "line",
+     "from": [
+      150,
+      1250
+     ],
+     "to": 930,
+     "at": 0.2,
+     "dd": 0.7,
+     "sfx": false
+    },
+    {
+     "kind": "scissors",
+     "x": 440,
+     "y": 1150,
+     "s": 2.0,
+     "at": 0.3,
+     "dd": 0.6
+    },
+    {
+     "kind": "comb",
+     "x": 640,
+     "y": 1150,
+     "s": 2.0,
+     "at": 0.5,
+     "dd": 0.6,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w72",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 72,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Salon",
+       "size": 240,
+       "fromWord": 74
+      }
+     ]
+    },
+    {
+     "fromWord": 76,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "mit einem",
+       "size": 230
+      },
+      {
+       "text": "tollen Team.",
+       "size": 270,
+       "fromWord": 78,
+       "accent": [
+        "Team."
+       ]
+      }
+     ]
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "type": "la-end",
+   "start": "w80",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 80,
+   "outro": "Chispa!",
+   "outroWord": 85
+  }
+ ]
+}
