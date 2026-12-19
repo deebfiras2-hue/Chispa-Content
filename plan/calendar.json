@@ -518,6 +518,29 @@
      "caption_file": "posts/2026-12-22-januar-8-posts/caption.txt"
     }
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "id": "2026-12-24-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "7 Fotos für dein ganzes Jahr",
+     "images": [
+      "posts/2026-12-24-fotos-fuers-jahr/1.jpg",
+      "posts/2026-12-24-fotos-fuers-jahr/2.jpg",
+      "posts/2026-12-24-fotos-fuers-jahr/3.jpg",
+      "posts/2026-12-24-fotos-fuers-jahr/4.jpg",
+      "posts/2026-12-24-fotos-fuers-jahr/5.jpg",
+      "posts/2026-12-24-fotos-fuers-jahr/6.jpg",
+      "posts/2026-12-24-fotos-fuers-jahr/7.jpg",
+      "posts/2026-12-24-fotos-fuers-jahr/8.jpg",
+      "posts/2026-12-24-fotos-fuers-jahr/9.jpg"
+     ],
+     "caption_file": "posts/2026-12-24-fotos-fuers-jahr/caption.txt"
+    }
+   ]
   }
  ]
 }
