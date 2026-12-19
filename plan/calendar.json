@@ -580,6 +580,20 @@
    ]
   },
   {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "id": "2026-12-26-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Wie lange reichen 20 Posts?",
+     "video": "reels/2026-12-26-zwanzig-posts/reel.mp4",
+     "cover": "reels/2026-12-26-zwanzig-posts/cover.jpg",
+     "caption_file": "reels/2026-12-26-zwanzig-posts/caption.txt"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "items": [
     {

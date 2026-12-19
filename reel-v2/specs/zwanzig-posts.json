@@ -1,0 +1,350 @@
+{
+ "id": "zwanzig-posts",
+ "theme": "chispa",
+ "mode": "kinetic",
+ "voice": {
+  "src": "zwanzig-posts/voice.mp3",
+  "words": "zwanzig-posts/words.json"
+ },
+ "music": {
+  "src": "music/uplifting-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 20
+ },
+ "scenes": [
+  {
+   "type": "kin-words",
+   "start": 0,
+   "bg": "nebel",
+   "meta": "RECHNE MIT",
+   "beats": [
+    {
+     "at": -0.8,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Wie lange",
+       "size": 250,
+       "at": -0.8
+      },
+      {
+       "text": "reichen",
+       "size": 250,
+       "at": -0.7
+      },
+      {
+       "text": "20 Posts?",
+       "size": 340,
+       "at": -0.6,
+       "accent": [
+        "20"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 5,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Rechne",
+       "size": 300
+      },
+      {
+       "text": "mal mit.",
+       "size": 300,
+       "fromWord": 6,
+       "accent": [
+        "mit."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 8,
+     "anim": "stack",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "2 Posts",
+       "size": 320,
+       "accent": [
+        "2"
+       ]
+      },
+      {
+       "text": "pro Woche.",
+       "size": 240,
+       "fromWord": 10
+      }
+     ],
+     "bg": "tinte"
+    },
+    {
+     "fromWord": 12,
+     "anim": "snap",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Das sind",
+       "size": 220
+      },
+      {
+       "text": "10 Wochen.",
+       "size": 340,
+       "fromWord": 14,
+       "accent": [
+        "10"
+       ]
+      }
+     ],
+     "bg": "petrol"
+    },
+    {
+     "fromWord": 16,
+     "anim": "slide",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Von Januar",
+       "size": 260
+      },
+      {
+       "text": "bis in den März.",
+       "size": 230,
+       "fromWord": 18,
+       "accent": [
+        "März."
+       ]
+      }
+     ],
+     "bg": "nebel"
+    }
+   ]
+  },
+  {
+   "type": "3d-tags",
+   "start": "w22",
+   "transition": "fade",
+   "title": "Chispa.",
+   "titleY": 300,
+   "titleSize": 150,
+   "labels": [
+    {
+     "at": 0,
+     "text": "U N S E R E   E M P F E H L U N G"
+    }
+   ],
+   "tags": [
+    {
+     "kind": "tag",
+     "at": "w36",
+     "x": 0,
+     "text": "699 €",
+     "sub": "CHISPA · EINMAL",
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 17,
+     "az": -10,
+     "el": 14,
+     "ty": -1.35
+    },
+    {
+     "at": 0,
+     "dur": 12,
+     "dist": 15,
+     "az": 6,
+     "el": 10,
+     "ty": -1.3
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "20 POSTS",
+     "font": "mono",
+     "size": 26,
+     "spacing": 2,
+     "box": true,
+     "x": 540,
+     "y": 560,
+     "width": 420,
+     "at": "w25",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "20 STORIES",
+     "font": "mono",
+     "size": 26,
+     "spacing": 2,
+     "box": true,
+     "x": 540,
+     "y": 620,
+     "width": 420,
+     "at": "w27",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "3 REELS",
+     "font": "mono",
+     "size": 26,
+     "spacing": 2,
+     "box": true,
+     "x": 540,
+     "y": 680,
+     "width": 420,
+     "at": "w29",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "JEDER POST MIT FERTIGER CAPTION",
+     "font": "mono",
+     "size": 24,
+     "spacing": 1,
+     "box": true,
+     "x": 540,
+     "y": 740,
+     "width": 620,
+     "at": "w31",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w39",
+   "bg": "tinte",
+   "meta": "ZUM VERGLEICH",
+   "beats": [
+    {
+     "fromWord": 39,
+     "anim": "mask",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Viele Agenturen:",
+       "size": 210
+      },
+      {
+       "text": "ungefähr",
+       "size": 200,
+       "fromWord": 43,
+       "color": "muted"
+      },
+      {
+       "text": "ein Monat.",
+       "size": 300,
+       "fromWord": 45
+      }
+     ]
+    },
+    {
+     "fromWord": 47,
+     "anim": "snap",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Kein Abo.",
+       "size": 360,
+       "accent": [
+        "Abo."
+       ]
+      }
+     ],
+     "bg": "petrol"
+    },
+    {
+     "fromWord": 49,
+     "anim": "stack",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Du beantwortest",
+       "size": 210
+      },
+      {
+       "text": "ein paar Fragen.",
+       "size": 210,
+       "fromWord": 51
+      },
+      {
+       "text": "Wir machen",
+       "size": 240,
+       "fromWord": 54
+      },
+      {
+       "text": "den Rest.",
+       "size": 290,
+       "fromWord": 56,
+       "accent": [
+        "Rest."
+       ]
+      }
+     ],
+     "bg": "nebel"
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "type": "kin-words",
+   "start": "w58",
+   "bg": "petrol",
+   "meta": "CHISPA STUDIO",
+   "beats": [
+    {
+     "fromWord": 58,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Schreib uns",
+       "size": 250
+      },
+      {
+       "text": "auf WhatsApp.",
+       "size": 250,
+       "fromWord": 60,
+       "accent": [
+        "WhatsApp."
+       ]
+      }
+     ]
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "type": "la-end",
+   "start": "w62",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 62,
+   "outro": "Chispa!",
+   "outroWord": 67
+  }
+ ]
+}
