@@ -1,0 +1,285 @@
+{
+ "id": "vorplanen",
+ "theme": "chispa",
+ "mode": "kinetic",
+ "voice": {
+  "src": "vorplanen/voice.mp3",
+  "words": "vorplanen/words.json"
+ },
+ "music": {
+  "src": "music/uplifting-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 20
+ },
+ "scenes": [
+  {
+   "type": "kin-words",
+   "start": 0,
+   "bg": "nebel",
+   "meta": "WERKSTATT · FEIERTAGE",
+   "beats": [
+    {
+     "at": -0.8,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Zwischen den",
+       "size": 230,
+       "at": -0.8
+      },
+      {
+       "text": "Jahren",
+       "size": 300,
+       "at": -0.7
+      },
+      {
+       "text": "zu?",
+       "size": 360,
+       "at": -0.6,
+       "accent": [
+        "zu?"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 6,
+     "anim": "snap",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Dein Profil",
+       "size": 260
+      },
+      {
+       "text": "nicht!",
+       "size": 380,
+       "fromWord": 8,
+       "accent": [
+        "nicht!"
+       ]
+      }
+     ],
+     "bg": "tinte"
+    },
+    {
+     "fromWord": 9,
+     "anim": "mask",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Plan deine",
+       "size": 250
+      },
+      {
+       "text": "Posts vor.",
+       "size": 300,
+       "fromWord": 11,
+       "accent": [
+        "vor."
+       ]
+      }
+     ],
+     "bg": "nebel"
+    },
+    {
+     "fromWord": 13,
+     "anim": "stack",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Direkt in der",
+       "size": 210
+      },
+      {
+       "text": "Instagram-App.",
+       "size": 210,
+       "fromWord": 16,
+       "accent": [
+        "Instagram-App."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 19,
+     "anim": "slide",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Vor dem Teilen:",
+       "size": 200
+      },
+      {
+       "text": "planen.",
+       "size": 320,
+       "fromWord": 22,
+       "accent": [
+        "planen."
+       ]
+      },
+      {
+       "text": "Datum. Uhrzeit.",
+       "size": 200,
+       "fromWord": 23,
+       "color": "muted"
+      }
+     ],
+     "bg": "petrol"
+    },
+    {
+     "fromWord": 25,
+     "anim": "stack",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Drei Posts",
+       "size": 280,
+       "accent": [
+        "Drei"
+       ]
+      },
+      {
+       "text": "für die freien Tage.",
+       "size": 180,
+       "fromWord": 27
+      }
+     ],
+     "bg": "nebel"
+    },
+    {
+     "fromWord": 31,
+     "anim": "stack",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Frohe Feiertage",
+       "size": 170
+      },
+      {
+       "text": "und danke.",
+       "size": 170,
+       "fromWord": 33
+      },
+      {
+       "text": "Wann du wieder",
+       "size": 170,
+       "fromWord": 35
+      },
+      {
+       "text": "offen bist.",
+       "size": 170,
+       "fromWord": 37
+      },
+      {
+       "text": "Was im Januar",
+       "size": 170,
+       "fromWord": 40
+      },
+      {
+       "text": "neu ist.",
+       "size": 170,
+       "fromWord": 44,
+       "accent": [
+        "neu"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 46,
+     "anim": "mask",
+     "stroke": "circle",
+     "lines": [
+      {
+       "text": "Eine halbe",
+       "size": 230
+      },
+      {
+       "text": "Stunde.",
+       "size": 320,
+       "fromWord": 48,
+       "accent": [
+        "Stunde."
+       ]
+      },
+      {
+       "text": "Dann hast du",
+       "size": 190,
+       "fromWord": 52
+      },
+      {
+       "text": "wirklich frei.",
+       "size": 190,
+       "fromWord": 55
+      }
+     ],
+     "bg": "tinte"
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w57",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 57,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einer Werkstatt,",
+       "size": 240,
+       "fromWord": 59
+      }
+     ]
+    },
+    {
+     "fromWord": 61,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "die über die",
+       "size": 230
+      },
+      {
+       "text": "Feiertage zu hat.",
+       "size": 270,
+       "fromWord": 64,
+       "accent": [
+        "zu"
+       ]
+      }
+     ]
+    }
+   ],
+   "transition": "fade"
+  },
+  {
+   "type": "la-end",
+   "start": "w67",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 67,
+   "outro": "Chispa!",
+   "outroWord": 72
+  }
+ ]
+}
