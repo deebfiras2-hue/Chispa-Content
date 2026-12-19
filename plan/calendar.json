@@ -543,6 +543,20 @@
    ]
   },
   {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "id": "2026-12-23-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Was sieht man zuerst?",
+     "video": "reels/2026-12-23-drei-anpinnen/reel.mp4",
+     "cover": "reels/2026-12-23-drei-anpinnen/cover.jpg",
+     "caption_file": "reels/2026-12-23-drei-anpinnen/caption.txt"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "items": [
     {
