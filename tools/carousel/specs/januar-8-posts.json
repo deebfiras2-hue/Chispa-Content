@@ -1,0 +1,34 @@
+{
+ "size": "1080x1350",
+ "css": "",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:180px;margin-top:110px\">Dein Januar<br>in 8 <em>Posts.</em></h1>\n<p style=\"margin-top:50px;font-size:50px\">Zwei Posts pro Woche, vier Wochen lang. Die Ideen stehen schon, du brauchst nur noch die Fotos.</p>\n<div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p style=\"font-size:36px;letter-spacing:6px;font-weight:600\" class=\"muted\">WOCHE 1</p>\n<div style=\"margin-top:56px\"><div style=\"display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">1</span><h2 style=\"font-size:120px\">Wieder da.</h2></div><p style=\"margin-top:22px;font-size:46px;max-width:900px\">Ab wann du offen hast. Dazu ein Foto von der Tür oder der Theke.</p></div><div style=\"margin-top:56px\"><div style=\"display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">2</span><h2 style=\"font-size:120px\">Was ist neu?</h2></div><p style=\"margin-top:22px;font-size:46px;max-width:900px\">Ein neues Produkt, eine neue Leistung oder neue Zeiten. Eins reicht.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p style=\"font-size:36px;letter-spacing:6px;font-weight:600\" class=\"muted\">WOCHE 2</p>\n<div style=\"margin-top:56px\"><div style=\"display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">3</span><h2 style=\"font-size:120px\">Vor dem Öffnen.</h2></div><p style=\"margin-top:22px;font-size:46px;max-width:900px\">Der Morgen, bevor die ersten Kunden kommen. Hände bei der Arbeit, kein Gesicht nötig.</p></div><div style=\"margin-top:56px\"><div style=\"display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">4</span><h2 style=\"font-size:120px\">Die eine Frage.</h2></div><p style=\"margin-top:22px;font-size:46px;max-width:900px\">Die Frage, die du am häufigsten hörst. Mit deiner Antwort.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p style=\"font-size:36px;letter-spacing:6px;font-weight:600\" class=\"muted\">WOCHE 3</p>\n<div style=\"margin-top:56px\"><div style=\"display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">5</span><h2 style=\"font-size:120px\">Dein Team.</h2></div><p style=\"margin-top:22px;font-size:46px;max-width:900px\">Eine Person, ein Satz, was sie am liebsten macht. Frag vorher, ob sie mitmachen will.</p></div><div style=\"margin-top:56px\"><div style=\"display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">6</span><h2 style=\"font-size:120px\">Vorher, nachher.</h2></div><p style=\"margin-top:22px;font-size:46px;max-width:900px\">Ein Ding, zwei Fotos von derselben Stelle.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p style=\"font-size:36px;letter-spacing:6px;font-weight:600\" class=\"muted\">WOCHE 4</p>\n<div style=\"margin-top:56px\"><div style=\"display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">7</span><h2 style=\"font-size:120px\">Dein Klassiker.</h2></div><p style=\"margin-top:22px;font-size:46px;max-width:900px\">Das, wofür die Leute zu dir kommen. Ganz nah fotografiert.</p></div><div style=\"margin-top:56px\"><div style=\"display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">8</span><h2 style=\"font-size:120px\">So findest du uns.</h2></div><p style=\"margin-top:22px;font-size:46px;max-width:900px\">Adresse, Zeiten und wie man bucht oder bestellt.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<h2 style=\"font-size:150px;margin-top:60px\">So wird es <em>leicht.</em></h2>\n<ul class=\"l\" style=\"margin-top:60px;font-size:46px\"><li><b>1</b>Alle Fotos an einem Tag.</li><li><b>2</b>Alle Texte an einem Abend.</li><li><b>3</b>Dann alles vorplanen.</li></ul>\n<p style=\"margin-top:50px;font-size:42px\" class=\"muted\">Planen geht direkt in der Instagram-App.</p>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<h1 style=\"font-size:200px;margin-top:180px\">Speicher<br>dir <span class=\"f\">das.</span></h1>\n<p style=\"margin-top:60px;font-size:42px\">Wieder da. Was ist neu. Vor dem Öffnen. Die eine Frage.<br>Dein Team. Vorher, nachher. Dein Klassiker. So findest du uns.</p>\n<div class=\"bottom\"><p style=\"font-size:34px\" class=\"muted\">Content, der den Daumen stoppt.</p></div>"
+  }
+ ]
+}

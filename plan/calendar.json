@@ -497,6 +497,27 @@
      "caption_file": "posts/2026-12-20-welches-paket/caption.txt"
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "id": "2026-12-22-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Dein Januar in 8 Posts",
+     "images": [
+      "posts/2026-12-22-januar-8-posts/1.jpg",
+      "posts/2026-12-22-januar-8-posts/2.jpg",
+      "posts/2026-12-22-januar-8-posts/3.jpg",
+      "posts/2026-12-22-januar-8-posts/4.jpg",
+      "posts/2026-12-22-januar-8-posts/5.jpg",
+      "posts/2026-12-22-januar-8-posts/6.jpg",
+      "posts/2026-12-22-januar-8-posts/7.jpg"
+     ],
+     "caption_file": "posts/2026-12-22-januar-8-posts/caption.txt"
+    }
+   ]
   }
  ]
 }
