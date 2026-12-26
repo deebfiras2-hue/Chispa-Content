@@ -1,0 +1,38 @@
+{
+ "size": "1080x1350",
+ "css": ".q{font-family:Noto;font-weight:600;font-size:46px;display:inline-block;padding:22px 34px;border-radius:34px 34px 34px 8px;background:#fff;box-shadow:0 10px 30px rgba(11,33,37,.10)} .petrol .q,.tinte .q{background:rgba(238,244,239,.12);color:var(--nebel);box-shadow:none} .a{margin-top:44px;font-size:56px;line-height:1.38} .a i{font-style:normal;opacity:.6} .lab{font-size:30px;letter-spacing:6px;font-weight:600}",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:180px;margin-top:110px\">6 Antworten<br>zum <em>Kopieren.</em></h1><p style=\"margin-top:50px;font-size:50px\">Für die Fragen, die jede Woche kommen. In Kommentaren und in Nachrichten. Die Teile in Klammern füllst du selbst aus.</p><div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">DER PREIS</p><div style=\"margin-top:40px;display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">1</span></div><div style=\"margin-top:30px\"><span class=\"q\">„Was kostet das?“</span></div><p class=\"lab muted\" style=\"margin-top:70px\">DEINE ANTWORT</p><p class=\"a\" style=\"margin-top:18px\">Danke für deine Frage! [Leistung] kostet bei uns ab [Preis]. Alle Preise findest du oben im Profil.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Nenn den Preis direkt, wenn du kannst. Dann muss niemand zweimal fragen.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p class=\"lab muted\">DIE ZEITEN</p><div style=\"margin-top:40px;display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">2</span></div><div style=\"margin-top:30px\"><span class=\"q\">„Habt ihr heute offen?“</span></div><p class=\"lab muted\" style=\"margin-top:70px\">DEINE ANTWORT</p><p class=\"a\" style=\"margin-top:18px\">Ja! Heute sind wir bis [Uhrzeit] für dich da. Unsere Zeiten stehen auch oben im Profil.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Kurz, freundlich, mit der Uhrzeit.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">DER TERMIN</p><div style=\"margin-top:40px;display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">3</span></div><div style=\"margin-top:30px\"><span class=\"q\">„Kann ich einen Termin bekommen?“</span></div><p class=\"lab muted\" style=\"margin-top:70px\">DEINE ANTWORT</p><p class=\"a\" style=\"margin-top:18px\">Sehr gern! Am schnellsten geht es [online / per Telefon / per WhatsApp]. Den Link findest du in der Bio.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Sag, welcher Weg am schnellsten ist.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">DAS LOB</p><div style=\"margin-top:40px;display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">4</span></div><div style=\"margin-top:30px\"><span class=\"q\">„Sieht toll aus!“</span></div><p class=\"lab muted\" style=\"margin-top:70px\">DEINE ANTWORT</p><p class=\"a\" style=\"margin-top:18px\">Danke dir, das freut uns sehr! Bis zum nächsten Mal bei uns.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Auch ein Herz ist eine Antwort. Ein Satz ist schöner.</p></div>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<p class=\"lab muted\">DIE KRITIK</p><div style=\"margin-top:40px;display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">5</span></div><div style=\"margin-top:30px\"><span class=\"q\">„Ich musste ewig warten.“</span></div><p class=\"lab muted\" style=\"margin-top:70px\">DEINE ANTWORT</p><p class=\"a\" style=\"margin-top:18px\">Das tut uns leid. Schreib uns gern eine Nachricht, dann klären wir das direkt mit dir.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Ruhig bleiben, nicht diskutieren. Das Gespräch in die Nachricht holen.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">DIE EXTRA-FRAGE</p><div style=\"margin-top:40px;display:flex;gap:30px;align-items:baseline\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">6</span></div><div style=\"margin-top:30px\"><span class=\"q\">„Habt ihr auch [vegan / sonntags / Parkplätze]?“</span></div><p class=\"lab muted\" style=\"margin-top:70px\">DEINE ANTWORT</p><p class=\"a\" style=\"margin-top:18px\">Gute Frage! [Kurze Antwort]. Wenn du noch etwas wissen willst, schreib uns einfach.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Die Antwort lesen auch alle, die später vorbeischauen.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">Speicher dir<br><em>das.</em></h2><ul class=\"l\" style=\"margin-top:50px;font-size:44px\"><li><b>1</b>Antworte am selben Tag.</li><li><b>2</b>Ein Satz reicht.</li><li><b>3</b>Für Nachrichten kann Instagram Antworten speichern. Dann tippst du sie nur einmal.</li></ul><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Content, der den Daumen stoppt.</b></p></div>"
+  }
+ ]
+}
