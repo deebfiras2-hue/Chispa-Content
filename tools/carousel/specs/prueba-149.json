@@ -1,0 +1,35 @@
+{
+ "size": "1080x1350",
+ "css": ".tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px} .tile{aspect-ratio:1/1;border-radius:22px;background:var(--petrol);color:var(--nebel);display:flex;flex-direction:column;justify-content:flex-end;padding:26px;font-family:Karantina;font-weight:700;font-size:64px;line-height:.95;position:relative} .tile.f2{background:var(--tinte)} .tile.sp{background:var(--funke);color:var(--tinte)} .tile small{font-family:Noto;font-weight:500;font-size:22px;opacity:.8;margin-top:10px;line-height:1.3} .st{display:flex;gap:18px;margin-top:50px} .story{flex:1;height:640px;border-radius:22px;background:var(--petrol);color:var(--nebel);padding:22px;display:flex;flex-direction:column;justify-content:space-between;font-family:Karantina;font-weight:700;font-size:52px;line-height:.95} .story .bar{height:6px;border-radius:3px;background:rgba(238,244,239,.5)} .story.sp{background:var(--funke);color:var(--tinte)} .story.sp .bar{background:rgba(11,33,37,.4)}",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:190px;margin-top:110px\">Was steckt<br>in <em>149 €?</em></h1><p style=\"margin-top:50px;font-size:50px\">Prueba, unser Paket zum Ausprobieren. Einmal pro Kunde. Wisch durch, so sieht es aus.</p><div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Einmal zahlen. Kein Abo.</span></p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<span class=\"stamp\" style=\"position:absolute;top:84px;right:80px\">BEISPIEL</span><h2 style=\"font-size:150px;margin-top:40px\">5 <em>Posts.</em></h2><p style=\"margin-top:20px;font-size:44px\">Jeder Post mit fertiger Caption. Im Look deines Geschäfts.</p><div class=\"tiles\"><div class=\"tile\">Wieder da.<small>Ab Dienstag ab 9 Uhr.</small></div><div class=\"tile f2\">Neu bei uns.<small>Eins reicht.</small></div><div class=\"tile\">Vor dem Öffnen.<small>Der Morgen.</small></div><div class=\"tile f2\">Dein Klassiker.<small>Ganz nah.</small></div><div class=\"tile sp\">So findest du uns.<small>Adresse, Zeiten.</small></div></div><p style=\"margin-top:30px;font-size:30px\" class=\"muted\">Das Geschäft hier ist ausgedacht. Deine Posts zeigen dein Geschäft.</p>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<span class=\"stamp\" style=\"position:absolute;top:84px;right:80px\">BEISPIEL</span><h2 style=\"font-size:150px;margin-top:40px\">5 <em>Stories.</em></h2><p style=\"margin-top:20px;font-size:44px\">Hochkant, mit einem Satz und der Uhrzeit.</p><div class=\"st\"><div class=\"story\"><div class=\"bar\"></div>Heute offen.</div><div class=\"story\" style=\"background:var(--tinte)\"><div class=\"bar\"></div>Neu da.</div><div class=\"story sp\"><div class=\"bar\"></div>Noch frei.</div><div class=\"story\" style=\"background:var(--tinte)\"><div class=\"bar\"></div>Danke!</div><div class=\"story\"><div class=\"bar\"></div>Bis morgen.</div></div>",
+   "logoStyle": ""
+  },
+  {
+   "bg": "tinte",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">1 <em>Reel.</em></h2><p style=\"margin-top:20px;font-size:44px\">Mit Sprecherstimme auf Deutsch. So wie die Reels hier auf unserem Profil.</p><div style=\"display:flex;gap:50px;margin-top:50px;align-items:center\"><div style=\"width:330px;height:586px;border-radius:30px;background:var(--petrol);position:relative;padding:30px;flex:none\"><div class=\"k\" style=\"font-size:76px;color:var(--nebel)\">Zwei Imbisse.</div><div style=\"position:absolute;left:50%;top:55%;transform:translate(-50%,-50%);width:120px;height:120px;border-radius:50%;background:var(--funke);display:flex;align-items:center;justify-content:center\"><div style=\"width:0;height:0;border-left:42px solid var(--tinte);border-top:26px solid transparent;border-bottom:26px solid transparent;margin-left:10px\"></div></div><span class=\"stamp\" style=\"position:absolute;bottom:26px;left:30px;font-size:20px\">BEISPIEL</span></div><p style=\"font-size:42px\">Hochkant, mit Text auf dem Bild und Musik. Die Stimme ist mit KI erstellt, und das steht auch dabei.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"k\" style=\"font-size:70px;opacity:.7;margin-top:20px\">Für wen?</p><h2 style=\"font-size:118px;margin-top:10px\">Wenn du erst mal sehen willst, wie das aussieht.</h2><p style=\"margin-top:50px;font-size:44px\">Prueba gibt es einmal pro Kunde. Willst du danach mehr, kaufst du nach:</p><ul class=\"l\" style=\"margin-top:20px;font-size:42px\"><li><b style=\"font-size:72px;min-width:330px\">Chispita</b>349 € einmal</li><li><b style=\"font-size:72px;min-width:330px\" class=\"f\">Chispa</b>699 € einmal · Unsere Empfehlung</li><li><b style=\"font-size:72px;min-width:330px\">Chispazo</b>1.399 € einmal</li></ul>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">So läuft <em>das.</em></h2><ul class=\"l\" style=\"margin-top:50px;font-size:48px\"><li><b>1</b>Du wählst dein Paket.</li><li><b>2</b>Du beantwortest ein paar Fragen.</li><li><b>3</b>Du bekommst alles fertig.</li></ul><p style=\"margin-top:50px;font-size:44px\">Alles über WhatsApp. In wenigen Werktagen.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Mit KI gemacht, von Menschen geprüft.</b></p></div>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<h1 style=\"font-size:190px;margin-top:180px\">Schreib uns<br>auf <span class=\"f\">WhatsApp.</span></h1><p style=\"margin-top:60px;font-size:46px\">Link in der Bio. Prueba, 149 € einmal.</p><div class=\"bottom\"><p style=\"font-size:40px\">Einmal zahlen. Kein Abo.</p></div>"
+  }
+ ]
+}
