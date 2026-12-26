@@ -1,0 +1,34 @@
+{
+ "size": "1080x1350",
+ "css": "",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:180px;margin-top:110px\">Dein Jahr in<br>12 <em>Themen.</em></h1><p style=\"margin-top:50px;font-size:50px\">Ein Thema pro Monat. Dann weißt du immer, worüber du posten kannst, auch wenn wenig los ist.</p><div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Januar</span><h2 style=\"font-size:112px\">Neustart.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Was bei dir neu ist, und wann du offen hast.</p></div><div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Februar</span><h2 style=\"font-size:112px\">Valentinstag.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Am 14. Februar. Etwas für zwei, ein Geschenk, ein Gutschein.</p></div><div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">März</span><h2 style=\"font-size:112px\">Frühling, Ostern.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Frische Fotos bei Tageslicht. 2027 ist Ostern schon am 28. März: Zeiten früh zeigen.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">April</span><h2 style=\"font-size:112px\">Einblicke.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Wie ein Tag bei dir abläuft. Hände bei der Arbeit, kein Gesicht nötig.</p></div><div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Mai</span><h2 style=\"font-size:112px\">Muttertag.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Am zweiten Sonntag im Mai. Geschenkideen und Gutscheine.</p></div><div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Juni</span><h2 style=\"font-size:112px\">Sommer.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Was bei dir im Sommer anders ist. Neue Sorten, neue Zeiten, draußen.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Juli</span><h2 style=\"font-size:112px\">Dein Team.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Eine Person pro Post. Frag vorher, ob sie mitmachen will.</p></div><div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">August</span><h2 style=\"font-size:112px\">Urlaub.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Wann du zu hast, und wann du wieder da bist.</p></div><div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Sept.</span><h2 style=\"font-size:112px\">Nach dem Sommer.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Was ab September neu ist. Ein guter Moment für einen Neustart.</p></div>"
+  },
+  {
+   "bg": "tinte",
+   "html": "<div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Oktober</span><h2 style=\"font-size:112px\">Herbst.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Saison-Produkte, warme Farben, gemütliche Fotos.</p></div><div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Nov.</span><h2 style=\"font-size:112px\">Fragen.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Die Fragen, die du am häufigsten hörst, mit deinen Antworten.</p></div><div style=\"margin-top:62px\"><div style=\"display:flex;gap:28px;align-items:baseline\"><span class=\"k f\" style=\"font-size:112px;line-height:.9;min-width:290px\">Dez.</span><h2 style=\"font-size:112px\">Danke.</h2></div><p style=\"margin-top:16px;font-size:46px;max-width:930px\">Zeiten an den Feiertagen, Gutscheine, ein Danke-Post zum Jahresende.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">So wird es <em>leicht.</em></h2><ul class=\"l\" style=\"margin-top:50px;font-size:46px\"><li><b>1</b>Schreib das Thema oben auf deinen Monatsplan.</li><li><b>2</b>Zwei Posts pro Woche dazu reichen.</li><li><b>3</b>Feiertage und Ferien eine Woche vorher ankündigen.</li></ul>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">Speicher dir<br><em>das.</em></h2><p style=\"margin-top:50px;font-size:42px;line-height:1.6\">Januar Neustart. Februar Valentinstag. März Frühling, Ostern. April Einblicke. Mai Muttertag. Juni Sommer. Juli Dein Team. August Urlaub. September Nach dem Sommer. Oktober Herbst. November Fragen. Dezember Danke.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Content, der den Daumen stoppt.</b></p></div>"
+  }
+ ]
+}
