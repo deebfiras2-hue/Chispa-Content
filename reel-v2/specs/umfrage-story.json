@@ -1,0 +1,314 @@
+{
+ "id": "umfrage-story",
+ "theme": "chispa",
+ "mode": "3d",
+ "voice": {
+  "src": "umfrage-story/voice.mp3",
+  "words": "umfrage-story/words.json"
+ },
+ "music": {
+  "src": "music/upbeat-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 72
+ },
+ "scenes": [
+  {
+   "type": "3d-phone",
+   "start": 0,
+   "titleIn": 0,
+   "narration": false,
+   "title": "Neue Sorte im Januar?",
+   "titleY": 300,
+   "titleSize": 112,
+   "labels": [
+    {
+     "at": 0,
+     "text": "C A F É"
+    },
+    {
+     "at": "w4",
+     "text": "F R A G   D E I N E   G Ä S T E"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.3,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "post",
+     "name": "cafe.beispiel",
+     "motif": "text:Bald neu|bei uns",
+     "caption": "Im Januar kommt eine neue Sorte. Welche?"
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": -1.0,
+     "y": -0.6
+    },
+    {
+     "at": 0,
+     "dur": 1.6,
+     "ry": -0.2,
+     "ease": "out"
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 16,
+     "ty": 0.2
+    },
+    {
+     "at": "w4",
+     "dur": 1.5,
+     "dist": 12.5,
+     "ty": 0.3
+    }
+   ]
+  },
+  {
+   "type": "3d-phone",
+   "start": "w7",
+   "transition": "fade",
+   "title": "Eine Frage, drei Stories.",
+   "titleY": 300,
+   "titleSize": 104,
+   "labels": [
+    {
+     "at": 0,
+     "text": "A U S   E I N E R   U M F R A G E"
+    },
+    {
+     "at": "w11",
+     "text": "0 1   D I E   U M F R A G E"
+    },
+    {
+     "at": "w17",
+     "text": "0 2   D A S   E R G E B N I S"
+    },
+    {
+     "at": "w23",
+     "text": "0 3   D E R   G E W I N N E R"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.2,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "post",
+     "name": "cafe.beispiel",
+     "motif": "text:Zimt oder|Apfel?",
+     "caption": "Story mit Umfrage-Sticker."
+    },
+    {
+     "at": "w17",
+     "kind": "post",
+     "name": "cafe.beispiel",
+     "motif": "text:Ihr habt|gewählt",
+     "caption": "Am nächsten Tag: das Ergebnis."
+    },
+    {
+     "at": "w23",
+     "kind": "post",
+     "name": "cafe.beispiel",
+     "motif": "cake",
+     "caption": "Der Gewinner, frisch aus dem Ofen."
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": 0.9
+    },
+    {
+     "at": 0,
+     "dur": 1.3,
+     "ry": -0.16,
+     "ease": "out"
+    },
+    {
+     "at": "w17-0.2",
+     "dur": 0.6,
+     "ry": 0.12
+    },
+    {
+     "at": "w23-0.2",
+     "dur": 0.6,
+     "ry": -0.1
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 17
+    },
+    {
+     "at": "w11",
+     "dur": 1.2,
+     "dist": 13.5,
+     "ty": 0.3
+    },
+    {
+     "at": "w23",
+     "dur": 1.0,
+     "dist": 13.5,
+     "ty": 0.2
+    }
+   ]
+  },
+  {
+   "type": "3d-text",
+   "start": "w30",
+   "transition": "fade",
+   "narration": false,
+   "lines": [
+    {
+     "text": "Der Umfrage-Sticker.",
+     "fromWord": 30,
+     "size": 0.48,
+     "y": 0.5
+    },
+    {
+     "text": "Direkt in der Story.",
+     "fromWord": 34,
+     "size": 0.48,
+     "y": -0.5,
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 12
+    },
+    {
+     "at": 0,
+     "dur": 3,
+     "dist": 10.5
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w38",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 38,
+     "anim": "snap",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Eine Frage.",
+       "size": 260
+      },
+      {
+       "text": "Drei Stories.",
+       "size": 300,
+       "fromWord": 40,
+       "accent": [
+        "Drei"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 42,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Café,",
+       "size": 250,
+       "fromWord": 44
+      }
+     ]
+    },
+    {
+     "fromWord": 46,
+     "anim": "mask",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "das im Januar",
+       "size": 230
+      },
+      {
+       "text": "etwas Neues",
+       "size": 280,
+       "fromWord": 48,
+       "accent": [
+        "Neues"
+       ]
+      },
+      {
+       "text": "plant.",
+       "size": 230,
+       "fromWord": 51
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w52",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 52,
+   "outro": "Chispa!",
+   "outroWord": 57
+  }
+ ]
+}
