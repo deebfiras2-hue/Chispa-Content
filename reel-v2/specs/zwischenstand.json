@@ -1,0 +1,374 @@
+{
+ "id": "zwischenstand",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "zwischenstand/voice.mp3",
+  "words": "zwischenstand/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 95
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Wer bekommt die Küche?",
+   "titleSize": 96,
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "Z W E I   T I S C H L E R E I E N"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "TISCHLEREI"
+     },
+     "at": 0.05,
+     "dd": 0.8
+    },
+    {
+     "kind": "storefront",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "TISCHLEREI"
+     },
+     "at": "w1",
+     "dd": 0.8
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "at": "w4",
+     "dd": 0.5,
+     "params": {
+      "pose": "think"
+     },
+     "keys": [
+      {
+       "at": "w8",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w9",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Fertig oder dazwischen?",
+   "titleSize": 96,
+   "ground": false,
+   "sides": [
+    "N R .   1",
+    "N R .   2"
+   ],
+   "labels": [
+    {
+     "at": 0,
+     "text": "I H R   I N S T A G R A M"
+    },
+    {
+     "at": "w9",
+     "text": "N R .   1   E I N M A L   I M   J A H R"
+    },
+    {
+     "at": "w18",
+     "text": "N R .   2   Z W I S C H E N D U R C H"
+    }
+   ],
+   "items": [
+    {
+     "kind": "phone",
+     "x": 290,
+     "y": 820,
+     "s": 4.2,
+     "at": 0.2,
+     "dd": 0.6,
+     "params": {
+      "screen": "post"
+     },
+     "keys": [
+      {
+       "at": "w19",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1 × IM JAHR",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 290,
+     "y": 1260,
+     "width": 300,
+     "at": "w11",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "kind": "phone",
+     "x": 790,
+     "y": 820,
+     "s": 4.2,
+     "at": "w18",
+     "dd": 0.6,
+     "params": {
+      "screen": "blank"
+     }
+    },
+    {
+     "type": "grid",
+     "x": 790,
+     "y": 832,
+     "w": 140,
+     "content": "empty",
+     "fresh": {
+      "at": "w21",
+      "step": 0.15
+     },
+     "at": "w18"
+    },
+    {
+     "type": "text",
+     "text": "HOLZ",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 1260,
+     "width": 300,
+     "at": "w24",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "ZUSCHNITT",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 1325,
+     "width": 300,
+     "at": "w26",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "EINBAU",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 1390,
+     "width": 300,
+     "at": "w28",
+     "anim": "fade",
+     "dd": 0.25,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w30",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Wem traust du sie zu?",
+   "titleSize": 104,
+   "label": "Z W E I   T I S C H L E R E I E N",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "TISCHLEREI"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w31",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "storefront",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "TISCHLEREI"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w33",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "at": 0.1,
+     "dd": 0.4,
+     "keys": [
+      {
+       "at": "w33",
+       "dur": 1.2,
+       "x": 720,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w36",
+   "transition": "fade",
+   "lines": [
+    {
+     "text": "Zeig den",
+     "fromWord": 36,
+     "size": 100,
+     "y": 380
+    },
+    {
+     "text": "Zwischenstand.",
+     "fromWord": 38,
+     "accent": [
+      "Zwischenstand."
+     ],
+     "size": 150,
+     "y": 530
+    },
+    {
+     "text": "Ein Foto pro Arbeitstag, ein Satz dazu.",
+     "fromWord": 39,
+     "font": "text",
+     "size": 48,
+     "y": 790
+    },
+    {
+     "text": "Frag vorher, ob deine Kunden einverstanden sind.",
+     "fromWord": 46,
+     "font": "text",
+     "size": 46,
+     "y": 930
+    }
+   ],
+   "items": [
+    {
+     "kind": "toolbox",
+     "x": 540,
+     "y": 1250,
+     "s": 2.2,
+     "at": 0.3,
+     "dd": 0.7
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w53",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 53,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Handwerker,",
+       "size": 230,
+       "fromWord": 55
+      }
+     ]
+    },
+    {
+     "fromWord": 57,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "der nur fertige",
+       "size": 230
+      },
+      {
+       "text": "Arbeit zeigt.",
+       "size": 270,
+       "fromWord": 60,
+       "accent": [
+        "Arbeit"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w62",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 62,
+   "outro": "Chispa!",
+   "outroWord": 67
+  }
+ ]
+}
