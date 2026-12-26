@@ -1,0 +1,5 @@
+NEIN
+
+# 2027-01-03 · Karussell 12:00 · Was steckt in 149 €? · Bilder: posts/2027-01-03-prueba-149/ · Caption: posts/2027-01-03-prueba-149/caption.txt
+# 2027-01-03 · Reel 19:00 · Gutscheine verkauft? · Video: reels/2027-01-03-gutschein-januar/reel.mp4 · Caption: reels/2027-01-03-gutschein-januar/caption.txt
+# Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.

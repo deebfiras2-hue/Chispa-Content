@@ -2,6 +2,27 @@
 
 Updated every Saturday by the content routine. Numbers from the Instagram Graph API (`like_count`, `comments_count`). The token has **no insights permission** (error #10 on `/insights`), so reach, views, watch time, saves and shares are not available yet. Ask the owner to add `instagram_manage_insights` to the app/token; until then, read the numbers in the Instagram app.
 
+## 2026-12-26 (run for W53)
+
+Insights still blocked (error #10, `instagram_manage_insights` missing), so only likes/comments. Pulled 2026-12-26 09:00 UTC. The 24.11 „Pakete“ carousel still returns „object not found“. Older items unchanged since last week.
+
+| Posted | Item | Style | Industry | Hook | Likes | Comments |
+|---|---|---|---|---|---|---|
+| 20.12 | Carousel „Welches Paket passt zu dir?“ | Graphic chooser | alle | Question | 0 | 0 |
+| 21.12 | Reel „Zwischen den Jahren zu?“ (Liam) | KINETIC | Werkstatt | December moment + question | 0 | **1** |
+| 22.12 | Carousel „Dein Januar in 8 Posts“ | Graphic plan | alle | Plan | 0 | 0 |
+| 22.12 | Reel „Sie hat dich markiert.“ | LINEART A-vs-B | Kosmetik | Everyday moment + A-vs-B question | **3** | 0 |
+| 23.12 | Reel „Was sieht man zuerst?“ | 3D phone | Laden | Question | 0 | 0 |
+| 24.12 | Carousel „7 Fotos für dein ganzes Jahr“ | Graphic list | alle | List | 0 | 0 |
+| 24.12 | Reel „Ein Foto. Was wird daraus?“ (PROOF) | 3D process | Blumenladen | Question | 0 | 0 |
+| 25.12 | Reel „Zu wem geht sie?“ | LINEART A-vs-B | Friseur | A-vs-B question | 0 | 0 (1 day old, Weihnachten) |
+
+**What it says (tiny numbers, hints only):**
+- LINEART A-vs-B is now the most reliable format: „Sie hat dich markiert.“ ties the best ever (3 likes) next to „Zehn Leute. Ein Tisch.“ (3). Both: a small everyday moment, two shops on one street, a question the viewer answers in their head. → W53 keeps 2 LINEART A-vs-B reels built exactly like that (a comment nobody answers, a Tischlerei that only shows the finished kitchen).
+- KINETIC got its first comment („Zwischen den Jahren zu?“): a seasonal question with a very practical tip. → W53 KINETIC is a seasonal (Silvester) practical tip, „Mehr posten im neuen Jahr?“.
+- 3D phone reels and the proof reel got 0 this week; Heiligabend/Weihnachten posts (24./25.12.) likely had low attention, so don't over-read it. Keep 2 × 3D, but each now opens on a concrete moment with a question (a new cake for January, gift cards sold before Christmas).
+- Carousels remain at 0 likes (saves invisible). → W53 carousels are copy-paste tools you use right away (6 reply templates, 12-month theme plan) plus one clear offer (Prueba).
+
 ## 2026-12-19 (run for W52)
 
 Insights still blocked (error #10, `instagram_manage_insights` missing), so only likes/comments. Pulled 2026-12-19 09:00 UTC. The W51 reels were never made (ElevenLabs payment), so 14.–19.12. only had carousels.
