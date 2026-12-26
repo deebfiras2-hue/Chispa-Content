@@ -1,0 +1,361 @@
+{
+ "id": "vegan-frage",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "vegan-frage/voice.mp3",
+  "words": "vegan-frage/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 88
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Habt ihr auch was Veganes?",
+   "titleSize": 92,
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "E I N   K O M M E N T A R"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "woman",
+     "x": 360,
+     "y": 1150,
+     "s": 2.6,
+     "at": 0.05,
+     "dd": 0.7,
+     "params": {
+      "pose": "phone"
+     }
+    },
+    {
+     "kind": "speechBubble",
+     "x": 700,
+     "y": 700,
+     "s": 2.4,
+     "at": "w1",
+     "dd": 0.6,
+     "keys": [
+      {
+       "at": "w5",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "VEGAN?",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 700,
+     "y": 690,
+     "width": 220,
+     "at": "w9",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w10",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Zwei Imbisse.",
+   "titleSize": 110,
+   "labels": [
+    {
+     "at": 0,
+     "text": "G L E I C H E   S T R A S S E"
+    },
+    {
+     "at": "w14",
+     "text": "N R .   1   N A C H   D R E I   T A G E N"
+    },
+    {
+     "at": "w20",
+     "text": "N R .   2   A M   S E L B E N   A B E N D"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 290,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0.1,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w17",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "storefront",
+     "x": 790,
+     "y": 1150,
+     "s": 2.1,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0.4,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w26",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "kind": "clock",
+     "x": 290,
+     "y": 560,
+     "s": 1.8,
+     "at": "w15",
+     "dd": 0.6
+    },
+    {
+     "type": "text",
+     "text": "3 TAGE SPÄTER",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 290,
+     "y": 700,
+     "width": 330,
+     "at": "w17",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "kind": "speechBubble",
+     "x": 790,
+     "y": 560,
+     "s": 1.8,
+     "at": "w21",
+     "dd": 0.6
+    },
+    {
+     "type": "text",
+     "text": "JA, FALAFEL!",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 700,
+     "width": 330,
+     "at": "w26",
+     "anim": "fade",
+     "dd": 0.25,
+     "color": "accent"
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w31",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Wo isst sie morgen?",
+   "titleSize": 110,
+   "label": "G L E I C H E   S T R A S S E",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w32",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "storefront",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "IMBISS"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w33",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "woman",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "at": 0.1,
+     "dd": 0.4,
+     "keys": [
+      {
+       "at": "w33",
+       "dur": 1.2,
+       "x": 720,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w36",
+   "transition": "fade",
+   "lines": [
+    {
+     "text": "Antworte auf Kommentare",
+     "fromWord": 36,
+     "size": 84,
+     "y": 380
+    },
+    {
+     "text": "am selben Tag.",
+     "fromWord": 39,
+     "accent": [
+      "Tag."
+     ],
+     "size": 150,
+     "y": 530
+    },
+    {
+     "text": "Ein Satz reicht.",
+     "fromWord": 42,
+     "font": "text",
+     "size": 50,
+     "y": 790
+    },
+    {
+     "text": "Alle, die später vorbeischauen, lesen die Antwort mit.",
+     "fromWord": 45,
+     "font": "text",
+     "size": 46,
+     "y": 930
+    }
+   ],
+   "items": [
+    {
+     "kind": "phone",
+     "x": 540,
+     "y": 1250,
+     "s": 2.1,
+     "at": 0.3,
+     "dd": 0.7,
+     "params": {
+      "screen": "post"
+     }
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w54",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 54,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Imbiss,",
+       "size": 250,
+       "fromWord": 56
+      }
+     ]
+    },
+    {
+     "fromWord": 58,
+     "anim": "mask",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "der viele",
+       "size": 230
+      },
+      {
+       "text": "Fragen",
+       "size": 300,
+       "fromWord": 60,
+       "accent": [
+        "Fragen"
+       ]
+      },
+      {
+       "text": "bekommt.",
+       "size": 230,
+       "fromWord": 61
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w62",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 62,
+   "outro": "Chispa!",
+   "outroWord": 67
+  }
+ ]
+}
