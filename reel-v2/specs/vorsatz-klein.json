@@ -1,0 +1,277 @@
+{
+ "id": "vorsatz-klein",
+ "theme": "chispa",
+ "mode": "kinetic",
+ "voice": {
+  "src": "vorsatz-klein/voice.mp3",
+  "words": "vorsatz-klein/words.json"
+ },
+ "music": {
+  "src": "music/uplifting-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 20
+ },
+ "scenes": [
+  {
+   "type": "kin-words",
+   "start": 0,
+   "bg": "nebel",
+   "meta": "FRISEUR · NEUJAHR",
+   "beats": [
+    {
+     "at": -0.8,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Mehr posten",
+       "size": 260,
+       "at": -0.8
+      },
+      {
+       "text": "im neuen",
+       "size": 260,
+       "at": -0.7
+      },
+      {
+       "text": "Jahr?",
+       "size": 380,
+       "at": -0.6,
+       "accent": [
+        "Jahr?"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 5,
+     "anim": "snap",
+     "stroke": "under",
+     "bg": "tinte",
+     "lines": [
+      {
+       "text": "Mach den Vorsatz",
+       "size": 220
+      },
+      {
+       "text": "kleiner!",
+       "size": 380,
+       "fromWord": 9,
+       "accent": [
+        "kleiner!"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 10,
+     "anim": "mask",
+     "stroke": "strike",
+     "bg": "nebel",
+     "lines": [
+      {
+       "text": "Nicht",
+       "size": 260
+      },
+      {
+       "text": "jeden Tag.",
+       "size": 340,
+       "fromWord": 11,
+       "accent": [
+        "jeden"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 13,
+     "anim": "stack",
+     "stroke": "bar",
+     "bg": "petrol",
+     "lines": [
+      {
+       "text": "Ein fester",
+       "size": 280
+      },
+      {
+       "text": "Tag",
+       "size": 380,
+       "fromWord": 15,
+       "accent": [
+        "Tag"
+       ]
+      },
+      {
+       "text": "pro Woche.",
+       "size": 240,
+       "fromWord": 16
+      }
+     ]
+    },
+    {
+     "fromWord": 18,
+     "anim": "slide",
+     "stroke": "circle",
+     "bg": "nebel",
+     "lines": [
+      {
+       "text": "Zum Beispiel",
+       "size": 200,
+       "color": "muted"
+      },
+      {
+       "text": "dienstags.",
+       "size": 280,
+       "fromWord": 20,
+       "accent": [
+        "dienstags."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 21,
+     "anim": "stack",
+     "stroke": "bar",
+     "bg": "tinte",
+     "lines": [
+      {
+       "text": "Ein Foto",
+       "size": 280
+      },
+      {
+       "text": "vom Schnitt",
+       "size": 260,
+       "fromWord": 23
+      },
+      {
+       "text": "der Woche.",
+       "size": 260,
+       "fromWord": 25,
+       "accent": [
+        "Woche."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 27,
+     "anim": "snap",
+     "stroke": "under",
+     "bg": "nebel",
+     "lines": [
+      {
+       "text": "Ein Satz dazu.",
+       "size": 240
+      },
+      {
+       "text": "Fertig.",
+       "size": 380,
+       "fromWord": 30,
+       "accent": [
+        "Fertig."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 31,
+     "anim": "mask",
+     "stroke": "circle",
+     "bg": "petrol",
+     "lines": [
+      {
+       "text": "Klein genug,",
+       "size": 220
+      },
+      {
+       "text": "dass du es auch",
+       "size": 200,
+       "fromWord": 33
+      },
+      {
+       "text": "im Februar",
+       "size": 250,
+       "fromWord": 37,
+       "accent": [
+        "Februar"
+       ]
+      },
+      {
+       "text": "noch machst.",
+       "size": 200,
+       "fromWord": 39
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w41",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 41,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einer Friseurin,",
+       "size": 240,
+       "fromWord": 43
+      }
+     ]
+    },
+    {
+     "fromWord": 45,
+     "anim": "mask",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "die sich das",
+       "size": 230
+      },
+      {
+       "text": "jedes Jahr",
+       "size": 290,
+       "fromWord": 48,
+       "accent": [
+        "Jahr"
+       ]
+      },
+      {
+       "text": "vornimmt.",
+       "size": 230,
+       "fromWord": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w51",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 51,
+   "outro": "Chispa!",
+   "outroWord": 56
+  }
+ ]
+}
