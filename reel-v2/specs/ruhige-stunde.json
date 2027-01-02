@@ -1,0 +1,263 @@
+{
+ "id": "ruhige-stunde",
+ "theme": "chispa",
+ "mode": "3d",
+ "voice": {
+  "src": "ruhige-stunde/voice.mp3",
+  "words": "ruhige-stunde/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 60
+ },
+ "scenes": [
+  {
+   "type": "3d-store",
+   "start": 0,
+   "titleIn": 0,
+   "narration": false,
+   "title": "Wann ist es bei dir ruhig?",
+   "titleY": 300,
+   "titleSize": 104,
+   "labels": [
+    {
+     "at": 0,
+     "text": "D E I N   C A F É"
+    },
+    {
+     "at": "w6",
+     "text": "M A N C H E   S U C H E N   R U H E"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.3,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "sign": "CAFÉ",
+   "neighbors": [
+    "BÄCKEREI",
+    "LADEN"
+   ],
+   "walkers": [
+    {
+     "at": -1,
+     "from": -8,
+     "to": 8,
+     "dur": 9,
+     "z": 1.5
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 20,
+     "az": -14,
+     "el": 8,
+     "ty": 2.2
+    },
+    {
+     "at": 0,
+     "dur": 5,
+     "dist": 16,
+     "az": 4,
+     "el": 5,
+     "ty": 1.8
+    }
+   ]
+  },
+  {
+   "type": "3d-phone",
+   "start": "w15",
+   "transition": "fade",
+   "narration": false,
+   "title": "Eine Story pro Woche.",
+   "titleY": 300,
+   "titleSize": 108,
+   "labels": [
+    {
+     "at": 0,
+     "text": "0 1   E I N   F O T O"
+    },
+    {
+     "at": "w24",
+     "text": "0 2   E I N   S A T Z"
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "BEISPIEL",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 880,
+     "y": 560,
+     "width": 240,
+     "at": 0.2,
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ],
+   "screens": [
+    {
+     "at": 0,
+     "kind": "post",
+     "name": "cafe.beispiel",
+     "motif": "cup",
+     "caption": "Der freie Platz am Fenster."
+    },
+    {
+     "at": "w27",
+     "kind": "post",
+     "name": "cafe.beispiel",
+     "motif": "text:Dienstag|ab 15 Uhr",
+     "caption": "Dienstag ab drei ist es bei uns ruhig."
+    },
+    {
+     "at": "w35",
+     "kind": "post",
+     "name": "cafe.beispiel",
+     "motif": "cup",
+     "caption": "Platz am Fenster, frischer Kaffee, Zeit zum Lesen."
+    }
+   ],
+   "phone": [
+    {
+     "at": 0,
+     "dur": 0,
+     "ry": -1.0,
+     "y": -0.6
+    },
+    {
+     "at": 0,
+     "dur": 1.6,
+     "ry": -0.2,
+     "ease": "out"
+    },
+    {
+     "at": "w27-0.2",
+     "dur": 0.6,
+     "ry": 0.12
+    },
+    {
+     "at": "w35-0.2",
+     "dur": 0.6,
+     "ry": -0.1
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 16,
+     "ty": 0.2
+    },
+    {
+     "at": "w19",
+     "dur": 1.5,
+     "dist": 13.2,
+     "ty": 0.1
+    }
+   ]
+  },
+  {
+   "type": "3d-text",
+   "start": "w43",
+   "transition": "fade",
+   "narration": false,
+   "lines": [
+    {
+     "text": "Wer Ruhe sucht,",
+     "fromWord": 43,
+     "size": 0.5,
+     "y": 0.5
+    },
+    {
+     "text": "weiß jetzt, wann.",
+     "fromWord": 46,
+     "size": 0.5,
+     "y": -0.5,
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 12
+    },
+    {
+     "at": 0,
+     "dur": 3,
+     "dist": 10.5
+    }
+   ]
+  },
+  {
+   "type": "3d-text",
+   "start": "w52",
+   "transition": "fade",
+   "narration": false,
+   "lines": [
+    {
+     "text": "Deine ruhigste Stunde:",
+     "fromWord": 53,
+     "size": 0.44,
+     "y": 0.5
+    },
+    {
+     "text": "ein Grund zu kommen.",
+     "fromWord": 58,
+     "size": 0.44,
+     "y": -0.5,
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 12
+    },
+    {
+     "at": 0,
+     "dur": 3,
+     "dist": 10.5
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w61",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 61,
+   "outro": "Chispa!",
+   "outroWord": 66
+  }
+ ]
+}
