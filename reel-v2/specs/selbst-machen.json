@@ -1,0 +1,283 @@
+{
+ "id": "selbst-machen",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "selbst-machen/voice.mp3",
+  "words": "selbst-machen/words.json"
+ },
+ "music": {
+  "src": "music/upbeat-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 40
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Ich mach das selbst!",
+   "titleSize": 104,
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "D E R   I N H A B E R"
+    },
+    {
+     "at": "w10",
+     "text": "W I E   V I E L E   A B E N D E ?"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "cafeTable",
+     "x": 600,
+     "y": 1150,
+     "s": 2.6,
+     "at": 0.05,
+     "dd": 0.5,
+     "sfx": false
+    },
+    {
+     "kind": "person",
+     "x": 480,
+     "y": 1150,
+     "s": 2.2,
+     "at": 0.05,
+     "dd": 0.6,
+     "params": {
+      "pose": "sit"
+     }
+    },
+    {
+     "kind": "clock",
+     "x": 760,
+     "y": 640,
+     "s": 2.2,
+     "at": "w11",
+     "dd": 0.6,
+     "keys": [
+      {
+       "at": "w13",
+       "dur": 0.5,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "23:00",
+     "font": "mono",
+     "size": 34,
+     "spacing": 4,
+     "box": true,
+     "x": 760,
+     "y": 800,
+     "width": 180,
+     "at": "w12",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "la-flow",
+   "start": "w15",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Und das Reel?",
+   "titleSize": 120,
+   "label": "A B E N D   F Ü R   A B E N D",
+   "nodes": [
+    {
+     "kind": "phone",
+     "label": "POST",
+     "params": {
+      "screen": "post"
+     }
+    },
+    {
+     "kind": "speechBubble",
+     "label": "CAPTION"
+    },
+    {
+     "kind": "question",
+     "label": "REEL?",
+     "accent": true
+    }
+   ],
+   "at": 0.1,
+   "step": 1.1,
+   "y": 860
+  },
+  {
+   "type": "3d-tags",
+   "start": "w26",
+   "transition": "fade",
+   "title": "Oder Chispita.",
+   "titleY": 300,
+   "titleSize": 140,
+   "labels": [
+    {
+     "at": 0,
+     "text": "E I N   P A K E T"
+    }
+   ],
+   "tags": [
+    {
+     "kind": "tag",
+     "at": "w30",
+     "x": -0.75,
+     "text": "Chispita",
+     "sub": "10 · 10 · 1"
+    },
+    {
+     "kind": "tag",
+     "at": "w44",
+     "x": 0.75,
+     "text": "349 €",
+     "sub": "EINMAL",
+     "accent": true
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "dur": 0,
+     "dist": 17,
+     "az": -10,
+     "el": 14,
+     "ty": -1.35
+    },
+    {
+     "at": 0,
+     "dur": 12,
+     "dist": 15,
+     "az": 6,
+     "el": 10,
+     "ty": -1.3
+    }
+   ],
+   "items": [
+    {
+     "type": "text",
+     "text": "10 POSTS",
+     "font": "mono",
+     "size": 26,
+     "spacing": 2,
+     "box": true,
+     "x": 540,
+     "y": 560,
+     "width": 560,
+     "at": "w31",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "10 STORIES",
+     "font": "mono",
+     "size": 26,
+     "spacing": 2,
+     "box": true,
+     "x": 540,
+     "y": 620,
+     "width": 560,
+     "at": "w33",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "1 REEL MIT STIMME",
+     "font": "mono",
+     "size": 26,
+     "spacing": 2,
+     "box": true,
+     "x": 540,
+     "y": 680,
+     "width": 560,
+     "at": "w35",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "JEDER POST MIT CAPTION",
+     "font": "mono",
+     "size": 26,
+     "spacing": 2,
+     "box": true,
+     "x": 540,
+     "y": 740,
+     "width": 560,
+     "at": "w39",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w47",
+   "transition": "fade",
+   "bg": "petrol",
+   "meta": "CHISPA STUDIO",
+   "beats": [
+    {
+     "fromWord": 47,
+     "anim": "snap",
+     "stroke": "strike",
+     "lines": [
+      {
+       "text": "Kein Abo.",
+       "size": 330,
+       "accent": [
+        "Abo."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 49,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "Schreib uns",
+       "size": 250
+      },
+      {
+       "text": "auf WhatsApp.",
+       "size": 250,
+       "fromWord": 51,
+       "accent": [
+        "WhatsApp."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w53",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 53,
+   "outro": "Chispa!",
+   "outroWord": 58
+  }
+ ]
+}
