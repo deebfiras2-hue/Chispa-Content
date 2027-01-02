@@ -1,0 +1,289 @@
+{
+ "id": "inventur-content",
+ "theme": "chispa",
+ "mode": "kinetic",
+ "voice": {
+  "src": "inventur-content/voice.mp3",
+  "words": "inventur-content/words.json"
+ },
+ "music": {
+  "src": "music/uplifting-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 20
+ },
+ "scenes": [
+  {
+   "type": "kin-words",
+   "start": 0,
+   "bg": "nebel",
+   "meta": "LADEN · JANUAR",
+   "beats": [
+    {
+     "at": -0.8,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Inventur",
+       "size": 340,
+       "at": -0.8
+      },
+      {
+       "text": "im Januar?",
+       "size": 300,
+       "at": -0.7,
+       "accent": [
+        "Januar?"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 3,
+     "anim": "snap",
+     "stroke": "under",
+     "bg": "tinte",
+     "lines": [
+      {
+       "text": "Das ist",
+       "size": 260
+      },
+      {
+       "text": "Content!",
+       "size": 400,
+       "fromWord": 5,
+       "accent": [
+        "Content!"
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 6,
+     "anim": "stack",
+     "stroke": "circle",
+     "bg": "petrol",
+     "lines": [
+      {
+       "text": "Drei",
+       "size": 400,
+       "accent": [
+        "Drei"
+       ]
+      },
+      {
+       "text": "Stories,",
+       "size": 280,
+       "fromWord": 7
+      },
+      {
+       "text": "während du zählst.",
+       "size": 200,
+       "fromWord": 8
+      }
+     ]
+    },
+    {
+     "fromWord": 11,
+     "anim": "slide",
+     "stroke": "bar",
+     "bg": "nebel",
+     "lines": [
+      {
+       "text": "01",
+       "size": 160,
+       "font": "mono",
+       "color": "muted"
+      },
+      {
+       "text": "Das Regal.",
+       "size": 300,
+       "fromWord": 12
+      },
+      {
+       "text": "Vorher, nachher.",
+       "size": 240,
+       "fromWord": 14,
+       "accent": [
+        "nachher."
+       ]
+      }
+     ]
+    },
+    {
+     "fromWord": 17,
+     "anim": "slide",
+     "stroke": "bar",
+     "bg": "tinte",
+     "lines": [
+      {
+       "text": "02",
+       "size": 160,
+       "font": "mono",
+       "color": "muted"
+      },
+      {
+       "text": "Das Stück,",
+       "size": 300,
+       "fromWord": 18
+      },
+      {
+       "text": "das du",
+       "size": 220,
+       "fromWord": 20
+      },
+      {
+       "text": "wiedergefunden",
+       "size": 230,
+       "fromWord": 22,
+       "accent": [
+        "wiedergefunden"
+       ]
+      },
+      {
+       "text": "hast.",
+       "size": 220,
+       "fromWord": 23
+      }
+     ]
+    },
+    {
+     "fromWord": 24,
+     "anim": "slide",
+     "stroke": "bar",
+     "bg": "petrol",
+     "lines": [
+      {
+       "text": "03",
+       "size": 160,
+       "font": "mono",
+       "color": "muted"
+      },
+      {
+       "text": "Was bald",
+       "size": 280,
+       "fromWord": 25
+      },
+      {
+       "text": "neu",
+       "size": 400,
+       "fromWord": 27,
+       "accent": [
+        "neu"
+       ]
+      },
+      {
+       "text": "reinkommt.",
+       "size": 260,
+       "fromWord": 28
+      }
+     ]
+    },
+    {
+     "fromWord": 29,
+     "anim": "mask",
+     "stroke": "under",
+     "bg": "nebel",
+     "lines": [
+      {
+       "text": "Du bist sowieso",
+       "size": 210
+      },
+      {
+       "text": "im Laden.",
+       "size": 300,
+       "fromWord": 32
+      }
+     ]
+    },
+    {
+     "fromWord": 34,
+     "anim": "snap",
+     "stroke": "circle",
+     "bg": "tinte",
+     "lines": [
+      {
+       "text": "Das Handy",
+       "size": 300,
+       "accent": [
+        "Handy"
+       ]
+      },
+      {
+       "text": "liegt daneben.",
+       "size": 250,
+       "fromWord": 36
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w38",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 38,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Laden,",
+       "size": 250,
+       "fromWord": 40
+      }
+     ]
+    },
+    {
+     "fromWord": 42,
+     "anim": "mask",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "der gerade",
+       "size": 230
+      },
+      {
+       "text": "Inventur",
+       "size": 300,
+       "fromWord": 44,
+       "accent": [
+        "Inventur"
+       ]
+      },
+      {
+       "text": "macht.",
+       "size": 230,
+       "fromWord": 45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w46",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 46,
+   "outro": "Chispa!",
+   "outroWord": 51
+  }
+ ]
+}
