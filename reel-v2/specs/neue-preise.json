@@ -1,0 +1,382 @@
+{
+ "id": "neue-preise",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "neue-preise/voice.mp3",
+  "words": "neue-preise/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 80
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Neue Preise im Januar?",
+   "titleSize": 96,
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "D E R   B A R B I E R"
+    },
+    {
+     "at": "w4",
+     "text": "Z W E I   B A R B I E R E"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "priceTag",
+     "x": 540,
+     "y": 640,
+     "s": 3.2,
+     "at": 0.05,
+     "dd": 0.6,
+     "keys": [
+      {
+       "at": "w1",
+       "dur": 0.5,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NEU",
+     "font": "mono",
+     "size": 34,
+     "spacing": 6,
+     "box": true,
+     "x": 540,
+     "y": 800,
+     "width": 140,
+     "at": "w2",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "kind": "barbershop",
+     "x": 260,
+     "y": 1150,
+     "s": 1.9,
+     "at": "w4",
+     "dd": 0.8,
+     "params": {
+      "text": "BARBIER"
+     }
+    },
+    {
+     "kind": "barbershop",
+     "x": 820,
+     "y": 1150,
+     "s": 1.9,
+     "at": "w5",
+     "dd": 0.8,
+     "params": {
+      "text": "BARBIER"
+     }
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w8",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Wann erfährt er es?",
+   "titleSize": 100,
+   "ground": false,
+   "sides": [
+    "N R .   1",
+    "N R .   2"
+   ],
+   "labels": [
+    {
+     "at": 0,
+     "text": "N R .   1   A N   D E R   K A S S E"
+    },
+    {
+     "at": "w18",
+     "text": "N R .   2   V O R H E R"
+    }
+   ],
+   "items": [
+    {
+     "kind": "counter",
+     "x": 290,
+     "y": 1000,
+     "s": 2.2,
+     "at": 0.1,
+     "dd": 0.7,
+     "keys": [
+      {
+       "at": "w19",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "question",
+     "x": 290,
+     "y": 640,
+     "s": 3.0,
+     "at": "w13",
+     "dd": 0.5,
+     "keys": [
+      {
+       "at": "w19",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "AN DER KASSE",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 290,
+     "y": 1260,
+     "width": 400,
+     "at": "w14",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "kind": "phone",
+     "x": 790,
+     "y": 800,
+     "s": 4.2,
+     "at": "w18",
+     "dd": 0.6,
+     "params": {
+      "screen": "post"
+     },
+     "keys": [
+      {
+       "at": "w27",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "2 WOCHEN VORHER",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 1260,
+     "width": 400,
+     "at": "w23",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "+ 1 SATZ: WARUM",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 1325,
+     "width": 400,
+     "at": "w29",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w32",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Wo fühlt er sich fair behandelt?",
+   "titleSize": 88,
+   "label": "G L E I C H E   S T R A S S E",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "barbershop",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "BARBIER"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w33",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "barbershop",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "BARBIER"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w36",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "person",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "at": 0.1,
+     "dd": 0.4,
+     "keys": [
+      {
+       "at": "w35",
+       "dur": 1.2,
+       "x": 720,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w39",
+   "transition": "fade",
+   "lines": [
+    {
+     "text": "Sag neue Preise",
+     "fromWord": 39,
+     "size": 100,
+     "y": 380
+    },
+    {
+     "text": "vorher an.",
+     "fromWord": 42,
+     "accent": [
+      "vorher"
+     ],
+     "size": 150,
+     "y": 530
+    },
+    {
+     "text": "Ein Post, eine Story, ein Satz zum Warum.",
+     "fromWord": 44,
+     "font": "text",
+     "size": 46,
+     "y": 790
+    },
+    {
+     "text": "Dann ist an der Kasse keiner überrascht.",
+     "fromWord": 52,
+     "font": "text",
+     "size": 46,
+     "y": 930
+    }
+   ],
+   "items": [
+    {
+     "kind": "priceTag",
+     "x": 540,
+     "y": 1230,
+     "s": 2.4,
+     "at": 0.3,
+     "dd": 0.6
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w59",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 59,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Barbier,",
+       "size": 250,
+       "fromWord": 61
+      }
+     ]
+    },
+    {
+     "fromWord": 63,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "der im Januar",
+       "size": 230
+      },
+      {
+       "text": "die Preise",
+       "size": 290,
+       "fromWord": 66,
+       "accent": [
+        "Preise"
+       ]
+      },
+      {
+       "text": "ändert.",
+       "size": 230,
+       "fromWord": 68
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w69",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 69,
+   "outro": "Chispa!",
+   "outroWord": 74
+  }
+ ]
+}
