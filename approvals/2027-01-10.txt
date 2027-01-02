@@ -1,0 +1,5 @@
+NEIN
+
+# 2027-01-10 · Karussell 12:00 · Fünf Posts. Ein Studio. (Beispiel) · Bilder: posts/2027-01-10-beispiel-kosmetik/ · Caption: posts/2027-01-10-beispiel-kosmetik/caption.txt
+# 2027-01-10 · Reel 19:00 · Zum ersten Mal bei dir? · Video: reels/2027-01-10-erster-termin/reel.mp4 · Caption: reels/2027-01-10-erster-termin/caption.txt
+# Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.

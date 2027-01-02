@@ -2,6 +2,30 @@
 
 Updated every Saturday by the content routine. Numbers from the Instagram Graph API (`like_count`, `comments_count`). The token has **no insights permission** (error #10 on `/insights`), so reach, views, watch time, saves and shares are not available yet. Ask the owner to add `instagram_manage_insights` to the app/token; until then, read the numbers in the Instagram app.
 
+## 2027-01-02 (run for 2027-W01)
+
+Insights still blocked (error #10, `instagram_manage_insights` missing), so only likes/comments. Pulled 2027-01-02 09:00 UTC. The 24.11 „Pakete“ carousel still returns „object not found“. Older items unchanged since last week (best still „Zehn Leute. Ein Tisch.“ 3/1 and „Sie hat dich markiert.“ 3/0).
+
+| Posted | Item | Style | Industry | Hook | Likes | Comments |
+|---|---|---|---|---|---|---|
+| 26.12 | Reel „Wie lange reichen 20 Posts?“ (OFFER) | KINETIC + 3D tag | alle | Question | 0 | 0 |
+| 27.12 | Carousel „Drei Fotos. Ein Januar.“ (Beispiel) | Graphic | Café | Example | 0 | 0 |
+| 27.12 | Reel „Dein letzter Post im Jahr.“ | 3D | Laden | Statement | 0 | 0 |
+| 28.12 | Reel „Habt ihr auch was Veganes?“ | LINEART A-vs-B | Imbiss | Comment + A-vs-B question | 0 | 0 |
+| 29.12 | Carousel „6 Antworten zum Kopieren“ | Graphic templates | alle | Templates | 0 | 0 |
+| 29.12 | Reel „Neue Sorte im Januar?“ | 3D phone | Café | Question | 0 | 0 |
+| 30.12 | Reel „Von Menschen geprüft?“ (PROOF) | 3D process | Kosmetik | Question | 0 | 0 |
+| 31.12 | Carousel „Dein Jahr in 12 Themen“ | Graphic plan | alle | Plan | 0 | 0 |
+| 31.12 | Reel „Mehr posten im neuen Jahr?“ | KINETIC | Friseur | Seasonal question + tiny tip | 0 | **1** |
+| 01.01 | Reel „Wer bekommt die Küche?“ (Liam) | LINEART A-vs-B | Handwerk | A-vs-B question | 0 | 0 (1 day old, Neujahr) |
+
+**What it says (tiny numbers, hints only):**
+- The week between the years was flat almost everywhere (0 likes on every new item), so read it as holiday silence, not as a verdict on any style.
+- The only new interaction is again on a **KINETIC seasonal, very practical tip** („Mehr posten im neuen Jahr?“, 1 comment), the second KINETIC comment in a row after „Zwischen den Jahren zu?“. → W01 KINETIC is again a seasonal, practical January tip (Inventur as story content).
+- LINEART A-vs-B still holds the best likes overall. → W01 keeps 2 LINEART A-vs-B reels with an everyday January moment and a question (new prices at the Barbier, a Betrieb looking for an Azubi).
+- Carousels: 0 likes on all of them, as always; saves are invisible. → W01 carousels stay copy-paste tools (price-change templates, Ausbildung ideas) plus one Beispiel set that leads into Prueba.
+- Offer/proof reels keep 0. Keep them at 1 each, concrete (Chispita contents; how your colours and words get into the posts).
+
 ## 2026-12-26 (run for W53)
 
 Insights still blocked (error #10, `instagram_manage_insights` missing), so only likes/comments. Pulled 2026-12-26 09:00 UTC. The 24.11 „Pakete“ carousel still returns „object not found“. Older items unchanged since last week.

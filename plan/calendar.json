@@ -793,6 +793,154 @@
      "caption_file": "reels/2027-01-03-gutschein-januar/caption.txt"
     }
    ]
+  },
+  {
+   "date": "2027-01-04",
+   "items": [
+    {
+     "id": "2027-01-04-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Neue Preise im Januar?",
+     "video": "reels/2027-01-04-neue-preise/reel.mp4",
+     "cover": "reels/2027-01-04-neue-preise/cover.jpg",
+     "caption_file": "reels/2027-01-04-neue-preise/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "items": [
+    {
+     "id": "2027-01-05-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Neue Preise ansagen. 5 Vorlagen",
+     "images": [
+      "posts/2027-01-05-preise-ansagen/1.jpg",
+      "posts/2027-01-05-preise-ansagen/2.jpg",
+      "posts/2027-01-05-preise-ansagen/3.jpg",
+      "posts/2027-01-05-preise-ansagen/4.jpg",
+      "posts/2027-01-05-preise-ansagen/5.jpg",
+      "posts/2027-01-05-preise-ansagen/6.jpg",
+      "posts/2027-01-05-preise-ansagen/7.jpg"
+     ],
+     "caption_file": "posts/2027-01-05-preise-ansagen/caption.txt"
+    },
+    {
+     "id": "2027-01-05-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Wann ist es bei dir ruhig?",
+     "video": "reels/2027-01-05-ruhige-stunde/reel.mp4",
+     "cover": "reels/2027-01-05-ruhige-stunde/cover.jpg",
+     "caption_file": "reels/2027-01-05-ruhige-stunde/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "items": [
+    {
+     "id": "2027-01-06-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Sieht das nach dir aus?",
+     "video": "reels/2027-01-06-dein-look/reel.mp4",
+     "cover": "reels/2027-01-06-dein-look/cover.jpg",
+     "caption_file": "reels/2027-01-06-dein-look/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "items": [
+    {
+     "id": "2027-01-07-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Ausbildung zeigen. 8 Post-Ideen",
+     "images": [
+      "posts/2027-01-07-ausbildung-zeigen/1.jpg",
+      "posts/2027-01-07-ausbildung-zeigen/2.jpg",
+      "posts/2027-01-07-ausbildung-zeigen/3.jpg",
+      "posts/2027-01-07-ausbildung-zeigen/4.jpg",
+      "posts/2027-01-07-ausbildung-zeigen/5.jpg",
+      "posts/2027-01-07-ausbildung-zeigen/6.jpg",
+      "posts/2027-01-07-ausbildung-zeigen/7.jpg"
+     ],
+     "caption_file": "posts/2027-01-07-ausbildung-zeigen/caption.txt"
+    },
+    {
+     "id": "2027-01-07-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Inventur? Das ist Content!",
+     "video": "reels/2027-01-07-inventur-content/reel.mp4",
+     "cover": "reels/2027-01-07-inventur-content/cover.jpg",
+     "caption_file": "reels/2027-01-07-inventur-content/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "items": [
+    {
+     "id": "2027-01-08-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Wo bewirbt sich Jonas?",
+     "video": "reels/2027-01-08-azubi-zeigen/reel.mp4",
+     "cover": "reels/2027-01-08-azubi-zeigen/cover.jpg",
+     "caption_file": "reels/2027-01-08-azubi-zeigen/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "items": [
+    {
+     "id": "2027-01-09-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Ich mach das selbst!",
+     "video": "reels/2027-01-09-selbst-machen/reel.mp4",
+     "cover": "reels/2027-01-09-selbst-machen/cover.jpg",
+     "caption_file": "reels/2027-01-09-selbst-machen/caption.txt"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "items": [
+    {
+     "id": "2027-01-10-carousel",
+     "type": "carousel",
+     "time": "12:00",
+     "title": "Fünf Posts. Ein Studio. (Beispiel)",
+     "images": [
+      "posts/2027-01-10-beispiel-kosmetik/1.jpg",
+      "posts/2027-01-10-beispiel-kosmetik/2.jpg",
+      "posts/2027-01-10-beispiel-kosmetik/3.jpg",
+      "posts/2027-01-10-beispiel-kosmetik/4.jpg",
+      "posts/2027-01-10-beispiel-kosmetik/5.jpg",
+      "posts/2027-01-10-beispiel-kosmetik/6.jpg",
+      "posts/2027-01-10-beispiel-kosmetik/7.jpg",
+      "posts/2027-01-10-beispiel-kosmetik/8.jpg",
+      "posts/2027-01-10-beispiel-kosmetik/9.jpg"
+     ],
+     "caption_file": "posts/2027-01-10-beispiel-kosmetik/caption.txt"
+    },
+    {
+     "id": "2027-01-10-reel",
+     "type": "reel",
+     "time": "19:00",
+     "title": "Zum ersten Mal bei dir?",
+     "video": "reels/2027-01-10-erster-termin/reel.mp4",
+     "cover": "reels/2027-01-10-erster-termin/cover.jpg",
+     "caption_file": "reels/2027-01-10-erster-termin/caption.txt"
+    }
+   ]
   }
  ]
 }

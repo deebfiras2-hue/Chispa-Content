@@ -1,0 +1,5 @@
+NEIN
+
+# 2027-01-05 · Karussell 12:00 · Neue Preise ansagen. 5 Vorlagen · Bilder: posts/2027-01-05-preise-ansagen/ · Caption: posts/2027-01-05-preise-ansagen/caption.txt
+# 2027-01-05 · Reel 19:00 · Wann ist es bei dir ruhig? · Video: reels/2027-01-05-ruhige-stunde/reel.mp4 · Caption: reels/2027-01-05-ruhige-stunde/caption.txt
+# Zum Freigeben die erste Zeile auf JA ändern. Änderungswünsche unten drunter schreiben.
