@@ -1,0 +1,390 @@
+{
+ "id": "azubi-zeigen",
+ "theme": "chispa",
+ "mode": "lineart",
+ "voice": {
+  "src": "azubi-zeigen/voice.mp3",
+  "words": "azubi-zeigen/words.json"
+ },
+ "music": {
+  "src": "music/curious-1.mp3",
+  "speechDb": -20,
+  "gapDb": -15,
+  "tailDb": -12
+ },
+ "narration": {
+  "pos": "bottom",
+  "y": 1490,
+  "size": 54
+ },
+ "cover": {
+  "frame": 85
+ },
+ "scenes": [
+  {
+   "type": "la-split",
+   "start": 0,
+   "titleIn": 0,
+   "bg": "warm",
+   "title": "Wo bewirbt sich Jonas?",
+   "titleSize": 96,
+   "labels": [
+    {
+     "at": 0.2,
+     "text": "Z W E I   B E T R I E B E"
+    }
+   ],
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "WERKSTATT"
+     },
+     "at": 0.05,
+     "dd": 0.8
+    },
+    {
+     "kind": "storefront",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "WERKSTATT"
+     },
+     "at": "w1",
+     "dd": 0.8
+    },
+    {
+     "kind": "person",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "at": "w5",
+     "dd": 0.5,
+     "params": {
+      "pose": "phone"
+     },
+     "keys": [
+      {
+       "at": "w8",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w9",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Schild oder Einblick?",
+   "titleSize": 100,
+   "ground": false,
+   "sides": [
+    "N R .   1",
+    "N R .   2"
+   ],
+   "labels": [
+    {
+     "at": 0,
+     "text": "N R .   1   E I N   S C H I L D"
+    },
+    {
+     "at": "w18",
+     "text": "N R .   2   E I N   T A G"
+    }
+   ],
+   "items": [
+    {
+     "kind": "sign",
+     "x": 290,
+     "y": 800,
+     "s": 4.0,
+     "at": 0.2,
+     "dd": 0.6,
+     "keys": [
+      {
+       "at": "w19",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "AZUBI GESUCHT",
+     "font": "mono",
+     "size": 26,
+     "spacing": 2,
+     "x": 290,
+     "y": 790,
+     "width": 260,
+     "at": "w13",
+     "anim": "type",
+     "keys": [
+      {
+       "at": "w19",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "SONST NICHTS",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 290,
+     "y": 1260,
+     "width": 360,
+     "at": "w16",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "kind": "phone",
+     "x": 790,
+     "y": 800,
+     "s": 4.2,
+     "at": "w18",
+     "dd": 0.6,
+     "params": {
+      "screen": "blank"
+     }
+    },
+    {
+     "type": "grid",
+     "x": 790,
+     "y": 812,
+     "w": 140,
+     "content": "empty",
+     "fresh": {
+      "at": "w21",
+      "step": 0.15
+     },
+     "at": "w18"
+    },
+    {
+     "type": "text",
+     "text": "DIE HÄNDE",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 1260,
+     "width": 360,
+     "at": "w26",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "DAS WERKZEUG",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 1325,
+     "width": 360,
+     "at": "w28",
+     "anim": "fade",
+     "dd": 0.25
+    },
+    {
+     "type": "text",
+     "text": "DAS FRÜHSTÜCK",
+     "font": "mono",
+     "size": 30,
+     "spacing": 4,
+     "box": true,
+     "x": 790,
+     "y": 1390,
+     "width": 360,
+     "at": "w30",
+     "anim": "fade",
+     "dd": 0.25
+    }
+   ]
+  },
+  {
+   "type": "la-split",
+   "start": "w34",
+   "transition": "fade",
+   "bg": "warm",
+   "title": "Wo sieht er seinen ersten Tag?",
+   "titleSize": 88,
+   "label": "Z W E I   B E T R I E B E",
+   "ground": 1150,
+   "items": [
+    {
+     "kind": "storefront",
+     "x": 250,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "WERKSTATT"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w35",
+       "dur": 0.8,
+       "dim": 0.75
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "storefront",
+     "x": 830,
+     "y": 1150,
+     "s": 1.9,
+     "params": {
+      "text": "WERKSTATT"
+     },
+     "at": 0,
+     "dd": 0.8,
+     "keys": [
+      {
+       "at": "w39",
+       "dur": 0.6,
+       "lit": 1
+      }
+     ],
+     "sfx": false
+    },
+    {
+     "kind": "person",
+     "x": 540,
+     "y": 1150,
+     "s": 1.7,
+     "at": 0.1,
+     "dd": 0.4,
+     "keys": [
+      {
+       "at": "w38",
+       "dur": 1.2,
+       "x": 720,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-reveal",
+   "start": "w43",
+   "transition": "fade",
+   "lines": [
+    {
+     "text": "Zeig deine",
+     "fromWord": 43,
+     "size": 100,
+     "y": 380
+    },
+    {
+     "text": "Ausbildung.",
+     "fromWord": 46,
+     "accent": [
+      "Ausbildung."
+     ],
+     "size": 150,
+     "y": 530
+    },
+    {
+     "text": "Ein Foto pro Woche reicht.",
+     "fromWord": 50,
+     "font": "text",
+     "size": 48,
+     "y": 790
+    },
+    {
+     "text": "Frag dein Team vorher.",
+     "fromWord": 55,
+     "font": "text",
+     "size": 48,
+     "y": 930
+    }
+   ],
+   "items": [
+    {
+     "kind": "toolbox",
+     "x": 540,
+     "y": 1250,
+     "s": 2.2,
+     "at": 0.3,
+     "dd": 0.7
+    }
+   ]
+  },
+  {
+   "type": "kin-words",
+   "start": "w59",
+   "transition": "fade",
+   "bg": "nebel",
+   "meta": "WEITERSAGEN",
+   "beats": [
+    {
+     "fromWord": 59,
+     "anim": "snap",
+     "stroke": "bar",
+     "lines": [
+      {
+       "text": "Schick das",
+       "size": 250
+      },
+      {
+       "text": "einem Betrieb,",
+       "size": 250,
+       "fromWord": 61
+      }
+     ]
+    },
+    {
+     "fromWord": 63,
+     "anim": "mask",
+     "stroke": "under",
+     "lines": [
+      {
+       "text": "der einen",
+       "size": 230
+      },
+      {
+       "text": "Azubi",
+       "size": 320,
+       "fromWord": 65,
+       "accent": [
+        "Azubi"
+       ]
+      },
+      {
+       "text": "sucht.",
+       "size": 230,
+       "fromWord": 66
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "la-end",
+   "start": "w67",
+   "transition": "fade",
+   "signoff": "Content, der den Daumen stoppt.",
+   "fromWord": 67,
+   "outro": "Chispa!",
+   "outroWord": 72
+  }
+ ]
+}
