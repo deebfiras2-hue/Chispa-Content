@@ -1,0 +1,34 @@
+{
+ "size": "1080x1350",
+ "css": ".q{font-family:Noto;font-weight:600;font-size:46px;display:inline-block;padding:22px 34px;border-radius:34px 34px 34px 8px;background:#fff;box-shadow:0 10px 30px rgba(11,33,37,.10)} .petrol .q,.tinte .q{background:rgba(238,244,239,.12);color:var(--nebel);box-shadow:none} .a{margin-top:44px;font-size:56px;line-height:1.38} .a i{font-style:normal;opacity:.6} .lab{font-size:30px;letter-spacing:6px;font-weight:600}",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:176px;margin-top:90px\">Ausbildung<br><em>zeigen.</em></h1><p style=\"margin-top:46px;font-size:50px\">8 Post-Ideen für deinen Betrieb. Damit junge Leute sehen, wie ein Tag bei dir aussieht.</p><p style=\"margin-top:40px;font-size:34px\" class=\"muted\">Mehr als 16.000 Ausbildungsplätze im Handwerk blieben 2025 unbesetzt. (Quelle: DHZ)</p><div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">AUSBILDUNG ZEIGEN</p><div style=\"margin-top:46px\"><div style=\"display:flex;gap:26px;align-items:baseline\"><span class=\"k f\" style=\"font-size:130px;line-height:.9\">1</span><span class=\"k\" style=\"font-size:110px\">Der erste Tag.</span></div><p style=\"margin-top:18px;font-size:46px\">Was ein Azubi am ersten Tag bei euch macht. Ein Foto vom Werkzeug, vom Arbeitsplatz.</p></div><div style=\"height:2px;background:rgba(127,160,150,.35);margin-top:56px\"></div><div style=\"margin-top:46px\"><div style=\"display:flex;gap:26px;align-items:baseline\"><span class=\"k f\" style=\"font-size:130px;line-height:.9\">2</span><span class=\"k\" style=\"font-size:110px\">Die Hände.</span></div><p style=\"margin-top:18px;font-size:46px\">Hände bei der Arbeit. Kein Gesicht nötig.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p class=\"lab muted\">AUSBILDUNG ZEIGEN</p><div style=\"margin-top:46px\"><div style=\"display:flex;gap:26px;align-items:baseline\"><span class=\"k f\" style=\"font-size:130px;line-height:.9\">3</span><span class=\"k\" style=\"font-size:110px\">Das Werkstück.</span></div><p style=\"margin-top:18px;font-size:46px\">Was man im ersten Lehrjahr selbst baut. Vorher und nachher.</p></div><div style=\"height:2px;background:rgba(127,160,150,.35);margin-top:56px\"></div><div style=\"margin-top:46px\"><div style=\"display:flex;gap:26px;align-items:baseline\"><span class=\"k f\" style=\"font-size:130px;line-height:.9\">4</span><span class=\"k\" style=\"font-size:110px\">Die Pause.</span></div><p style=\"margin-top:18px;font-size:46px\">Das Frühstück mit dem Team. Zeigt, wie es bei euch zugeht.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">AUSBILDUNG ZEIGEN</p><div style=\"margin-top:46px\"><div style=\"display:flex;gap:26px;align-items:baseline\"><span class=\"k f\" style=\"font-size:130px;line-height:.9\">5</span><span class=\"k\" style=\"font-size:110px\">Eine Frage.</span></div><p style=\"margin-top:18px;font-size:46px\">„Was hat dich am meisten überrascht?“ Die Antwort deines Azubis, als Zitat.</p></div><div style=\"height:2px;background:rgba(127,160,150,.35);margin-top:56px\"></div><div style=\"margin-top:46px\"><div style=\"display:flex;gap:26px;align-items:baseline\"><span class=\"k f\" style=\"font-size:130px;line-height:.9\">6</span><span class=\"k\" style=\"font-size:110px\">Die Fakten.</span></div><p style=\"margin-top:18px;font-size:46px\">Arbeitszeit, Urlaub, Berufsschule. Klar und ehrlich, in einem Post.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p class=\"lab muted\">AUSBILDUNG ZEIGEN</p><div style=\"margin-top:46px\"><div style=\"display:flex;gap:26px;align-items:baseline\"><span class=\"k f\" style=\"font-size:130px;line-height:.9\">7</span><span class=\"k\" style=\"font-size:110px\">Der Weg.</span></div><p style=\"margin-top:18px;font-size:46px\">Wer bei euch schon vom Azubi zum Gesellen geworden ist.</p></div><div style=\"height:2px;background:rgba(127,160,150,.35);margin-top:56px\"></div><div style=\"margin-top:46px\"><div style=\"display:flex;gap:26px;align-items:baseline\"><span class=\"k f\" style=\"font-size:130px;line-height:.9\">8</span><span class=\"k\" style=\"font-size:110px\">So bewirbst du dich.</span></div><p style=\"margin-top:18px;font-size:46px\">Ein Satz, ein Kontakt. Wenn es bei dir geht: gern auch per WhatsApp.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">So wird es <em>leicht.</em></h2><ul class=\"l\" style=\"margin-top:50px;font-size:44px\"><li><b>1</b>Ein Foto pro Woche reicht.</li><li><b>2</b>Frag dein Team vorher, ob es mitmachen will.</li><li><b>3</b>Schreib „Wir bilden aus“ in deine Bio.</li></ul>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">Speicher dir<br><em>das.</em></h2><p style=\"margin-top:50px;font-size:46px;line-height:1.6\">Der erste Tag. Die Hände. Das Werkstück. Die Pause. Eine Frage. Die Fakten. Der Weg. So bewirbst du dich.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Content, der den Daumen stoppt.</b></p></div>"
+  }
+ ]
+}

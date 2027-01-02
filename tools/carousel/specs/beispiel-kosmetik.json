@@ -1,0 +1,42 @@
+{
+ "size": "1080x1350",
+ "css": ".q{font-family:Noto;font-weight:600;font-size:46px;display:inline-block;padding:22px 34px;border-radius:34px 34px 34px 8px;background:#fff;box-shadow:0 10px 30px rgba(11,33,37,.10)} .petrol .q,.tinte .q{background:rgba(238,244,239,.12);color:var(--nebel);box-shadow:none} .a{margin-top:44px;font-size:56px;line-height:1.38} .a i{font-style:normal;opacity:.6} .lab{font-size:30px;letter-spacing:6px;font-weight:600}",
+ "slides": [
+  {
+   "bg": "tinte",
+   "html": "<span class=\"stamp\">BEISPIEL</span><h1 style=\"font-size:190px;margin-top:70px\">Fünf Posts.<br>Ein <span class=\"f\">Studio.</span></h1><p style=\"margin-top:50px;font-size:46px\">So sehen Posts aus einem Paket von uns aus. Das Kosmetikstudio ist ausgedacht.</p><div class=\"bottom\"><p style=\"font-size:40px\">Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<h2 style=\"font-size:140px\">Das schickt die <em>Inhaberin.</em></h2><p style=\"margin-top:30px;font-size:40px\" class=\"muted\">Per WhatsApp, zwischen zwei Terminen.</p><div class=\"card\" style=\"margin-top:50px;padding:46px\"><div style=\"display:flex;justify-content:space-between\"><b style=\"font-size:34px\">Kosmetikstudio Beispiel</b><span class=\"stamp\" style=\"color:var(--petrol)\">BEISPIEL</span></div><div style=\"margin-top:22px;background:#E3ECE6;border-radius:22px;padding:26px 32px;font-size:40px;max-width:780px\">„Ab Januar haben wir auch samstags offen, 9 bis 14 Uhr.“</div><div style=\"margin-top:22px;background:#E3ECE6;border-radius:22px;padding:26px 32px;font-size:40px;max-width:780px\">„Viele kommen jetzt mit einem Gutschein zum ersten Mal.“</div><div style=\"margin-top:22px;background:#E3ECE6;border-radius:22px;padding:26px 32px;font-size:40px;max-width:480px\">📷 4 Fotos aus dem Studio</div></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div style=\"display:flex;justify-content:space-between;align-items:center\"><span style=\"font-weight:700;font-size:34px\">kosmetik.beispiel</span><span class=\"stamp\" style=\"color:var(--petrol)\">BEISPIEL</span></div><div style=\"margin-top:28px;width:920px;height:780px;border-radius:24px;background:#0F5560;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center\"><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:110px;color:#EEF4EF\">Zum ersten Mal hier?</div><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:150px;color:#EEF4EF;margin-top:14px\">So läuft's.</div><div style=\"font-size:30px;color:#9DB8A4;margin-top:30px;letter-spacing:4px\">KOSMETIKSTUDIO · BEISPIEL</div></div><p style=\"margin-top:28px;font-size:34px;line-height:1.38\"><span class=\"muted\" style=\"font-size:28px\">Post 1 · Caption</span><br>Neu bei uns? Klingel einfach unten am Eingang, parken kannst du direkt vor dem Haus. Bring nur dich mit. Dein erster Termin dauert ungefähr eine Stunde. ✨</p>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div style=\"display:flex;justify-content:space-between;align-items:center\"><span style=\"font-weight:700;font-size:34px\">kosmetik.beispiel</span><span class=\"stamp\" style=\"color:var(--petrol)\">BEISPIEL</span></div><div style=\"margin-top:28px;width:920px;height:780px;border-radius:24px;background:#0B2125;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center\"><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:130px;color:#EEF4EF\">Jetzt auch</div><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:150px;color:#EEF4EF;margin-top:14px\">samstags.</div><div style=\"font-size:30px;color:#9DB8A4;margin-top:30px;letter-spacing:4px\">KOSMETIKSTUDIO · BEISPIEL</div></div><p style=\"margin-top:28px;font-size:34px;line-height:1.38\"><span class=\"muted\" style=\"font-size:28px\">Post 2 · Caption</span><br>Ab Januar sind wir auch samstags für dich da, von 9 bis 14 Uhr. Termine wie immer über den Link in der Bio.</p>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div style=\"display:flex;justify-content:space-between;align-items:center\"><span style=\"font-weight:700;font-size:34px\">kosmetik.beispiel</span><span class=\"stamp\" style=\"color:var(--petrol)\">BEISPIEL</span></div><div style=\"margin-top:28px;width:920px;height:780px;border-radius:24px;background:#0F5560;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center\"><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:130px;color:#EEF4EF\">Einen Gutschein</div><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:150px;color:#EEF4EF;margin-top:14px\">bekommen?</div><div style=\"font-size:30px;color:#9DB8A4;margin-top:30px;letter-spacing:4px\">KOSMETIKSTUDIO · BEISPIEL</div></div><p style=\"margin-top:28px;font-size:34px;line-height:1.38\"><span class=\"muted\" style=\"font-size:28px\">Post 3 · Caption</span><br>Du hast zu Weihnachten einen Gutschein von uns bekommen? Schreib uns einfach, wir finden einen Termin, der dir passt.</p>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div style=\"display:flex;justify-content:space-between;align-items:center\"><span style=\"font-weight:700;font-size:34px\">kosmetik.beispiel</span><span class=\"stamp\" style=\"color:var(--petrol)\">BEISPIEL</span></div><div style=\"margin-top:28px;width:920px;height:780px;border-radius:24px;background:#0B2125;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center\"><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:130px;color:#EEF4EF\">Ruhig. Hell.</div><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:150px;color:#EEF4EF;margin-top:14px\">Ohne Eile.</div><div style=\"font-size:30px;color:#9DB8A4;margin-top:30px;letter-spacing:4px\">KOSMETIKSTUDIO · BEISPIEL</div></div><p style=\"margin-top:28px;font-size:34px;line-height:1.38\"><span class=\"muted\" style=\"font-size:28px\">Post 4 · Caption</span><br>Ein Blick in unser Studio. Hier nimmst du dir Zeit für dich, und wir uns für dich.</p>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<div style=\"display:flex;justify-content:space-between;align-items:center\"><span style=\"font-weight:700;font-size:34px\">kosmetik.beispiel</span><span class=\"stamp\" style=\"color:var(--petrol)\">BEISPIEL</span></div><div style=\"margin-top:28px;width:920px;height:780px;border-radius:24px;background:#0F5560;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center\"><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:130px;color:#EEF4EF\">Alle Preise.</div><div style=\"font-family:Karantina;font-weight:700;line-height:.9;font-size:150px;color:#EEF4EF;margin-top:14px\">Oben im Profil.</div><div style=\"font-size:30px;color:#9DB8A4;margin-top:30px;letter-spacing:4px\">KOSMETIKSTUDIO · BEISPIEL</div></div><p style=\"margin-top:28px;font-size:34px;line-height:1.38\"><span class=\"muted\" style=\"font-size:28px\">Post 5 · Caption</span><br>Damit du nicht suchen musst: Unsere Preisliste ist oben im Profil angepinnt. Fragen? Schreib uns.</p>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">So sieht <em>Prueba</em> aus.</h2><p style=\"margin-top:40px;font-size:46px\">5 Posts wie diese, jeder mit fertiger Caption. Dazu 5 Stories und 1 Reel mit Sprecherstimme.</p><p style=\"margin-top:40px\"><span class=\"price\" style=\"font-size:180px\">149 €</span> <span style=\"font-size:44px;font-weight:700\">einmal</span></p><p style=\"margin-top:20px;font-size:36px\" class=\"muted\">Zum Ausprobieren, einmal pro Kunde. Mit KI gemacht, von Menschen geprüft.</p>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<h1 style=\"font-size:200px;margin-top:140px\">Schreib uns auf <span class=\"f\">WhatsApp.</span></h1><p style=\"margin-top:60px;font-size:44px\">Link in der Bio. Ab 149 €.<br><b>Einmal zahlen. Kein Abo.</b></p>"
+  }
+ ]
+}

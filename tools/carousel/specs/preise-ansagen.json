@@ -1,0 +1,34 @@
+{
+ "size": "1080x1350",
+ "css": ".q{font-family:Noto;font-weight:600;font-size:46px;display:inline-block;padding:22px 34px;border-radius:34px 34px 34px 8px;background:#fff;box-shadow:0 10px 30px rgba(11,33,37,.10)} .petrol .q,.tinte .q{background:rgba(238,244,239,.12);color:var(--nebel);box-shadow:none} .a{margin-top:44px;font-size:56px;line-height:1.38} .a i{font-style:normal;opacity:.6} .lab{font-size:30px;letter-spacing:6px;font-weight:600}",
+ "slides": [
+  {
+   "bg": "nebel",
+   "html": "<h1 style=\"font-size:180px;margin-top:110px\">Neue Preise<br><em>ansagen.</em></h1><p style=\"margin-top:50px;font-size:50px\">5 Vorlagen zum Kopieren: für den Post, die Story, den Aushang und die Fragen danach. Die Teile in Klammern füllst du selbst aus.</p><div class=\"bottom\"><p style=\"font-size:40px\"><span class=\"f\" style=\"font-weight:700\">Speicher dir das.</span> Wisch durch.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">DER POST</p><div style=\"margin-top:40px\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">1</span></div><p class=\"lab muted\" style=\"margin-top:60px\">DEIN TEXT</p><p class=\"a\" style=\"margin-top:18px\">Ab dem [Datum] gelten bei uns neue Preise. [Leistung] kostet dann [Preis]. Der Grund: [ein Satz, z.&nbsp;B. Material und Miete sind teurer geworden]. Danke, dass ihr zu uns kommt!</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Zwei Wochen vorher posten. Den Grund in einem Satz, ohne dich zu entschuldigen.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p class=\"lab muted\">DIE STORY</p><div style=\"margin-top:40px\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">2</span></div><p class=\"lab muted\" style=\"margin-top:60px\">DEIN TEXT</p><p class=\"a\" style=\"margin-top:18px\">Kurz zur Info: Ab [Datum] haben wir neue Preise. Alle Details findest du im Post.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Eine Woche vorher und am Tag davor noch einmal.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">DER AUSHANG</p><div style=\"margin-top:40px\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">3</span></div><p class=\"lab muted\" style=\"margin-top:60px\">DEIN TEXT</p><p class=\"a\" style=\"margin-top:18px\">Ab [Datum] gelten neue Preise. Die neue Liste hängt hier und steht auf unserem Instagram.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Neben die Kasse, groß und gut lesbar.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<p class=\"lab muted\">DIE FRAGE</p><div style=\"margin-top:40px\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">4</span></div><div style=\"margin-top:30px\"><span class=\"q\">„Warum wird das teurer?“</span></div><p class=\"lab muted\" style=\"margin-top:60px\">DEINE ANTWORT</p><p class=\"a\" style=\"margin-top:18px\">Gute Frage! [Material / Miete / Energie] ist teurer geworden. Wir wollen so gut bleiben wie bisher, deshalb der neue Preis.</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Ruhig erklären, nicht rechtfertigen.</p></div>"
+  },
+  {
+   "bg": "nebel",
+   "html": "<p class=\"lab muted\">DER STAMMKUNDE</p><div style=\"margin-top:40px\"><span class=\"k f\" style=\"font-size:150px;line-height:.9\">5</span></div><div style=\"margin-top:30px\"><span class=\"q\">„Das war aber mal günstiger.“</span></div><p class=\"lab muted\" style=\"margin-top:60px\">DEINE ANTWORT</p><p class=\"a\" style=\"margin-top:18px\">Stimmt, und danke, dass du schon so lange zu uns kommst! Ab [Datum] kostet [Leistung] [Preis].</p><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:36px\" class=\"muted\">Danke sagen, freundlich bleiben. Mehr braucht es nicht.</p></div>"
+  },
+  {
+   "bg": "petrol",
+   "html": "<h2 style=\"font-size:150px;margin-top:40px\">Speicher dir<br><em>das.</em></h2><ul class=\"l\" style=\"margin-top:50px;font-size:44px\"><li><b>1</b>Zwei Wochen vorher ansagen.</li><li><b>2</b>Ein Satz zum Warum.</li><li><b>3</b>Die neue Preisliste als Post oben im Profil anpinnen.</li></ul><div class=\"bottom\" style=\"bottom:170px\"><p style=\"font-size:40px\"><b>Content, der den Daumen stoppt.</b></p></div>"
+  }
+ ]
+}
